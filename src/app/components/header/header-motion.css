@@ -1,4 +1,31 @@
-/* Layout/colour/responsiveness live in Tailwind; only the wind choreography lives here. */
+/* Brand header for the homepage, with a soft ivory contact action. */
+.wind-header[data-particle-theme="true"] { max-width:1248px; top:24px; }
+.wind-header[data-particle-theme="true"] .unnity-header-logo { filter:brightness(0) invert(1); }
+.wind-header[data-particle-theme="true"] .wind-surface {
+  isolation:isolate; background:#170C37; border:1px solid #ffffff1a;
+  box-shadow:inset 0 1px 0 #ffffff0c,0 8px 24px #170c371a;
+  backdrop-filter:none;
+}
+.wind-header[data-particle-theme="true"] .wind-surface::before {
+  content:""; position:absolute; z-index:-1; inset:0; pointer-events:none; border-radius:inherit;
+  background:radial-gradient(220px 100px at var(--nav-x,50%) var(--nav-y,0px),#ffffff0a,transparent 70%);
+}
+.wind-header[data-particle-theme="true"] .wind-surface > a,
+.wind-header[data-particle-theme="true"] .wind-surface > button { color:#f7f4fb; border-color:#ffffff30; }
+.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button) { color:#e4ddec; }
+.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button):hover,
+.wind-header[data-particle-theme="true"] nav > ul > li > [aria-current="page"] { color:#fff; background:#ffffff0d; }
+.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a {
+  background:#f5f2f8; color:#170C37; border-radius:30px; box-shadow:inset 0 0 0 1px #ffffff80;
+}
+.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a:hover { background:#fff; color:#170C37; }
+.wind-header[data-particle-theme="true"] .wind-surface > :is(a,button):focus-visible,
+.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button):focus-visible { outline:2px solid #f5f2f8; outline-offset:4px; }
+@media(max-width:1099px) {
+  .wind-header[data-particle-theme="true"] { top:16px; }
+  .wind-header[data-particle-theme="true"] nav { background:#170C37; border-color:#ffffff26; box-shadow:0 12px 28px #170c3726; }
+}
+
 .wind-surface {
   transform-origin: 85% 50%;
   transition:

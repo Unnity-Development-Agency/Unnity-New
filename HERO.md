@@ -1,4 +1,14 @@
-﻿# Hero implementation
+# Active particle hero
+
+The homepage uses ParticleHero.jsx and ParticleHero.css, with a Tailwind zinc-800 (#27272a) background and lighter brand-purple dots for contrast. UNNITY / CREATE / GROWTH assemble rapidly after dispersing. Form/Drift controls switch between words and floating dots. Galaxy, starfield and 3D sculpture visuals have been removed. Clicking or tapping anywhere in the hero triggers seven temporary curved particle strands pulled from the text toward the click position, then released without blocking links or buttons (interactive controls do not trigger the pull). Reduced motion is static and animations pause offscreen.
+
+The original hero remains in LegacyHero.jsx; its import/render are commented in page.js.
+
+Verification: npm run lint, npm run build, then npm run start -- --port 3001 and node scripts/check-particle-hero.cjs. Screenshots: node_modules/.cache/particle-hero/.
+
+# Preserved original hero documentation
+
+# Hero implementation
 
 Run `npm run dev` and open http://localhost:3000.
 

@@ -1,7 +1,8 @@
 ﻿@import "tailwindcss";
 :root {
   --background: #fdfcfe;
-  --foreground: #0f032b;
+  --foreground: #170C37;
+  --brand: #170C37;
 }
 @theme inline {
   --color-background: var(--background);
@@ -198,26 +199,6 @@ button:focus-visible {
 @keyframes hero-service-scroll {
   to { transform: translateX(-50%); }
 }
-.motion-toggle {
-  position: absolute;
-  right: 5%;
-  bottom: 130px;
-  z-index: 3;
-  width: 32px;
-  height: 32px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #e4dfea;
-  border-radius: 50%;
-  color: #7b708c;
-  background: #fdfcfe;
-  cursor: pointer;
-  font-size: 11px;
-  pointer-events: auto;
-}
-.hero-visual:not([data-ready="true"]) .motion-toggle {
-  visibility: hidden;
-}
 @media (min-width: 1500px) {
   .hero-copy {
     top: var(--hero-copy-offset);
@@ -311,9 +292,11 @@ button:focus-visible {
     gap: 22px;
     padding-right: 22px;
   }
-  .motion-toggle {
-    bottom: 0;
-    right: 25px;
+}
+@media (max-width: 700px) {
+  .hero-service-strip {
+    /* Bring the strip into the empty space below the ribbon artwork. */
+    margin-top: -36px;
   }
 }
 @media (min-width: 701px) and (max-width: 1000px) {

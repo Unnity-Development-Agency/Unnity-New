@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -117,24 +118,24 @@ export default function Header() {
       </a>
       <header
         ref={root}
+        data-particle-theme={pathname === "/" ? "true" : undefined}
         data-hidden={hidden}
         aria-hidden={hidden || undefined}
         inert={hidden || undefined}
         className="wind-header fixed inset-x-4 top-4 z-50 mx-auto max-w-[1200px] min-[1100px]:inset-x-8"
       >
-        <div className="wind-surface relative flex min-h-[68px] items-center justify-between gap-5 rounded-full border border-[#0f032b]/[0.08] bg-[#f8f5fc]/85 px-5 shadow-[0_5px_24px_rgba(15,3,43,0.035)] backdrop-blur-xl min-[1100px]:px-7">
+        <div onPointerMove={event => {
+          const rect = event.currentTarget.getBoundingClientRect();
+          event.currentTarget.style.setProperty("--nav-x", `${event.clientX - rect.left}px`);
+          event.currentTarget.style.setProperty("--nav-y", `${event.clientY - rect.top}px`);
+        }} className="wind-surface relative flex min-h-[68px] items-center justify-between gap-5 rounded-full border border-[#0f032b]/[0.08] bg-[#f8f5fc]/85 px-5 shadow-[0_5px_24px_rgba(15,3,43,0.035)] backdrop-blur-xl min-[1100px]:px-7">
           <Link
             href="/"
             onClick={closeMenus}
             aria-label="Unnity Media home"
             className="wind-item flex shrink-0 items-baseline gap-1.5 text-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]"
           >
-            <span className="text-[26px] font-semibold tracking-[-1.5px]">
-              unnity<span className="text-[#89749f]">.</span>
-            </span>
-            <span className="text-[10px] font-medium tracking-[.12em]">
-              MEDIA
-            </span>
+            <Image src="/images/unnity-logo.png" alt="Unnity" width={100} height={56} priority className="unnity-header-logo h-auto w-[100px]" />
           </Link>
           <button
             ref={menuButton}

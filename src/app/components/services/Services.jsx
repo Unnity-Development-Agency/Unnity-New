@@ -1,6 +1,6 @@
 ﻿"use client";
-import { useLayoutEffect, useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useLayoutEffect, useRef, useState } from "react";
+import { ArrowUpRight, Hand } from "lucide-react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { services } from "./services-data";
@@ -11,6 +11,7 @@ const tones = ["#ffffff", "#eee7f6", "#d3c1e7", "#80639f", "#2a1650"];
 export default function Services() {
   const root = useRef(null);
   const scroll = useRef(null);
+  const [swipeHint, setSwipeHint] = useState(false);
   useLayoutEffect(() => {
     const host = root.current;
     const panels = [...host.querySelectorAll(".service-panel")];
@@ -26,6 +27,55 @@ export default function Services() {
     );
     panels.forEach((panel) => observer.observe(panel));
     const media = gsap.matchMedia();
+    media.add("(max-width: 650px)", () => {
+      const track = host.querySelector(".service-panels");
+      const nav = host.querySelector(".services-index");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let active = -1;
+      let shown = false;
+      let timer;
+      const select = () => {
+        const index = Math.min(panels.length - 1, Math.max(0, Math.round(track.scrollLeft / Math.max(1, track.clientWidth))));
+        if (index !== active) {
+          active = index;
+          links.forEach((link, i) => {
+            if (i === index) link.setAttribute("aria-current", "step");
+            else link.removeAttribute("aria-current");
+            link.style.setProperty("--fill", i === index ? 1 : 0);
+          });
+          const selected = links[index].getBoundingClientRect();
+          const bounds = nav.getBoundingClientRect();
+          nav.scrollTo({
+            left: nav.scrollLeft + selected.left - bounds.left - (bounds.width - selected.width) / 2,
+            behavior: reducedMotion.matches ? "instant" : "smooth",
+          });
+        }
+        if (track.scrollLeft > 8) {
+          shown = true;
+          setSwipeHint(false);
+          clearTimeout(timer);
+        }
+      };
+      const hintObserver = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting || shown) return;
+        shown = true;
+        setSwipeHint(true);
+        timer = setTimeout(() => setSwipeHint(false), 6200);
+      }, { threshold: .3 });
+      hintObserver.observe(track);
+      track.addEventListener("scroll", select, { passive: true });
+      select();
+      return () => {
+        clearTimeout(timer);
+        hintObserver.disconnect();
+        track.removeEventListener("scroll", select);
+        setSwipeHint(false);
+        links.forEach(link => {
+          link.removeAttribute("aria-current");
+          link.style.removeProperty("--fill");
+        });
+      };
+    });
     media.add(
       "(min-width: 1001px) and (min-height: 680px) and (prefers-reduced-motion: no-preference)",
       () => {
@@ -109,6 +159,16 @@ export default function Services() {
     };
   }, []);
   const navigate = (event, index) => {
+    if (window.matchMedia("(max-width: 650px)").matches) {
+      event.preventDefault();
+      const track = root.current.querySelector(".service-panels");
+      track.scrollTo({
+        left: index * track.clientWidth,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+      });
+      setSwipeHint(false);
+      return;
+    }
     if (!scroll.current) return;
     event.preventDefault();
     const trigger = scroll.current;
@@ -154,7 +214,12 @@ export default function Services() {
               </a>
             ))}
           </nav>
-          <div className="service-panels">
+          <div className="service-carousel">
+          <div className="services-swipe-hint" data-visible={swipeHint} aria-hidden="true">
+            <span className="services-swipe-gesture"><span className="services-swipe-trail" /><Hand size={23} strokeWidth={1.5} /></span>
+            <span>Swipe to explore</span>
+          </div>
+          <div className="service-panels" tabIndex={0} role="region" aria-label="Our services. On mobile, swipe left or right to explore.">
             {services.map((service, i) => (
               <article
                 className="service-panel"
@@ -196,6 +261,7 @@ export default function Services() {
                 </figure>
               </article>
             ))}
+          </div>
           </div>
         </div>
       </div>

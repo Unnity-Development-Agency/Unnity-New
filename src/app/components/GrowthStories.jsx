@@ -90,29 +90,57 @@ export default function GrowthStories() {
     let frame = 0;
     const lighting = { value: getResultsRingTop(canvas.current) > 100 ? 1 : 0 };
     let lightTween;
-    const ring = createResultsRing(canvas.current, stories, index => controls.current?.go(index));
+    const ring = createResultsRing(canvas.current, stories, (index) =>
+      controls.current?.go(index),
+    );
     const paint = () => {
       phase.current = driver.phase;
-      const nearest = ((Math.round(driver.phase) % stories.length) + stories.length) % stories.length;
-      if (selected.current !== nearest) { selected.current = nearest; setActive(nearest); }
+      const nearest =
+        ((Math.round(driver.phase) % stories.length) + stories.length) %
+        stories.length;
+      if (selected.current !== nearest) {
+        selected.current = nearest;
+        setActive(nearest);
+      }
       ring?.render(driver.phase, lighting.value, media.matches);
     };
     const start = () => {
       tween?.kill();
       const moving = !media.matches && visible && !document.hidden;
       element.dataset.moving = String(moving);
-      if (!moving) { paint(); return; }
-      tween = gsap.to(driver, { phase: driver.phase + stories.length, duration: stories.length * 7, ease: "none", onUpdate: paint, onComplete: start });
+      if (!moving) {
+        paint();
+        return;
+      }
+      tween = gsap.to(driver, {
+        phase: driver.phase + stories.length,
+        duration: stories.length * 7,
+        ease: "none",
+        onUpdate: paint,
+        onComplete: start,
+      });
     };
     const go = (index) => {
       tween?.kill();
       element.dataset.moving = "false";
-      let delta = index - ((Math.round(driver.phase) % stories.length) + stories.length) % stories.length;
+      let delta =
+        index -
+        (((Math.round(driver.phase) % stories.length) + stories.length) %
+          stories.length);
       if (delta > 4) delta -= 8;
       if (delta < -4) delta += 8;
       const target = Math.round(driver.phase) + delta;
-      if (media.matches) { driver.phase = target; paint(); }
-      else tween = gsap.to(driver, { phase: target, duration: .85, ease: "power2.inOut", onUpdate: paint, onComplete: start });
+      if (media.matches) {
+        driver.phase = target;
+        paint();
+      } else
+        tween = gsap.to(driver, {
+          phase: target,
+          duration: 0.85,
+          ease: "power2.inOut",
+          onUpdate: paint,
+          onComplete: start,
+        });
     };
     controls.current = { go };
     const checkLights = () => {
@@ -121,20 +149,37 @@ export default function GrowthStories() {
       if (element.dataset.lights === next) return;
       element.dataset.lights = next;
       lightTween?.kill();
-      lightTween = gsap.to(lighting, { value: next === "on" ? 1 : 0, duration: media.matches ? 0 : .6, onUpdate: paint });
+      lightTween = gsap.to(lighting, {
+        value: next === "on" ? 1 : 0,
+        duration: media.matches ? 0 : 0.6,
+        onUpdate: paint,
+      });
     };
-    const onScroll = () => { if (!frame) frame = requestAnimationFrame(checkLights); };
-    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; start(); }, { threshold: .05 });
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(checkLights);
+    };
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        visible = entry.isIntersecting;
+        start();
+      },
+      { threshold: 0.05 },
+    );
     observer.observe(stage.current);
     const resize = new ResizeObserver(checkLights);
     resize.observe(stage.current);
     window.addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("visibilitychange", start);
     media.addEventListener("change", start);
-    paint(); checkLights();
+    paint();
+    checkLights();
     return () => {
-      tween?.kill(); lightTween?.kill(); ring?.dispose(); cancelAnimationFrame(frame);
-      observer.disconnect(); resize.disconnect();
+      tween?.kill();
+      lightTween?.kill();
+      ring?.dispose();
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      resize.disconnect();
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("visibilitychange", start);
       media.removeEventListener("change", start);
@@ -156,22 +201,34 @@ export default function GrowthStories() {
       />
       <div className="orbit-viewport">
         <div className="orbit-stage" ref={stage}>
-          <canvas ref={canvas} className="results-ring-canvas" role="img" aria-label="Rotating metallic results ring. Select a card to bring its results to the front." />
+          <canvas
+            ref={canvas}
+            className="results-ring-canvas"
+            role="img"
+            aria-label="Rotating metallic results ring. Select a card to bring its results to the front."
+          />
           <div className="ring-accessible-data">
-            {stories.map(story => <p key={story.name}>{story.name}: {story.metrics.map((value, i) => value + " " + ["Sales", "Spend", story.finalLabel || "ROAS"][i]).join(", ")}</p>)}
+            {stories.map((story) => (
+              <p key={story.name}>
+                {story.name}:{" "}
+                {story.metrics
+                  .map(
+                    (value, i) =>
+                      value +
+                      " " +
+                      ["Sales", "Spend", story.finalLabel || "ROAS"][i],
+                  )
+                  .join(", ")}
+              </p>
+            ))}
           </div>
         </div>
       </div>
       <div className="orbit-footer">
-        <div
-          className="orbit-story"
-          key={active}
-          aria-live="off"
-        >
+        <div className="orbit-story" key={active} aria-live="off">
           <h3>{stories[active].title}</h3>
           <p>{stories[active].description}</p>
         </div>
-
       </div>
     </section>
   );

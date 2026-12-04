@@ -1,29 +1,25 @@
 ﻿"use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
 export default function HeroVisual() {
   const root = useRef(null);
-  const controller = useRef(null);
-  const [paused, setPaused] = useState(false);
   useEffect(() => {
     let disposed = false;
     let cleanup;
     import("./coinScene").then(({ createCoinScene }) => {
       if (disposed) return;
-      const scene = createCoinScene(root.current, setPaused);
+      const scene = createCoinScene(root.current);
       if (!scene) {
         root.current?.setAttribute("data-unavailable", "true");
         return;
       }
-      controller.current = scene;
       cleanup = scene.dispose;
-      setPaused(scene.paused);
     }).catch(() => {
       if (disposed) return;
       root.current?.setAttribute("data-unavailable", "true");
     });
-    return () => { disposed = true; cleanup?.(); controller.current = null; };
+    return () => { disposed = true; cleanup?.(); };
   }, []);
   return (
     <div className="hero-visual" ref={root}>
@@ -44,12 +40,6 @@ export default function HeroVisual() {
         <path data-motion-path fill="none" stroke="none" d="M330 505 C450 640 560 690 700 680 C1080 680 1170 390 1510 340" />
       </svg>
       <div className="coin-canvas" aria-hidden="true" />
-      <button className="motion-toggle" type="button" aria-label={paused ? "Play animation" : "Pause animation"} aria-pressed={paused} onClick={() => {
-        if (!controller.current) return;
-        const next = !paused;
-        controller.current.setPaused(next);
-        setPaused(next);
-      }}><span aria-hidden="true">{paused ? "▶" : "Ⅱ"}</span></button>
     </div>
   );
 }
