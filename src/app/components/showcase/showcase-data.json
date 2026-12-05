@@ -1,0 +1,243 @@
+{
+  "eyebrow": "THE SHOWCASE",
+  "title": "Work that stands out.",
+  "titleAccent": "",
+  "description": "Digital experiences, brand stories and campaigns. Explore a few directions.",
+  "categories": [
+    {
+      "id": "all",
+      "label": "All work"
+    },
+    {
+      "id": "digital",
+      "label": "Website & digital"
+    },
+    {
+      "id": "social",
+      "label": "Social media"
+    },
+    {
+      "id": "brand",
+      "label": "Brand creatives"
+    },
+    {
+      "id": "video",
+      "label": "Videos"
+    },
+    {
+      "id": "performance",
+      "label": "Performance marketing"
+    }
+  ],
+  "projects": [
+    {
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "imagePosition": "center top",
+      "imageFit": "cover",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "videoUrl": "",
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot",
+      "id": "cupid-clothings",
+      "brand": "Cupid Clothings",
+      "title": "Plus-size fashion, made for everyday comfort",
+      "description": "Plus-size clothing and everyday essentials in India, with monthly sales of ₹20 lakh+.",
+      "thumbnail": "/shocaseimg/CupidShow.webp",
+      "imageAlt": "Cupid Clothings plus-size fashion ecommerce website, full-page preview",
+      "workUrl": "https://cupidclothings.com",
+      "liveUrl": "https://cupidclothings.com",
+      "salesSource": "Monthly sales figure supplied by the project owner.",
+      "keywords": [
+        "plus size clothing India",
+        "plus size fashion",
+        "plus size loungewear",
+        "inclusive fashion ecommerce"
+      ]
+    },
+    {
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "imagePosition": "center top",
+      "imageFit": "cover",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "videoUrl": "",
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot",
+      "id": "donmiller",
+      "brand": "Don Miller",
+      "title": "Leather essentials for work, travel and everyday life",
+      "description": "Leather belts, wallets and laptop bags from India, designed for work, travel and everyday style.",
+      "thumbnail": "/shocaseimg/DonmillerShow.webp",
+      "imageAlt": "Don Miller leather belts wallets and laptop bags ecommerce website, full-page preview",
+      "workUrl": "https://www.donmiller.in/",
+      "liveUrl": "https://www.donmiller.in/",
+      "keywords": [
+        "leather belts for men",
+        "leather wallets",
+        "leather laptop bags",
+        "leather accessories India",
+        "leather work bags"
+      ]
+    },
+    {
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "imagePosition": "center top",
+      "imageFit": "cover",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "videoUrl": "",
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot",
+      "id": "the-core",
+      "brand": "The Core",
+      "title": "Structured movement, at every stage",
+      "description": "Online postnatal fitness courses and Core memberships, combining Pilates, strength and breathwork.",
+      "thumbnail": "/shocaseimg/TheCoreShow.webp",
+      "imageAlt": "The Core postnatal fitness courses and membership website, full-page preview",
+      "workUrl": "https://thecore.fit/",
+      "liveUrl": "https://thecore.fit/",
+      "keywords": [
+        "postnatal fitness courses",
+        "online Pilates classes",
+        "core strength membership",
+        "women fitness programs"
+      ],
+      "contentSource": "https://thecore.fit/"
+    },
+    {
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "imagePosition": "center top",
+      "imageFit": "cover",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "videoUrl": "",
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot",
+      "id": "kurja-law",
+      "brand": "Kurja Law",
+      "title": "Clear counsel for complex legal matters",
+      "description": "A Delhi law practice offering litigation, dispute resolution and corporate advice with a client-first approach.",
+      "thumbnail": "/shocaseimg/KurjalawShow.webp",
+      "imageAlt": "Kurja Law litigation and legal advisory website, full-page preview",
+      "workUrl": "https://kurjalaw.com/",
+      "liveUrl": "https://kurjalaw.com/",
+      "keywords": [
+        "law firm Delhi",
+        "dispute resolution lawyers",
+        "corporate legal advisory",
+        "civil and commercial litigation"
+      ],
+      "contentSource": "https://www.kurjalaw.com/"
+    },
+    {
+      "id": "aster",
+      "brand": "Aster Skin",
+      "title": "A softer kind of statement",
+      "categoryIds": [
+        "social",
+        "brand"
+      ],
+      "label": "Social media / Brand",
+      "description": "A skincare storytelling concept pairing natural textures with product-first creative and a consistent visual voice.",
+      "thumbnail": "/images/showcase/skincare.jpg",
+      "imagePosition": "center",
+      "imageFit": "cover",
+      "imageAlt": "Skincare bottles styled with natural flowers and stone",
+      "workUrl": "",
+      "liveUrl": "",
+      "videoUrl": "",
+      "isConcept": true,
+      "imageSource": "https://www.pexels.com/photo/skincare-products-in-bottles-14438270/"
+    },
+    {
+      "id": "commerce",
+      "brand": "Commerce Lab",
+      "title": "A clearer view of growth",
+      "categoryIds": [
+        "performance"
+      ],
+      "label": "Performance marketing",
+      "description": "A reporting concept that brings campaign activity and store performance into one easy-to-read view.",
+      "thumbnail": "/Screenshots/gp3.webp",
+      "imagePosition": "center",
+      "imageFit": "contain",
+      "imageAlt": "Sales performance chart",
+      "workUrl": "",
+      "liveUrl": "",
+      "videoUrl": "",
+      "isConcept": true,
+      "imageSource": "Existing project asset"
+    },
+    {
+      "id": "north",
+      "brand": "North House",
+      "title": "Built to leave an impression",
+      "categoryIds": [
+        "brand"
+      ],
+      "label": "Brand creatives",
+      "description": "A restrained identity direction shaped around architectural details, confident typography and thoughtful space.",
+      "thumbnail": "/images/showcase/architecture.jpg",
+      "imagePosition": "left bottom",
+      "imageFit": "cover",
+      "imageAlt": "Architectural details for a brand identity concept",
+      "workUrl": "",
+      "liveUrl": "",
+      "videoUrl": "",
+      "isConcept": true,
+      "imageSource": "https://www.pexels.com/photo/exterior-of-modern-building-9411998/"
+    },
+    {
+      "id": "ritual",
+      "brand": "Everyday Ritual",
+      "title": "Small moments. A bigger story.",
+      "categoryIds": [
+        "video",
+        "social"
+      ],
+      "label": "Video / Social media",
+      "description": "A product-film direction built around daily rituals, close-up details and an unhurried editorial mood.",
+      "thumbnail": "/images/showcase/skincare.jpg",
+      "imagePosition": "right center",
+      "imageFit": "cover",
+      "imageAlt": "Product film concept poster featuring skincare products",
+      "workUrl": "",
+      "liveUrl": "",
+      "videoUrl": "",
+      "isConcept": true,
+      "imageSource": "https://www.pexels.com/photo/skincare-products-in-bottles-14438270/"
+    },
+    {
+      "id": "growth",
+      "brand": "Growth Collective",
+      "title": "From attention to action",
+      "categoryIds": [
+        "performance"
+      ],
+      "label": "Performance marketing",
+      "description": "A campaign review concept that keeps the focus on useful insights, clear reporting and the next decision.",
+      "thumbnail": "/Screenshots/gp8.webp",
+      "imagePosition": "center",
+      "imageFit": "contain",
+      "imageAlt": "Campaign performance dashboard",
+      "workUrl": "",
+      "liveUrl": "",
+      "videoUrl": "",
+      "isConcept": true,
+      "imageSource": "Existing project asset"
+    }
+  ]
+}

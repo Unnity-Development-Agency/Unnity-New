@@ -35,13 +35,20 @@ export default function Services() {
       let shown = false;
       let timer;
       const select = () => {
-        const index = Math.min(panels.length - 1, Math.max(0, Math.round(track.scrollLeft / Math.max(1, track.clientWidth))));
+        const viewport = track.getBoundingClientRect();
+        const index = panels.reduce((best, panel, i) => {
+          const rect = panel.getBoundingClientRect();
+          const visible = Math.max(0, Math.min(rect.right, viewport.right) - Math.max(rect.left, viewport.left));
+          return visible > best.visible ? { index: i, visible } : best;
+        }, { index: 0, visible: -1 }).index;
         if (index !== active) {
           active = index;
-          links.forEach((link, i) => {
-            if (i === index) link.setAttribute("aria-current", "step");
+          const panelId = panels[index].id;
+          links.forEach((link) => {
+            const selected = link.getAttribute("href") === `#${panelId}`;
+            if (selected) link.setAttribute("aria-current", "step");
             else link.removeAttribute("aria-current");
-            link.style.setProperty("--fill", i === index ? 1 : 0);
+            link.style.setProperty("--fill", selected ? 1 : 0);
           });
           const selected = links[index].getBoundingClientRect();
           const bounds = nav.getBoundingClientRect();
@@ -64,11 +71,14 @@ export default function Services() {
       }, { threshold: .3 });
       hintObserver.observe(track);
       track.addEventListener("scroll", select, { passive: true });
+      const resizeObserver = new ResizeObserver(select);
+      resizeObserver.observe(track);
       select();
       return () => {
         clearTimeout(timer);
         hintObserver.disconnect();
         track.removeEventListener("scroll", select);
+        resizeObserver.disconnect();
         setSwipeHint(false);
         links.forEach(link => {
           link.removeAttribute("aria-current");
@@ -109,7 +119,7 @@ export default function Services() {
             onToggle: (self) =>
               stage.classList.toggle("is-pinned", self.isActive),
             onUpdate: (self) => {
-              select(Math.min(4, Math.floor(self.progress * 5)));
+              select(Math.min(panels.length - 1, Math.floor(self.progress * panels.length + .15)));
               links.forEach((link, i) =>
                 link.style.setProperty(
                   "--fill",
@@ -137,7 +147,7 @@ export default function Services() {
             );
         }
         scroll.current = timeline.scrollTrigger;
-        select(Math.min(4, Math.floor(timeline.scrollTrigger.progress * 5)));
+        select(Math.min(panels.length - 1, Math.floor(timeline.scrollTrigger.progress * panels.length + .15)));
         return () => {
           scroll.current = null;
           stage.classList.remove("is-pinned");
@@ -162,8 +172,9 @@ export default function Services() {
     if (window.matchMedia("(max-width: 650px)").matches) {
       event.preventDefault();
       const track = root.current.querySelector(".service-panels");
+      const panel = track.querySelectorAll(".service-panel")[index];
       track.scrollTo({
-        left: index * track.clientWidth,
+        left: track.scrollLeft + panel.getBoundingClientRect().left - track.getBoundingClientRect().left,
         behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
       });
       setSwipeHint(false);

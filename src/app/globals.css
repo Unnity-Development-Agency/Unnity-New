@@ -1,4 +1,5 @@
 ﻿@import "tailwindcss";
+@import "./action-controls.css";
 :root {
   --background: #fdfcfe;
   --foreground: #170C37;

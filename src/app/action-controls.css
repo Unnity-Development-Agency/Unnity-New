@@ -1,0 +1,29 @@
+/* Shared pill shape and directional hover treatment for actions/navigation. */
+:root { --action-radius: 30px; }
+body :is(.primary-cta, .about-unnity-cta, .service-contact, .work-tabs button, .work-view, .work-explore, .work-controls button, .work-dialog-header button, .quote-submit, .quote-close, .quote-nudge, .wind-header nav a, .wind-header nav button, .wind-surface > button) {
+  border-radius: var(--action-radius) !important;
+  background-image: linear-gradient(90deg, var(--action-hover-fill, #ffffff20), var(--action-hover-fill, #ffffff20)) !important;
+  background-repeat: no-repeat !important;
+  background-position: left center !important;
+  background-size: 0% 100% !important;
+  transition: background-size 560ms cubic-bezier(.22,.61,.36,1), color 200ms ease, border-color 200ms ease, transform 350ms ease, opacity 250ms ease !important;
+}
+body :is(.work-view, .work-dialog-header button, .quote-nudge, .service-contact) { --action-hover-fill: #170c3714; }
+body .work-tabs button[aria-selected='true'], body .work-dialog .work-explore { --action-hover-fill: #170c3714; }
+body .wind-header nav > ul > li:last-child > a { --action-hover-fill: #d9cce9; }
+@media (hover: hover) {
+  body :is(.primary-cta, .about-unnity-cta, .service-contact, .work-tabs button, .work-view, .work-explore, .work-controls button, .work-dialog-header button, .quote-submit, .quote-close, .quote-nudge, .wind-header nav a, .wind-header nav button, .wind-surface > button):hover:not(:disabled) { background-size: 100% 100% !important; }
+}
+body :is(.primary-cta, .about-unnity-cta, .service-contact, .work-tabs button, .work-view, .work-explore, .work-controls button, .work-dialog-header button, .quote-submit, .quote-close, .quote-nudge, .wind-header nav a, .wind-header nav button, .wind-surface > button):focus-visible { background-size: 100% 100% !important; }
+@media (prefers-reduced-motion: reduce) {
+  body :is(.primary-cta, .about-unnity-cta, .service-contact, .work-tabs button, .work-view, .work-explore, .work-controls button, .work-dialog-header button, .quote-submit, .quote-close, .quote-nudge, .wind-header nav a, .wind-header nav button, .wind-surface > button) { transition: none !important; }
+}
+
+/* Keep the base steady while the hover layer travels across it. */
+body .primary-cta:hover { background-color: #2a1650; }
+body :is(.about-unnity-cta, .quote-submit):hover { background-color: #170c37; }
+body .service-contact:hover { background-color: #eee5f6; }
+body .work-explore:hover { background-color: #ffffff08; }
+body .work-tabs button:hover:not([aria-selected='true']), body .work-controls button:hover:not(:disabled) { background-color: transparent; }
+body .wind-header[data-particle-theme='true'] nav > ul > li > :is(a,button):hover { background-color: transparent; }
+body .wind-header[data-particle-theme='true'] nav > ul > li:last-child > a:hover { background-color: #f5f2f8; }

@@ -299,7 +299,6 @@ export default function QuoteWidget() {
       dialog.current?.querySelector("#quote-country")?.focus();
       return;
     }
-    // Future email/API integration goes here; no data is transmitted in preview mode.
     setPreview(true);
   }
 

@@ -97,7 +97,11 @@
 .service-copy h3 { font-size: clamp(30px, 3vw, 42px); line-height: 1.15; font-weight: 400; letter-spacing: -.03em; color: var(--service-title); }
 .service-chapter, .service-chapter > span:first-child, .service-lead, .service-description, .service-capabilities li, .service-visual figcaption, .service-visual figcaption span:last-child { color: var(--detail); }
 .service-description { font-size: 14px; line-height: 1.8; }
-.service-contact { color: inherit; }
+.service-contact { position: relative; overflow: hidden; min-height: 44px; padding: 12px 16px; border: 1px solid #d2c2e1; border-radius: 6px; background: #eee5f6; color: #38204d; font-weight: 500; transition: background .2s, box-shadow .2s, transform .2s; }
+.service-contact:hover { background: #e2d3ef; box-shadow: 0 4px 14px #25143818; transform: translateY(-2px); }
+.service-contact::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, #ffffff85 50%, transparent 70%); transform: translateX(-130%); pointer-events: none; }
+.service-panel[data-visible='true'] .service-contact::after { animation: service-button-invite 4.5s ease-in-out infinite; }
+@keyframes service-button-invite { 0%, 65% { transform: translateX(-130%); } 90%, 100% { transform: translateX(130%); } }
 .service-capabilities li, .service-contact { border-color: color-mix(in srgb, currentColor 25%, transparent); }
 .service-panel:nth-child(even) .service-copy, .service-panel:nth-child(even) .service-visual { order: initial; }
 .services-sequential .services-runway { height: calc(100svh - 100px + 750px); }
@@ -144,7 +148,7 @@
 
 @media (max-width: 650px) {
   .service-carousel { display: block; position: relative; margin: 0 -24px; }
-  .services .section-heading-title {
+  .services .section-heading .section-heading-title {
     max-width: 440px;
     margin-inline: auto;
     font-size: clamp(24px, 6.8vw, 32px);
@@ -219,4 +223,6 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .services-swipe-hint[data-visible="true"] .services-swipe-gesture svg { animation: none; }
+  .service-panel[data-visible='true'] .service-contact::after { animation: none; }
+  .service-contact:hover { transform: none; }
 }

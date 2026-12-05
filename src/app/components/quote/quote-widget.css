@@ -50,7 +50,7 @@
   align-items: center;
   gap: 7px;
   border: 1px solid #e2e6e3;
-  border-radius: 2px;
+  border-radius: 6px;
   padding: 7px 10px;
   background: #fafcfb;
   color: #365442;
@@ -118,7 +118,7 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   border: 1px solid #e2dbe9;
-  border-radius: 2px;
+  border-radius: 8px;
   background: #fff;
   color: #170c37;
   box-shadow: 0 20px 80px #170c3730;
@@ -127,10 +127,10 @@
 }
 .quote-dialog[open] {
   transform-origin: bottom right;
-  animation: quote-panel-in 320ms cubic-bezier(.22, 1, .36, 1) both;
+  animation: quote-panel-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 .quote-dialog[open][data-closing] {
-  animation: quote-panel-out 220ms cubic-bezier(.4, 0, 1, 1) both;
+  animation: quote-panel-out 220ms cubic-bezier(0.4, 0, 1, 1) both;
 }
 .quote-dialog::backdrop {
   background: #170c3730;
@@ -140,20 +140,40 @@
   animation: quote-backdrop-out 220ms ease-in both;
 }
 @keyframes quote-panel-in {
-  from { opacity: 0; transform: translateY(18px) scale(.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 @keyframes quote-panel-out {
-  from { opacity: 1; transform: translateY(0) scale(1); }
-  to { opacity: 0; transform: translateY(14px) scale(.98); }
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
 }
 @keyframes quote-backdrop-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 @keyframes quote-backdrop-out {
-  from { opacity: 1; }
-  to { opacity: 0; }
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
 }
 .quote-dialog::-webkit-scrollbar,
 .quote-country-list::-webkit-scrollbar {
@@ -186,7 +206,7 @@
   width: 30px;
   height: 30px;
   border: 1px solid #ffffff25;
-  border-radius: 2px;
+  border-radius: 6px;
   color: #eee8f5;
   background: transparent;
   cursor: pointer;
@@ -223,7 +243,7 @@
   min-width: 0;
   height: 49px;
   border: 2px solid #dcd4e4;
-  border-radius: 2px;
+  border-radius: 6px;
   background: #fff;
   color: #170c37;
   padding: 13px 14px;
@@ -352,7 +372,7 @@
   left: 0;
   width: 100%;
   border: 1px solid #dcd2e6;
-  border-radius: 2px;
+  border-radius: 8px;
   background: #fff;
   box-shadow: 0 8px 22px #170c371a;
   overflow: hidden;
@@ -393,7 +413,7 @@
   width: 100%;
   padding: 0 12px;
   border: 0;
-  border-radius: 2px;
+  border-radius: 6px;
   background: #fff;
   color: #3c2e4b;
   text-align: left;
@@ -431,7 +451,7 @@
   min-height: 48px;
   padding: 0 16px;
   border: 1px solid #170c37;
-  border-radius: 2px;
+  border-radius: 6px;
   background: #170c37;
   color: #f7f4fb;
   font-size: 13px;
@@ -452,7 +472,7 @@
   margin: 0;
   padding: 11px 13px;
   border: 1px solid #ded2e9;
-  border-radius: 2px;
+  border-radius: 6px;
   background: #f4eff9;
   color: #574368;
   font-size: 12px;
