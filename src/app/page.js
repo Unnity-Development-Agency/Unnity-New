@@ -1,10 +1,12 @@
-import { site } from "./site";
+﻿import { site } from "./site";
 import GatewayExperience from "./components/services/GatewayExperience";
 import Services from "./components/services/Services";
 import GrowthStories from "./components/GrowthStories";
 import LegacyHero from "./components/LegacyHero";
 import AboutUnnity from "./components/AboutUnnity";
 import Showcase from "./components/showcase/Showcase";
+import HowWeWork from "./components/HowWeWork";
+import ClientsSay from "./components/ClientSays";
 
 export default function Home() {
   return (
@@ -27,7 +29,9 @@ export default function Home() {
         <LegacyHero />
       </GatewayExperience>
       <Showcase />
-      <GrowthStories />
+      {/* <GrowthStories /> */}
+      <HowWeWork />
+      <ClientsSay />
     </main>
   );
 }

@@ -30,17 +30,26 @@ export default function Services() {
     media.add("(max-width: 650px)", () => {
       const track = host.querySelector(".service-panels");
       const nav = host.querySelector(".services-index");
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      );
       let active = -1;
       let shown = false;
       let timer;
       const select = () => {
         const viewport = track.getBoundingClientRect();
-        const index = panels.reduce((best, panel, i) => {
-          const rect = panel.getBoundingClientRect();
-          const visible = Math.max(0, Math.min(rect.right, viewport.right) - Math.max(rect.left, viewport.left));
-          return visible > best.visible ? { index: i, visible } : best;
-        }, { index: 0, visible: -1 }).index;
+        const index = panels.reduce(
+          (best, panel, i) => {
+            const rect = panel.getBoundingClientRect();
+            const visible = Math.max(
+              0,
+              Math.min(rect.right, viewport.right) -
+                Math.max(rect.left, viewport.left),
+            );
+            return visible > best.visible ? { index: i, visible } : best;
+          },
+          { index: 0, visible: -1 },
+        ).index;
         if (index !== active) {
           active = index;
           const panelId = panels[index].id;
@@ -53,7 +62,11 @@ export default function Services() {
           const selected = links[index].getBoundingClientRect();
           const bounds = nav.getBoundingClientRect();
           nav.scrollTo({
-            left: nav.scrollLeft + selected.left - bounds.left - (bounds.width - selected.width) / 2,
+            left:
+              nav.scrollLeft +
+              selected.left -
+              bounds.left -
+              (bounds.width - selected.width) / 2,
             behavior: reducedMotion.matches ? "instant" : "smooth",
           });
         }
@@ -63,12 +76,15 @@ export default function Services() {
           clearTimeout(timer);
         }
       };
-      const hintObserver = new IntersectionObserver(([entry]) => {
-        if (!entry.isIntersecting || shown) return;
-        shown = true;
-        setSwipeHint(true);
-        timer = setTimeout(() => setSwipeHint(false), 6200);
-      }, { threshold: .3 });
+      const hintObserver = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting || shown) return;
+          shown = true;
+          setSwipeHint(true);
+          timer = setTimeout(() => setSwipeHint(false), 6200);
+        },
+        { threshold: 0.3 },
+      );
       hintObserver.observe(track);
       track.addEventListener("scroll", select, { passive: true });
       const resizeObserver = new ResizeObserver(select);
@@ -80,7 +96,7 @@ export default function Services() {
         track.removeEventListener("scroll", select);
         resizeObserver.disconnect();
         setSwipeHint(false);
-        links.forEach(link => {
+        links.forEach((link) => {
           link.removeAttribute("aria-current");
           link.style.removeProperty("--fill");
         });
@@ -119,7 +135,12 @@ export default function Services() {
             onToggle: (self) =>
               stage.classList.toggle("is-pinned", self.isActive),
             onUpdate: (self) => {
-              select(Math.min(panels.length - 1, Math.floor(self.progress * panels.length + .15)));
+              select(
+                Math.min(
+                  panels.length - 1,
+                  Math.floor(self.progress * panels.length + 0.15),
+                ),
+              );
               links.forEach((link, i) =>
                 link.style.setProperty(
                   "--fill",
@@ -140,14 +161,19 @@ export default function Services() {
                 backgroundColor: tones[i],
                 color: i >= 3 ? "#fbf7ff" : "#251438",
                 "--detail": i >= 3 ? "#e5d9ee" : "#685279",
-                "--service-title": i >= 3 ? "#ffffff" : "#63457e",
+                "--service-title": i >= 3 ? "#ffffff" : "#252527",
                 duration: 0.45,
               },
               i - 0.45,
             );
         }
         scroll.current = timeline.scrollTrigger;
-        select(Math.min(panels.length - 1, Math.floor(timeline.scrollTrigger.progress * panels.length + .15)));
+        select(
+          Math.min(
+            panels.length - 1,
+            Math.floor(timeline.scrollTrigger.progress * panels.length + 0.15),
+          ),
+        );
         return () => {
           scroll.current = null;
           stage.classList.remove("is-pinned");
@@ -174,8 +200,13 @@ export default function Services() {
       const track = root.current.querySelector(".service-panels");
       const panel = track.querySelectorAll(".service-panel")[index];
       track.scrollTo({
-        left: track.scrollLeft + panel.getBoundingClientRect().left - track.getBoundingClientRect().left,
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+        left:
+          track.scrollLeft +
+          panel.getBoundingClientRect().left -
+          track.getBoundingClientRect().left,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "instant"
+          : "smooth",
       });
       setSwipeHint(false);
       return;
@@ -226,53 +257,65 @@ export default function Services() {
             ))}
           </nav>
           <div className="service-carousel">
-          <div className="services-swipe-hint" data-visible={swipeHint} aria-hidden="true">
-            <span className="services-swipe-gesture"><span className="services-swipe-trail" /><Hand size={23} strokeWidth={1.5} /></span>
-            <span>Swipe to explore</span>
-          </div>
-          <div className="service-panels" tabIndex={0} role="region" aria-label="Our services. On mobile, swipe left or right to explore.">
-            {services.map((service, i) => (
-              <article
-                className="service-panel"
-                id={`service-${service.id}`}
-                data-service={i}
-                key={service.id}
-                style={{ "--panel-tone": tones[i] }}
-                aria-labelledby={`title-${service.id}`}
-              >
-                <div className="service-copy">
-                  <p className="service-chapter">
-                    <span>0{i + 1}</span> / 05
-                  </p>
-                  <h3 id={`title-${service.id}`} tabIndex={-1}>
-                    {service.title}
-                  </h3>
-                  <p className="service-lead">{service.line}</p>
-                  <p className="service-description">{service.description}</p>
-                  <ul className="service-capabilities">
-                    {service.capabilities.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                  <a
-                    className="service-contact"
-                    href="https://calendly.com/sayam-unnity/30min"
-                  >
-                    Let’s talk about your project <ArrowUpRight size={17} />
-                  </a>
-                </div>
-                <figure
-                  className={`service-visual service-visual-${service.id}`}
+            <div
+              className="services-swipe-hint"
+              data-visible={swipeHint}
+              aria-hidden="true"
+            >
+              <span className="services-swipe-gesture">
+                <span className="services-swipe-trail" />
+                <Hand size={23} strokeWidth={1.5} />
+              </span>
+              <span>Swipe to explore</span>
+            </div>
+            <div
+              className="service-panels"
+              tabIndex={0}
+              role="region"
+              aria-label="Our services. On mobile, swipe left or right to explore."
+            >
+              {services.map((service, i) => (
+                <article
+                  className="service-panel"
+                  id={`service-${service.id}`}
+                  data-service={i}
+                  key={service.id}
+                  style={{ "--panel-tone": tones[i] }}
+                  aria-labelledby={`title-${service.id}`}
                 >
-                  <ServiceArtwork id={service.id} />
-                  <figcaption>
-                    <span>{service.visual}</span>
-                    <span>Animated concept</span>
-                  </figcaption>
-                </figure>
-              </article>
-            ))}
-          </div>
+                  <div className="service-copy">
+                    <p className="service-chapter">
+                      <span>0{i + 1}</span> / 05
+                    </p>
+                    <h3 id={`title-${service.id}`} tabIndex={-1}>
+                      {service.title}
+                    </h3>
+                    <p className="service-lead">{service.line}</p>
+                    <p className="service-description">{service.description}</p>
+                    <ul className="service-capabilities">
+                      {service.capabilities.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                    <a
+                      className="service-contact"
+                      href="https://calendly.com/sayam-unnity/30min"
+                    >
+                      Let’s talk about your project <ArrowUpRight size={17} />
+                    </a>
+                  </div>
+                  <figure
+                    className={`service-visual service-visual-${service.id}`}
+                  >
+                    <ServiceArtwork id={service.id} />
+                    <figcaption>
+                      <span>{service.visual}</span>
+                      <span>Animated concept</span>
+                    </figcaption>
+                  </figure>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </div>
