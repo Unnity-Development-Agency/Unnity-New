@@ -168,7 +168,7 @@ function Ribbons({ layerRef }) {
 
 function ReviewCard({ r }) {
   return (
-    <article className="flex h-[320px] w-[var(--cw)] shrink-0 flex-col justify-between rounded-[2px] border border-[#E8E5EC] bg-white p-6 shadow-[0_1px_2px_rgba(42,22,80,0.04),0_10px_28px_-14px_rgba(42,22,80,0.14)]">
+    <article className="flex h-[320px] w-[var(--cw)] shrink-0 snap-start flex-col justify-between rounded-[2px] border border-[#E8E5EC] bg-white p-6 shadow-[0_1px_2px_rgba(42,22,80,0.04),0_10px_28px_-14px_rgba(42,22,80,0.14)]">
       <div>
         <div className="flex items-center justify-between gap-3">
           <Stars className="text-[#F4B223]" />
@@ -213,12 +213,19 @@ export default function ClientsSay() {
   const trackRef = useRef(null);
   const ribbonRef = useRef(null);
   const barRef = useRef(null);
+  const scrollerRef = useRef(null);
   const [dims, setDims] = useState({ vh: 800, shift: 0 });
   const [reduce, setReduce] = useState(false);
+  const [compact, setCompact] = useState(false); // phones: no pinning, plain swipe row
+  const flat = reduce || compact;
 
   /* Measure how far the track has to travel */
   useEffect(() => {
     setReduce(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const mq = window.matchMedia("(max-width: 767px)");
+    const onMq = () => setCompact(mq.matches);
+    onMq();
+    mq.addEventListener("change", onMq);
     const measure = () => {
       const sticky = stickyRef.current;
       const track = trackRef.current;
@@ -230,14 +237,17 @@ export default function ClientsSay() {
     };
     measure();
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    return () => {
+      window.removeEventListener("resize", measure);
+      mq.removeEventListener("change", onMq);
+    };
   }, []);
 
   /* Scroll position → horizontal position. The page itself is never hijacked:
      a tall wrapper + sticky stage means vertical scrolling simply drives the row,
      and normal scrolling continues once the row reaches its end. */
   useEffect(() => {
-    if (reduce) return;
+    if (flat) return;
     let raf = 0;
     const update = () => {
       raf = 0;
@@ -265,7 +275,24 @@ export default function ClientsSay() {
       window.removeEventListener("resize", onScroll);
       if (raf) cancelAnimationFrame(raf);
     };
-  }, [dims, reduce]);
+  }, [dims, flat]);
+
+  /* Phones / reduced motion: plain swipe row, bar follows the swipe */
+  useEffect(() => {
+    if (!flat) return;
+    const sc = scrollerRef.current;
+    if (trackRef.current) trackRef.current.style.transform = "";
+    if (!sc) return;
+    const onScroll = () => {
+      const max = sc.scrollWidth - sc.clientWidth;
+      if (barRef.current) {
+        barRef.current.style.transform = `scaleX(${max > 0 ? Math.min(1, sc.scrollLeft / max) : 0})`;
+      }
+    };
+    onScroll();
+    sc.addEventListener("scroll", onScroll, { passive: true });
+    return () => sc.removeEventListener("scroll", onScroll);
+  }, [flat]);
 
   return (
     <section
@@ -273,7 +300,7 @@ export default function ClientsSay() {
       style={{
         fontFamily: FONT,
         backgroundColor: "#17171A",
-        height: reduce ? undefined : dims.vh + dims.shift,
+        height: flat ? undefined : dims.vh + dims.shift,
       }}
       className="relative"
     >
@@ -291,16 +318,16 @@ export default function ClientsSay() {
 
       <div
         ref={stickyRef}
-        style={{ height: reduce ? undefined : dims.vh }}
+        style={{ height: flat ? undefined : dims.vh }}
         className={
-          reduce
-            ? "relative overflow-hidden py-16"
+          flat
+            ? "relative overflow-hidden py-12"
             : "sticky top-0 overflow-hidden"
         }
       >
         <Ribbons layerRef={ribbonRef} />
 
-        <div className="relative flex h-full flex-col justify-center gap-10 md:gap-12">
+        <div className="relative flex h-full flex-col justify-center gap-8 md:gap-12">
           <header className="mx-auto max-w-2xl px-5 text-center">
             <h2 className="text-[clamp(30px,3.2vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-white">
               Our clients say
@@ -310,7 +337,14 @@ export default function ClientsSay() {
             </p>
           </header>
 
-          <div className={reduce ? "overflow-x-auto" : ""}>
+          <div
+            ref={scrollerRef}
+            className={
+              flat
+                ? "snap-x snap-mandatory scroll-pl-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                : ""
+            }
+          >
             <div
               ref={trackRef}
               className={[
@@ -326,7 +360,7 @@ export default function ClientsSay() {
             </div>
           </div>
 
-          {!reduce && (
+          {
             <div className="mx-auto w-full max-w-[1280px] px-5">
               <div className="h-[2px] w-full bg-white/20">
                 <div
@@ -336,7 +370,7 @@ export default function ClientsSay() {
                 />
               </div>
             </div>
-          )}
+          }
         </div>
       </div>
     </section>
