@@ -74,12 +74,12 @@ const initials = (name) =>
 
 function Stars({ className = "" }) {
   return (
-    <span className={`flex gap-[3px] ${className}`} aria-label="5 out of 5">
+    <span className={`flex gap-0.75 ${className}`} aria-label="5 out of 5">
       {Array.from({ length: 5 }).map((_, i) => (
         <svg
           key={i}
           viewBox="0 0 20 20"
-          className="h-[13px] w-[13px] fill-current"
+          className="h-3.25 w-3.25 fill-current"
           aria-hidden="true"
         >
           <path d="M10 1.6l2.5 5.6 6.1.6-4.6 4.1 1.4 6-5.4-3.2-5.4 3.2 1.4-6L1.4 7.8l6.1-.6L10 1.6z" />
@@ -168,7 +168,7 @@ function Ribbons({ layerRef }) {
 
 function ReviewCard({ r }) {
   return (
-    <article className="flex h-[320px] w-[var(--cw)] shrink-0 snap-start flex-col justify-between rounded-[2px] border border-[#E8E5EC] bg-white p-6 shadow-[0_1px_2px_rgba(42,22,80,0.04),0_10px_28px_-14px_rgba(42,22,80,0.14)]">
+    <article className="flex h-80 w-[var(--cw)] shrink-0 snap-start flex-col justify-between rounded-xs border border-[#E8E5EC] bg-white p-6 shadow-[0_1px_2px_rgba(42,22,80,0.04),0_10px_28px_-14px_rgba(42,22,80,0.14)]">
       <div>
         <div className="flex items-center justify-between gap-3">
           <Stars className="text-[#F4B223]" />
@@ -341,7 +341,7 @@ export default function ClientsSay() {
             ref={scrollerRef}
             className={
               flat
-                ? "snap-x snap-mandatory scroll-pl-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                ? "snap-x snap-mandatory scroll-pl-5 overflow-x-auto scrollbar-none [&::-webkit-scrollbar]:hidden"
                 : ""
             }
           >

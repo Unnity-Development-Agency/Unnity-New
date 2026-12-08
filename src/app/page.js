@@ -7,6 +7,9 @@ import AboutUnnity from "./components/AboutUnnity";
 import Showcase from "./components/showcase/Showcase";
 import HowWeWork from "./components/HowWeWork";
 import ClientsSay from "./components/ClientSays";
+import FAQ from "./components/FAQ";
+import Footer from "./components/Footer";
+import SeoContent from "./components/SeoContent";
 
 export default function Home() {
   return (
@@ -32,6 +35,9 @@ export default function Home() {
       {/* <GrowthStories /> */}
       <HowWeWork />
       <ClientsSay />
+      <FAQ />
+      <SeoContent />
+      <Footer />
     </main>
   );
 }
