@@ -1,0 +1,59 @@
+/* Work video cards: only what Tailwind can't express cleanly. */
+
+/* Paused cue (no icon library): ring + CSS triangle, centred on the video.
+   It never takes clicks, so the video's own controls keep working. */
+.wk-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  border: 1px solid #ffffff73;
+  border-radius: 50%;
+  background: #00000040;
+  pointer-events: none;
+  transition:
+    transform 400ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 250ms ease;
+}
+.wk-play::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-35%, -50%);
+  border-style: solid;
+  border-width: 9px 0 9px 14px;
+  border-color: transparent transparent transparent #ffffff;
+}
+/* hidden while the video plays */
+.wk-play[data-playing="true"] {
+  opacity: 0;
+  transform: scale(0.85);
+}
+
+/* Reveal: cards rise in one after another once the section is on screen. Set --d on the card. */
+.wk-card {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 600ms ease var(--d, 0ms),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms);
+}
+.wk-card.wk-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wk-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .wk-play {
+    transition: none;
+  }
+}

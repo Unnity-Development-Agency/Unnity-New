@@ -10,10 +10,13 @@ import ClientsSay from "./components/ClientSays";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 import SeoContent from "./components/SeoContent";
+import HomeMotion from "./components/HomeMotion";
+import "./home-refresh.css";
 
 export default function Home() {
   return (
-    <main id="main-content" tabIndex={-1}>
+    <main id="main-content" className="home-page" tabIndex={-1}>
+      <HomeMotion />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

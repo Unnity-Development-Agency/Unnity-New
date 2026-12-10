@@ -5,23 +5,37 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { navigation } from "./navigation";
+import { navigation, serviceGroups, SERVICES_BASE } from "./navigation";
 import "./header-motion.css";
+
+const isDesktop = () => window.matchMedia("(min-width: 1100px)").matches;
 
 export default function Header() {
   const pathname = usePathname();
   const root = useRef(null);
-  const workButton = useRef(null);
   const menuButton = useRef(null);
+  const triggers = useRef({}); // "services" | "work" -> trigger button (to return focus on Escape)
   const menuIsOpen = useRef(false);
+  const mobileOpenRef = useRef(false);
+  const openName = useRef(null);
+  const hoverTimer = useRef(0);
+  const lastPointer = useRef("mouse");
   const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [workOpen, setWorkOpen] = useState(false);
+  const [menu, setMenu] = useState(null); // null | "services" | "work"
 
   function closeMenus() {
     menuIsOpen.current = false;
+    mobileOpenRef.current = false;
+    openName.current = null;
     setMobileOpen(false);
-    setWorkOpen(false);
+    setMenu(null);
+  }
+
+  function showMenu(next) {
+    openName.current = next;
+    menuIsOpen.current = mobileOpenRef.current || next !== null;
+    setMenu(next);
   }
 
   useEffect(() => {
@@ -70,23 +84,30 @@ export default function Header() {
     const outside = (event) => {
       if (!root.current?.contains(event.target)) {
         menuIsOpen.current = false;
+        mobileOpenRef.current = false;
+        openName.current = null;
         setMobileOpen(false);
-        setWorkOpen(false);
+        setMenu(null);
       }
     };
     const escape = (event) => {
       if (event.key !== "Escape" || !menuIsOpen.current) return;
       const mobile = window.matchMedia("(max-width: 1099px)").matches;
+      const trigger = triggers.current[openName.current];
       menuIsOpen.current = false;
+      mobileOpenRef.current = false;
+      openName.current = null;
       setMobileOpen(false);
-      setWorkOpen(false);
-      (mobile ? menuButton : workButton).current?.focus();
+      setMenu(null);
+      (mobile ? menuButton.current : trigger)?.focus();
     };
     const desktop = window.matchMedia("(min-width: 1100px)");
     const onBreakpoint = () => {
       menuIsOpen.current = false;
+      mobileOpenRef.current = false;
+      openName.current = null;
       setMobileOpen(false);
-      setWorkOpen(false);
+      setMenu(null);
       setHidden(false);
     };
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -95,6 +116,7 @@ export default function Header() {
     desktop.addEventListener("change", onBreakpoint);
     return () => {
       cancelAnimationFrame(frame);
+      clearTimeout(hoverTimer.current);
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("pointerdown", outside);
       document.removeEventListener("keydown", escape);
@@ -102,13 +124,54 @@ export default function Header() {
     };
   }, []);
 
+  /* Desktop: hovering a dropdown item opens it; a short delay on leave stops flicker
+     while the pointer travels from the nav item into the panel. */
+  const hoverIn = (name) => (event) => {
+    if (event.pointerType !== "mouse" || !isDesktop()) return;
+    clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => showMenu(name), 70);
+  };
+  const hoverOut = (event) => {
+    if (event.pointerType !== "mouse" || !isDesktop()) return;
+    clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => showMenu(null), 170);
+  };
+  /* Click: a mouse click on desktop keeps the (already hover-opened) panel open;
+     touch, keyboard and the mobile menu toggle it. */
+  const onTrigger = (name) => (event) => {
+    const mouseOnDesktop =
+      isDesktop() && lastPointer.current === "mouse" && event.detail > 0;
+    showMenu(mouseOnDesktop ? name : menu === name ? null : name);
+  };
+
   const linkClass =
     "wind-item block rounded-md px-3 py-2.5 text-[15px] font-medium transition-colors hover:bg-[#0f032b]/5 hover:text-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]";
+
+  const chevron = (open) => (
+    <svg
+      className={`transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+      width="12"
+      height="12"
+      viewBox="0 0 12 12"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path
+        d="m3 4.5 3 3 3-3"
+        stroke="currentColor"
+        strokeWidth="1.3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+
   return (
     <>
       <div
-        className="h-[104px] shrink-0 max-[1099px]:h-[92px]"
+        // className="h-[104px] shrink-0 max-[1099px]:h-[92px]"
         aria-hidden="true"
+        className="shrink-0"
       />
       <a
         href="#main-content"
@@ -118,24 +181,40 @@ export default function Header() {
       </a>
       <header
         ref={root}
-        data-particle-theme={pathname === "/" ? "true" : undefined}
+        data-particle-theme={true}
         data-hidden={hidden}
         aria-hidden={hidden || undefined}
         inert={hidden || undefined}
         className="wind-header fixed inset-x-4 top-4 z-50 mx-auto max-w-[1200px] min-[1100px]:inset-x-8"
       >
-        <div onPointerMove={event => {
-          const rect = event.currentTarget.getBoundingClientRect();
-          event.currentTarget.style.setProperty("--nav-x", `${event.clientX - rect.left}px`);
-          event.currentTarget.style.setProperty("--nav-y", `${event.clientY - rect.top}px`);
-        }} className="wind-surface relative flex min-h-[68px] items-center justify-between gap-5 rounded-full border border-[#0f032b]/[0.08] bg-[#f8f5fc]/85 px-5 shadow-[0_5px_24px_rgba(15,3,43,0.035)] backdrop-blur-xl min-[1100px]:px-7">
+        <div
+          onPointerMove={(event) => {
+            const rect = event.currentTarget.getBoundingClientRect();
+            event.currentTarget.style.setProperty(
+              "--nav-x",
+              `${event.clientX - rect.left}px`,
+            );
+            event.currentTarget.style.setProperty(
+              "--nav-y",
+              `${event.clientY - rect.top}px`,
+            );
+          }}
+          className="wind-surface relative flex min-h-[68px] items-center justify-between gap-5 rounded-full border border-[#0f032b]/[0.08] bg-[#f8f5fc]/85 px-5 shadow-[0_5px_24px_rgba(15,3,43,0.035)] backdrop-blur-xl min-[1100px]:px-7"
+        >
           <Link
             href="/"
             onClick={closeMenus}
             aria-label="Unnity Media home"
             className="wind-item flex shrink-0 items-baseline gap-1.5 text-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]"
           >
-            <Image src="/images/unnity-logo.png" alt="Unnity" width={100} height={56} priority className="unnity-header-logo h-auto w-[100px]" />
+            <Image
+              src="/images/unnity-logo.png"
+              alt="Unnity"
+              width={100}
+              height={56}
+              priority
+              className="unnity-header-logo h-auto w-[100px]"
+            />
           </Link>
           <button
             ref={menuButton}
@@ -145,9 +224,9 @@ export default function Header() {
             aria-controls="primary-navigation"
             onClick={() => {
               const next = !mobileOpen;
+              mobileOpenRef.current = next;
               setMobileOpen(next);
-              setWorkOpen(false);
-              menuIsOpen.current = next;
+              showMenu(null);
             }}
             className="grid size-10 place-items-center rounded-md border border-[#0f032b]/10 text-[#0f032b] min-[1100px]:hidden"
           >
@@ -172,41 +251,152 @@ export default function Header() {
             className={`${mobileOpen ? "block" : "hidden"} absolute inset-x-0 top-[calc(100%+10px)] max-h-[calc(100svh-120px)] overflow-y-auto rounded-xl border border-[#0f032b]/10 bg-[#faf8fd]/95 p-3 shadow-[0_12px_32px_rgba(15,3,43,0.06)] backdrop-blur-xl min-[1100px]:static min-[1100px]:block min-[1100px]:overflow-visible min-[1100px]:border-0 min-[1100px]:bg-transparent min-[1100px]:p-0 min-[1100px]:shadow-none min-[1100px]:backdrop-blur-none`}
           >
             <ul className="flex flex-col gap-1 min-[1100px]:flex-row min-[1100px]:items-center min-[1100px]:gap-2">
-              {navigation.map((item) => (
-                <li key={item.label} className="relative">
-                  {item.children ? (
-                    <>
+              {navigation.map((item) => {
+                /* ---------- Services: full-width mega menu ---------- */
+                if (item.mega) {
+                  const open = menu === "services";
+                  return (
+                    // No `relative` here on purpose: the panel anchors to the whole header bar.
+                    <li
+                      key={item.label}
+                      onPointerEnter={hoverIn("services")}
+                      onPointerLeave={hoverOut}
+                    >
                       <button
-                        ref={workButton}
-                        type="button"
-                        aria-expanded={workOpen}
-                        aria-controls="work-navigation"
-                        onClick={() => {
-                          const next = !workOpen;
-                          setWorkOpen(next);
-                          menuIsOpen.current = mobileOpen || next;
+                        ref={(el) => {
+                          triggers.current.services = el;
                         }}
+                        type="button"
+                        aria-expanded={open}
+                        aria-controls="services-mega"
+                        onPointerDown={(e) => {
+                          lastPointer.current = e.pointerType;
+                        }}
+                        onClick={onTrigger("services")}
+                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${pathname.startsWith(SERVICES_BASE) ? "text-[#0f032b]" : "text-[#62586f]"}`}
+                      >
+                        {item.label}
+                        {chevron(open)}
+                      </button>
+
+                      <div
+                        id="services-mega"
+                        className="mega"
+                        data-open={open}
+                        inert={!open || undefined}
+                      >
+                        <div className="mega-inner">
+                          <div
+                            className="mega-panel"
+                            role="group"
+                            aria-label="Services"
+                          >
+                            <div className="mega-grid">
+                              {serviceGroups.map((group, gi) => (
+                                <section
+                                  key={group.title}
+                                  className="mega-col"
+                                  style={{ "--i": gi }}
+                                >
+                                  <header className="mega-head">
+                                    <h3 className="mega-title">
+                                      {group.title}
+                                    </h3>
+                                    <span
+                                      className="mega-count"
+                                      aria-label={`${group.items.length} services`}
+                                    >
+                                      {String(group.items.length).padStart(
+                                        2,
+                                        "0",
+                                      )}
+                                    </span>
+                                  </header>
+                                  <ul className="mega-list">
+                                    {group.items.map((service) => (
+                                      <li key={service.href}>
+                                        <Link
+                                          href={service.href}
+                                          onClick={closeMenus}
+                                          aria-current={
+                                            pathname === service.href
+                                              ? "page"
+                                              : undefined
+                                          }
+                                          className="mega-link"
+                                        >
+                                          <span
+                                            className="mega-dot"
+                                            aria-hidden="true"
+                                          />
+                                          <span className="mega-label">
+                                            {service.label}
+                                          </span>
+                                          {service.tag && (
+                                            <span
+                                              className={`mega-tag mega-tag--${service.tag.type}`}
+                                            >
+                                              {service.tag.label}
+                                            </span>
+                                          )}
+                                        </Link>
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </section>
+                              ))}
+                            </div>
+
+                            <div className="mega-foot">
+                              <p>
+                                Not sure what you need?{" "}
+                                <Link href="/contact" onClick={closeMenus}>
+                                  Book a free audit
+                                </Link>
+                              </p>
+                              <Link
+                                href={item.href}
+                                onClick={closeMenus}
+                                className="mega-all"
+                              >
+                                View all services
+                                <span aria-hidden="true">→</span>
+                              </Link>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  );
+                }
+
+                /* ---------- Small dropdown (See our work) ---------- */
+                if (item.children) {
+                  const open = menu === "work";
+                  return (
+                    <li
+                      key={item.label}
+                      className="relative"
+                      onPointerEnter={hoverIn("work")}
+                      onPointerLeave={hoverOut}
+                    >
+                      <button
+                        ref={(el) => {
+                          triggers.current.work = el;
+                        }}
+                        type="button"
+                        aria-expanded={open}
+                        aria-controls="work-navigation"
+                        onPointerDown={(e) => {
+                          lastPointer.current = e.pointerType;
+                        }}
+                        onClick={onTrigger("work")}
                         className={`${linkClass} flex w-full items-center justify-between gap-2 ${pathname.startsWith("/work/") ? "text-[#0f032b]" : "text-[#62586f]"}`}
                       >
                         {item.label}
-                        <svg
-                          className={`transition-transform duration-200 ${workOpen ? "rotate-180" : ""}`}
-                          width="12"
-                          height="12"
-                          viewBox="0 0 12 12"
-                          fill="none"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="m3 4.5 3 3 3-3"
-                            stroke="currentColor"
-                            strokeWidth="1.3"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                        </svg>
+                        {chevron(open)}
                       </button>
-                      {workOpen && (
+                      {open && (
                         <ul
                           id="work-navigation"
                           className="wind-dropdown mt-1 rounded-lg border border-[#0f032b]/[0.07] bg-[#fdfcfe] p-2 min-[1100px]:absolute min-[1100px]:left-0 min-[1100px]:top-[calc(100%+12px)] min-[1100px]:w-[262px] min-[1100px]:shadow-[0_12px_32px_rgba(15,3,43,0.07)]"
@@ -238,8 +428,13 @@ export default function Header() {
                           ))}
                         </ul>
                       )}
-                    </>
-                  ) : (
+                    </li>
+                  );
+                }
+
+                /* ---------- Plain link ---------- */
+                return (
+                  <li key={item.label} className="relative">
                     <Link
                       href={item.href}
                       onClick={closeMenus}
@@ -248,9 +443,9 @@ export default function Header() {
                     >
                       {item.label}
                     </Link>
-                  )}
-                </li>
-              ))}
+                  </li>
+                );
+              })}
               <li className="mt-2 border-t border-[#0f032b]/10 pt-3 min-[1100px]:ml-4 min-[1100px]:mt-0 min-[1100px]:border-0 min-[1100px]:pt-0">
                 <Link
                   href="/contact"

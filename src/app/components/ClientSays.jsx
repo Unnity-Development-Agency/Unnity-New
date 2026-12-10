@@ -297,6 +297,7 @@ export default function ClientsSay() {
   return (
     <section
       ref={outerRef}
+      aria-labelledby="clients-say-heading"
       style={{
         fontFamily: FONT,
         backgroundColor: "#17171A",
@@ -328,8 +329,8 @@ export default function ClientsSay() {
         <Ribbons layerRef={ribbonRef} />
 
         <div className="relative flex h-full flex-col justify-center gap-8 md:gap-12">
-          <header className="mx-auto max-w-2xl px-5 text-center">
-            <h2 className="text-[clamp(30px,3.2vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-white">
+          <header className="home-heading-surface mx-auto max-w-2xl px-5 text-center">
+            <h2 id="clients-say-heading" className="text-[clamp(30px,3.2vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-white">
               Our clients say
             </h2>
             <p className="mt-3 text-[14px] leading-relaxed text-white/65">

@@ -203,9 +203,9 @@ export default function FAQ() {
     >
       <style>{`@keyframes faqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
 
-      <div className="mx-auto grid max-w-[1280px] gap-8 lg:grid-cols-12 lg:gap-14">
+      <div className="home-faq-layout mx-auto grid max-w-[1280px] gap-8 lg:grid-cols-12 lg:gap-14">
         {/* Left: heading + category switcher */}
-        <div className="text-center lg:col-span-4 lg:self-start lg:sticky lg:top-24 lg:text-left">
+        <div className="home-faq-intro text-center lg:col-span-4 lg:self-start lg:sticky lg:top-24 lg:text-left">
           <h2 className="text-[clamp(30px,3.2vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-[#2A1650]">
             Frequently asked questions
           </h2>
@@ -217,7 +217,7 @@ export default function FAQ() {
           <div
             role="group"
             aria-label="FAQ categories"
-            className="-mx-5 mt-6 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:mt-8 lg:flex-col lg:gap-0 max-lg:[&>*:first-child]:ml-auto max-lg:[&>*:last-child]:mr-auto lg:overflow-visible lg:border-l lg:border-[#E3DFEA] lg:px-0 lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="home-faq-tabs -mx-5 mt-6 flex gap-2 overflow-x-auto px-5 pb-1 sm:-mx-8 sm:px-8 lg:mx-0 lg:mt-8 lg:flex-col lg:gap-0 max-lg:[&>*:first-child]:ml-auto max-lg:[&>*:last-child]:mr-auto lg:overflow-visible lg:border-l lg:border-[#E3DFEA] lg:px-0 lg:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {FAQ_DATA.map((c, i) => {
               const active = i === cat;

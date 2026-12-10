@@ -2,39 +2,30 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, ArrowUpRight, X } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 import data from "./showcase-data.json";
 import "./showcase.css";
+import { followCardPointer } from "../cardPointer";
+
+const HOVER_TONES = ["sage", "peach", "blue", "lilac", "rose", "mint", "sand", "lavender"];
 
 export default function Showcase() {
   const [active, setActive] = useState("all");
   const [project, setProject] = useState(null);
-  const [edges, setEdges] = useState({ start: true, end: false });
-  const track = useRef(null);
+  const [showAll, setShowAll] = useState(false);
+  const firstExtra = useRef(null);
   const tabs = useRef(null);
   const dialog = useRef(null);
   const projects = data.projects.filter(
     (item) => active === "all" || item.categoryIds.includes(active),
   );
+  const visibleProjects = showAll ? projects : projects.slice(0, 8);
 
   useEffect(() => {
-    const element = track.current;
-    element.scrollLeft = 0;
-    const update = () =>
-      setEdges({
-        start: element.scrollLeft <= 2,
-        end:
-          element.scrollLeft + element.clientWidth >= element.scrollWidth - 2,
-      });
-    const observer = new ResizeObserver(update);
-    observer.observe(element);
-    element.addEventListener("scroll", update, { passive: true });
-    update();
-    return () => {
-      observer.disconnect();
-      element.removeEventListener("scroll", update);
-    };
-  }, [active]);
+    if (!showAll || !firstExtra.current) return;
+    firstExtra.current.focus({ preventScroll: true });
+    firstExtra.current.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" });
+  }, [showAll]);
 
   useEffect(() => {
     if (!project) return;
@@ -47,6 +38,7 @@ export default function Showcase() {
 
   function select(category, button) {
     setActive(category);
+    setShowAll(false);
     const container = tabs.current;
     const bounds = container.getBoundingClientRect();
     const rect = button.getBoundingClientRect();
@@ -63,18 +55,6 @@ export default function Showcase() {
     return window.matchMedia("(prefers-reduced-motion: reduce)").matches
       ? "instant"
       : "smooth";
-  }
-  function scroll(direction) {
-    const element = track.current;
-    const card = element.querySelector("article");
-    if (card)
-      element.scrollBy({
-        left:
-          direction *
-          (card.getBoundingClientRect().width +
-            parseFloat(getComputedStyle(element).gap)),
-        behavior: motion(),
-      });
   }
   function preview(item) {
     setProject(item);
@@ -149,17 +129,22 @@ export default function Showcase() {
           </button>
         ))}
       </div>
+      <p className="work-mobile-hint">Swipe to explore projects &rarr;</p>
       <div
         id="work-panel"
         role="tabpanel"
         aria-labelledby={`work-tab-${active}`}
         tabIndex={0}
       >
-        <div className="work-track" ref={track} key={active}>
-          {projects.map((item) => (
+        <div className="work-track" key={active}>
+          {visibleProjects.map((item, index) => (
             <article
               className="work-card"
               key={item.id}
+              ref={index === 8 ? firstExtra : undefined}
+              tabIndex={-1}
+              data-hover-tone={HOVER_TONES[data.projects.indexOf(item) % HOVER_TONES.length]}
+              onPointerMove={followCardPointer}
               data-scroll-preview={item.scrollPreview || undefined}
               style={
                 item.scrollPreview
@@ -169,12 +154,13 @@ export default function Showcase() {
                   : undefined
               }
             >
+              <span className="work-card-sheen" aria-hidden="true" />
               <div className="work-thumbnail" data-fit={item.imageFit}>
                 <Image
                   src={item.thumbnail}
                   alt={item.imageAlt}
                   fill
-                  sizes="(max-width: 650px) 76vw, (max-width: 1000px) 38vw, 300px"
+                  sizes="(max-width: 650px) 78vw, (max-width: 1000px) 46vw, (max-width: 1300px) 23vw, 300px"
                   style={{
                     objectPosition: item.scrollPreview
                       ? undefined
@@ -210,9 +196,11 @@ export default function Showcase() {
               </div>
               <div className="work-card-info">
                 <p className="work-category">
+                  <span className="work-index">{String(index + 1).padStart(2, "0")}</span>
                   {item.label}
                   {item.isConcept ? " \u00b7 Concept" : ""}
                 </p>
+                <h3 className="work-project-title">{item.title}</h3>
                 <p className="work-description">{item.description}</p>
                 <div className="work-card-actions">
                   {item.liveUrl ? (
@@ -239,29 +227,16 @@ export default function Showcase() {
           ))}
         </div>
       </div>
-      <div className="work-footer">
-        <span aria-live="polite">
-          {String(projects.length).padStart(2, "0")} projects{" "}
-          <span className="work-swipe-note">· Swipe to explore</span>
-        </span>
-        <div className="work-controls">
-          <button
-            type="button"
-            aria-label="Previous projects"
-            disabled={edges.start}
-            onClick={() => scroll(-1)}
-          >
-            <ArrowLeft size={18} />
-          </button>
-          <button
-            type="button"
-            aria-label="Next projects"
-            disabled={edges.end}
-            onClick={() => scroll(1)}
-          >
-            <ArrowRight size={18} />
+      {visibleProjects.length < projects.length && (
+        <div className="work-load-more">
+          <button type="button" onClick={() => setShowAll(true)} aria-controls="work-panel">
+            Explore more <ArrowUpRight size={17} aria-hidden="true" />
           </button>
         </div>
+      )}
+      <div className="work-footer">
+        <span aria-live="polite">Showing {visibleProjects.length} of {projects.length} projects</span>
+        <a className="work-contact" href="/contact">Your project could be next <ArrowUpRight size={18} /></a>
       </div>
       <dialog
         ref={dialog}

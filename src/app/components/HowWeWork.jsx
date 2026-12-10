@@ -224,12 +224,12 @@ export default function HowWeWork() {
     <section
       ref={sectionRef}
       style={{ fontFamily: FONT, backgroundColor: BRAND }}
-      className="relative isolate overflow-hidden px-5 py-14 text-white sm:px-8 md:py-16"
+      className="home-process relative isolate overflow-hidden px-5 py-14 text-white sm:px-8 md:py-16"
     >
       <Flowers />
 
       <div className="relative mx-auto max-w-[1280px] overflow-hidden">
-        <header className="mx-auto max-w-2xl text-center">
+        <header className="home-heading-surface mx-auto max-w-2xl text-center">
           <h2 className="text-[clamp(30px,3.0vw,42px)] font-normal leading-[1.1] tracking-[-0.02em]">
             How we work with you
           </h2>

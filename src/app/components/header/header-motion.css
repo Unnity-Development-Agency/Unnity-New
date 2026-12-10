@@ -1,29 +1,76 @@
 /* Brand header for the homepage, with a soft ivory contact action. */
-.wind-header[data-particle-theme="true"] { max-width:1248px; top:24px; }
-.wind-header[data-particle-theme="true"] .unnity-header-logo { filter:brightness(0) invert(1); }
+.wind-header[data-particle-theme="true"] {
+  max-width: 1248px;
+  top: 24px;
+}
+.wind-header[data-particle-theme="true"] .unnity-header-logo {
+  filter: brightness(0) invert(1);
+}
 .wind-header[data-particle-theme="true"] .wind-surface {
-  isolation:isolate; background:#170C37; border:1px solid #ffffff1a;
-  box-shadow:inset 0 1px 0 #ffffff0c,0 8px 24px #170c371a;
-  backdrop-filter:none;
+  isolation: isolate;
+  background: #170c37;
+  border: 1px solid #ffffff1a;
+  box-shadow:
+    inset 0 1px 0 #ffffff0c,
+    0 8px 24px #170c371a;
+  backdrop-filter: none;
 }
 .wind-header[data-particle-theme="true"] .wind-surface::before {
-  content:""; position:absolute; z-index:-1; inset:0; pointer-events:none; border-radius:inherit;
-  background:radial-gradient(220px 100px at var(--nav-x,50%) var(--nav-y,0px),#ffffff0a,transparent 70%);
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(
+    220px 100px at var(--nav-x, 50%) var(--nav-y, 0px),
+    #ffffff0a,
+    transparent 70%
+  );
 }
 .wind-header[data-particle-theme="true"] .wind-surface > a,
-.wind-header[data-particle-theme="true"] .wind-surface > button { color:#f7f4fb; border-color:#ffffff30; }
-.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button) { color:#e4ddec; }
-.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button):hover,
-.wind-header[data-particle-theme="true"] nav > ul > li > [aria-current="page"] { color:#fff; background:#ffffff0d; }
-.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a {
-  background:#f5f2f8; color:#170C37; border-radius:30px; box-shadow:inset 0 0 0 1px #ffffff80;
+.wind-header[data-particle-theme="true"] .wind-surface > button {
+  color: #f7f4fb;
+  border-color: #ffffff30;
 }
-.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a:hover { background:#fff; color:#170C37; }
-.wind-header[data-particle-theme="true"] .wind-surface > :is(a,button):focus-visible,
-.wind-header[data-particle-theme="true"] nav > ul > li > :is(a,button):focus-visible { outline:2px solid #f5f2f8; outline-offset:4px; }
-@media(max-width:1099px) {
-  .wind-header[data-particle-theme="true"] { top:16px; }
-  .wind-header[data-particle-theme="true"] nav { background:#170C37; border-color:#ffffff26; box-shadow:0 12px 28px #170c3726; }
+.wind-header[data-particle-theme="true"] nav > ul > li > :is(a, button) {
+  color: #e4ddec;
+}
+.wind-header[data-particle-theme="true"] nav > ul > li > :is(a, button):hover,
+.wind-header[data-particle-theme="true"] nav > ul > li > [aria-current="page"] {
+  color: #fff;
+  background: #ffffff0d;
+}
+.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a {
+  background: #f5f2f8;
+  color: #170c37;
+  border-radius: 30px;
+  box-shadow: inset 0 0 0 1px #ffffff80;
+}
+.wind-header[data-particle-theme="true"] nav > ul > li:last-child > a:hover {
+  background: #fff;
+  color: #170c37;
+}
+.wind-header[data-particle-theme="true"]
+  .wind-surface
+  > :is(a, button):focus-visible,
+.wind-header[data-particle-theme="true"]
+  nav
+  > ul
+  > li
+  > :is(a, button):focus-visible {
+  outline: 2px solid #f5f2f8;
+  outline-offset: 4px;
+}
+@media (max-width: 1099px) {
+  .wind-header[data-particle-theme="true"] {
+    top: 16px;
+  }
+  .wind-header[data-particle-theme="true"] nav {
+    background: #170c37;
+    border-color: #ffffff26;
+    box-shadow: 0 12px 28px #170c3726;
+  }
 }
 
 .wind-surface {
@@ -80,6 +127,291 @@
     transform: translateY(0);
   }
 }
+
+/* =====================================================================
+   Services mega menu
+   Neutral on purpose (white panel, grey text, near-black accents) so the
+   brand purple stays in the header only. Desktop: a panel as wide as the
+   header bar. Mobile: an accordion inside the mobile menu.
+   ===================================================================== */
+.mega {
+  --mg-bg: #ffffff;
+  --mg-border: #e4e4e7;
+  --mg-shadow: 0 24px 56px -24px #0000003d, 0 2px 6px #0000000d;
+  --mg-strong: #111114;
+  --mg-text: #5a5a62;
+  --mg-muted: #8c8c95;
+  --mg-line: #ececef;
+  --mg-rule: #111114;
+  --mg-hover: #f4f4f5;
+  --mg-foot: #f7f7f8;
+  --mg-tag-bg: #ececef;
+  --mg-tag-fg: #3a3a40;
+  --mg-hot-bg: #111114;
+  --mg-hot-fg: #ffffff;
+  font-family:
+    "Geist",
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+
+/* Column heading: a solid rule + bold title, clearly above the lighter links */
+.mega-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 2px solid var(--mg-rule);
+}
+.mega-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--mg-strong);
+}
+.mega-count {
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--mg-muted);
+}
+.mega-list {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.mega-link {
+  display: flex;
+  align-items: center;
+  margin: 0 -10px;
+  padding: 8px 10px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--mg-text);
+  text-decoration: none;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease;
+}
+.mega-link:hover,
+.mega-link:focus-visible,
+.mega-link[aria-current="page"] {
+  color: var(--mg-strong);
+  background: var(--mg-hover);
+}
+.mega-link:focus-visible {
+  outline: 2px solid var(--mg-strong);
+  outline-offset: 1px;
+}
+/* a small dot grows in from nothing and pushes the label across */
+.mega-dot {
+  flex: none;
+  width: 0;
+  height: 5px;
+  margin-right: 0;
+  border-radius: 50%;
+  background: var(--mg-strong);
+  opacity: 0;
+  transition:
+    width 320ms cubic-bezier(0.16, 1, 0.3, 1),
+    margin 320ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 240ms ease;
+}
+.mega-link:hover .mega-dot,
+.mega-link:focus-visible .mega-dot,
+.mega-link[aria-current="page"] .mega-dot {
+  width: 5px;
+  margin-right: 9px;
+  opacity: 1;
+}
+.mega-label {
+  flex: 1;
+  min-width: 0;
+}
+.mega-tag {
+  flex: none;
+  margin-left: 10px;
+  padding: 3px 7px;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.mega-tag--new {
+  background: var(--mg-tag-bg);
+  color: var(--mg-tag-fg);
+}
+.mega-tag--hot {
+  background: var(--mg-hot-bg);
+  color: var(--mg-hot-fg);
+}
+.mega-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--mg-foot);
+  border-top: 1px solid var(--mg-line);
+  font-size: 13px;
+  color: var(--mg-muted);
+}
+.mega-foot p {
+  margin: 0;
+}
+.mega-foot a {
+  color: var(--mg-strong);
+  text-decoration: underline;
+  text-decoration-color: #00000026;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 200ms ease;
+}
+.mega-foot a:hover {
+  text-decoration-color: var(--mg-strong);
+}
+.mega-foot .mega-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.mega-foot .mega-all span {
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.mega-foot .mega-all:hover span {
+  transform: translateX(4px);
+}
+
+/* ---------- Desktop: panel as wide as the header ---------- */
+@media (min-width: 1100px) {
+  .mega {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    z-index: 60;
+    padding-top: 12px; /* invisible bridge so the pointer can travel from the nav item into the panel */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate3d(0, -10px, 0) scale(0.985);
+    transform-origin: 50% 0;
+    transition:
+      opacity 240ms ease,
+      transform 420ms cubic-bezier(0.16, 1, 0.3, 1),
+      visibility 0s linear 420ms;
+  }
+  .mega[data-open="true"] {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    transition:
+      opacity 260ms ease,
+      transform 460ms cubic-bezier(0.16, 1, 0.3, 1),
+      visibility 0s;
+  }
+  .mega-panel {
+    padding: 28px 32px 0;
+    overflow: hidden auto;
+    max-height: calc(100svh - 140px);
+    overscroll-behavior: contain;
+    background: var(--mg-bg);
+    border: 1px solid var(--mg-border);
+    border-radius: 4px;
+    box-shadow: var(--mg-shadow);
+  }
+  .mega-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+  /* columns rise in one after another */
+  .mega-col {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+    transition:
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+  .mega[data-open="true"] .mega-col {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 420ms ease calc(var(--i) * 50ms + 80ms),
+      transform 560ms cubic-bezier(0.16, 1, 0.3, 1) calc(var(--i) * 50ms + 80ms);
+  }
+  .mega-foot {
+    margin: 26px -32px 0;
+    padding: 16px 32px;
+  }
+}
+
+/* ---------- Mobile: accordion inside the menu ---------- */
+@media (max-width: 1099px) {
+  .mega {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 420ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .mega[data-open="true"] {
+    grid-template-rows: 1fr;
+  }
+  .mega-inner {
+    min-height: 0;
+    overflow: hidden;
+  }
+  .mega-panel {
+    padding: 8px 6px 4px;
+  }
+  .mega-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 18px;
+  }
+  .mega-head {
+    border-top-width: 1px;
+  }
+  .mega-foot {
+    margin-top: 14px;
+    padding: 12px 10px;
+    border: 0;
+    border-radius: 2px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  /* the homepage mobile menu is dark, so flip the neutrals */
+  .wind-header[data-particle-theme="true"] .mega {
+    --mg-strong: #ffffff;
+    --mg-text: #d4d4d8;
+    --mg-muted: #a1a1aa;
+    --mg-line: #ffffff1f;
+    --mg-rule: #ffffff59;
+    --mg-hover: #ffffff0f;
+    --mg-foot: #ffffff0a;
+    --mg-tag-bg: #ffffff1f;
+    --mg-tag-fg: #e4e4e7;
+    --mg-hot-bg: #ffffff;
+    --mg-hot-fg: #111114;
+  }
+  .wind-header[data-particle-theme="true"] .mega-foot a {
+    text-decoration-color: #ffffff40;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .wind-surface,
   .wind-item {
@@ -92,5 +424,19 @@
   }
   .wind-dropdown {
     animation: none;
+  }
+  .mega,
+  .mega-col,
+  .mega-dot,
+  .mega-link,
+  .mega-foot .mega-all span {
+    transition: none !important;
+  }
+  .mega {
+    transform: none !important;
+  }
+  .mega-col {
+    opacity: 1;
+    transform: none;
   }
 }

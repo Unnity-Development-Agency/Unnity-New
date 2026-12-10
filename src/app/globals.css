@@ -2,8 +2,8 @@
 @import "./action-controls.css";
 :root {
   --background: #fdfcfe;
-  --foreground: #170C37;
-  --brand: #170C37;
+  --foreground: #170c37;
+  --brand: #170c37;
 }
 @theme inline {
   --color-background: var(--background);
@@ -38,8 +38,18 @@ body {
   margin: 0 auto;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 8% 48%, #89749f45 0%, #89749f20 30%, transparent 64%),
-    radial-gradient(ellipse at 94% 58%, #a58bc95c 0%, #a58bc928 32%, transparent 66%),
+    radial-gradient(
+      ellipse at 8% 48%,
+      #89749f45 0%,
+      #89749f20 30%,
+      transparent 64%
+    ),
+    radial-gradient(
+      ellipse at 94% 58%,
+      #a58bc95c 0%,
+      #a58bc928 32%,
+      transparent 66%
+    ),
     linear-gradient(180deg, #fdfcfe 0%, #f7f2fc 60%, #f0e8f8 100%);
 }
 .hero-copy {
@@ -148,9 +158,21 @@ button:focus-visible {
 .hero-scroller {
   overflow: hidden;
   padding: 21px 0;
-  background: linear-gradient(100deg, #faf7ff00, #f1e8ffb3 35%, #faf3ffc9 65%, #faf7ff00);
+  background: linear-gradient(
+    100deg,
+    #faf7ff00,
+    #f1e8ffb3 35%,
+    #faf3ffc9 65%,
+    #faf7ff00
+  );
   border-block: 1px solid #a77cdb20;
-  mask-image: linear-gradient(to right, transparent, black 7%, black 93%, transparent);
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 7%,
+    black 93%,
+    transparent
+  );
 }
 .hero-scroller-track {
   display: flex;
@@ -177,11 +199,19 @@ button:focus-visible {
   font-weight: 500;
   letter-spacing: -0.025em;
 }
-.service-tone-0 { color: #2a1650; }
-.service-tone-1 { color: #8751cf; }
-.service-tone-2 { color: #a342af; }
+.service-tone-0 {
+  color: #2a1650;
+}
+.service-tone-1 {
+  color: #8751cf;
+}
+.service-tone-2 {
+  color: #a342af;
+}
 .hero-scroller-service > span:first-child {
-  transition: color 180ms ease, text-shadow 180ms ease;
+  transition:
+    color 180ms ease,
+    text-shadow 180ms ease;
 }
 .hero-scroller-service:hover > span:first-child {
   color: #7136bd;
@@ -195,10 +225,17 @@ button:focus-visible {
   transform: rotate(20deg);
 }
 .hero-scroller:hover .hero-scroller-track,
-.hero-scroller:focus-within .hero-scroller-track { animation-play-state: paused; }
-.hero-scroller:focus-visible { outline: 2px solid #a58bc9; outline-offset: -4px; }
+.hero-scroller:focus-within .hero-scroller-track {
+  animation-play-state: paused;
+}
+.hero-scroller:focus-visible {
+  outline: 2px solid #a58bc9;
+  outline-offset: -4px;
+}
 @keyframes hero-service-scroll {
-  to { transform: translateX(-50%); }
+  to {
+    transform: translateX(-50%);
+  }
 }
 @media (min-width: 1500px) {
   .hero-copy {
@@ -230,7 +267,9 @@ button:focus-visible {
   }
 }
 @media (max-width: 1099px) {
-  .hero { --hero-copy-offset: 37px; }
+  .hero {
+    --hero-copy-offset: 37px;
+  }
 }
 @media (max-width: 1000px) {
   .hero {
@@ -240,7 +279,7 @@ button:focus-visible {
   }
   .hero-copy {
     position: relative;
-    top: auto;
+    top: 80px;
     left: auto;
     right: auto;
     width: 100%;
@@ -323,9 +362,17 @@ button:focus-visible {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero-scroller { overflow-x: auto; mask-image: none; }
-  .hero-scroller-track { animation: none; will-change: auto; }
-  .hero-scroller-group[aria-hidden="true"] { display: none; }
+  .hero-scroller {
+    overflow-x: auto;
+    mask-image: none;
+  }
+  .hero-scroller-track {
+    animation: none;
+    will-change: auto;
+  }
+  .hero-scroller-group[aria-hidden="true"] {
+    display: none;
+  }
   *,
   *::before,
   *::after {
