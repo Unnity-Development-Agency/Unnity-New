@@ -5,8 +5,9 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { navigation, serviceGroups, SERVICES_BASE } from "./navigation";
+import { navigation, SERVICES_BASE } from "./navigation";
 import "./header-motion.css";
+import ServicesMenu from "./ServicesMenu";
 
 const isDesktop = () => window.matchMedia("(min-width: 1100px)").matches;
 
@@ -291,78 +292,7 @@ export default function Header() {
                             role="group"
                             aria-label="Services"
                           >
-                            <div className="mega-grid">
-                              {serviceGroups.map((group, gi) => (
-                                <section
-                                  key={group.title}
-                                  className="mega-col"
-                                  style={{ "--i": gi }}
-                                >
-                                  <header className="mega-head">
-                                    <h3 className="mega-title">
-                                      {group.title}
-                                    </h3>
-                                    <span
-                                      className="mega-count"
-                                      aria-label={`${group.items.length} services`}
-                                    >
-                                      {String(group.items.length).padStart(
-                                        2,
-                                        "0",
-                                      )}
-                                    </span>
-                                  </header>
-                                  <ul className="mega-list">
-                                    {group.items.map((service) => (
-                                      <li key={service.href}>
-                                        <Link
-                                          href={service.href}
-                                          onClick={closeMenus}
-                                          aria-current={
-                                            pathname === service.href
-                                              ? "page"
-                                              : undefined
-                                          }
-                                          className="mega-link"
-                                        >
-                                          <span
-                                            className="mega-dot"
-                                            aria-hidden="true"
-                                          />
-                                          <span className="mega-label">
-                                            {service.label}
-                                          </span>
-                                          {service.tag && (
-                                            <span
-                                              className={`mega-tag mega-tag--${service.tag.type}`}
-                                            >
-                                              {service.tag.label}
-                                            </span>
-                                          )}
-                                        </Link>
-                                      </li>
-                                    ))}
-                                  </ul>
-                                </section>
-                              ))}
-                            </div>
-
-                            <div className="mega-foot">
-                              <p>
-                                Not sure what you need?{" "}
-                                <Link href="/contact" onClick={closeMenus}>
-                                  Book a free audit
-                                </Link>
-                              </p>
-                              <Link
-                                href={item.href}
-                                onClick={closeMenus}
-                                className="mega-all"
-                              >
-                                View all services
-                                <span aria-hidden="true">→</span>
-                              </Link>
-                            </div>
+                            <ServicesMenu pathname={pathname} onNavigate={closeMenus} />
                           </div>
                         </div>
                       </div>

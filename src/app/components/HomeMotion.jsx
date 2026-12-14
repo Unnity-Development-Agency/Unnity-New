@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const CARDS = ".work-card, .expertise-card, [aria-labelledby='clients-say-heading'] article";
+const CARDS = ".work-card, .expertise-card, .wk-card, .ai-fit-card, .ai-format-composition, .web-type-card, .web-scope-item, .ai-video-hero-media, [aria-labelledby='clients-say-heading'] article";
 const CONTENT = [
   ".hero-copy > *",
   ".about-unnity-intro > *",
@@ -21,11 +21,22 @@ const CONTENT = [
   ".expertise-heading > *",
   ".expertise-card > :not(.expertise-sheen)",
   ".expertise-footer > *",
+  ".ai-video-hero-copy > *",
+  ".ai-section-heading > *",
+  ".wk-card h3",
+  ".ai-delivery-notes article",
+  ".ai-film-questions details",
+  ".web-hero-copy > *",
+  ".web-heading > *",
+  ".web-preview-wrap",
+  ".web-process-track > li",
+  ".web-readiness-grid > article",
+  ".web-faq-list > details",
 ].join(", ");
 
-export default function HomeMotion() {
+export default function HomeMotion({ rootSelector = ".home-page" }) {
   useEffect(() => {
-    const root = document.querySelector(".home-page");
+    const root = document.querySelector(rootSelector);
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (!root || !window.IntersectionObserver) return;
     let observer;
@@ -104,7 +115,7 @@ export default function HomeMotion() {
       preference.removeEventListener("change", start);
       root.removeEventListener("focusin", finishFocused);
     };
-  }, []);
+  }, [rootSelector]);
 
   return null;
 }

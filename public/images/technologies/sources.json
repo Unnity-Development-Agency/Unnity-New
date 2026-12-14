@@ -1,0 +1,236 @@
+[
+  {
+    "id": "react",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2387
+  },
+  {
+    "id": "tailwindcss",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 689
+  },
+  {
+    "id": "javascript",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1144
+  },
+  {
+    "id": "nextjs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 749
+  },
+  {
+    "id": "typescript",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 943
+  },
+  {
+    "id": "nodejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1806
+  },
+  {
+    "id": "python",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2300
+  },
+  {
+    "id": "redis",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redis/redis-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1728
+  },
+  {
+    "id": "mongodb",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5611
+  },
+  {
+    "id": "postgresql",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 9178
+  },
+  {
+    "id": "firebase",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/firebase/firebase-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1170
+  },
+  {
+    "id": "supabase",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1067
+  },
+  {
+    "id": "wordpress",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/wordpress/wordpress-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 7686
+  },
+  {
+    "id": "threejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/threejs/threejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3735
+  },
+  {
+    "id": "figma",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 585
+  },
+  {
+    "id": "git",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 778
+  },
+  {
+    "id": "docker",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4452
+  },
+  {
+    "id": "google",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/google/google-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1457
+  },
+  {
+    "id": "woocommerce",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/woocommerce/woocommerce-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1015
+  },
+  {
+    "id": "wix",
+    "url": "https://cdn.simpleicons.org/wix",
+    "source": "Simple Icons",
+    "bytes": 808
+  },
+  {
+    "id": "googleads",
+    "url": "https://cdn.simpleicons.org/googleads",
+    "source": "Simple Icons",
+    "bytes": 622
+  },
+  {
+    "id": "meta",
+    "url": "https://cdn.simpleicons.org/meta",
+    "source": "Simple Icons",
+    "bytes": 1339
+  },
+  {
+    "id": "shopify",
+    "url": "https://cdn.simpleicons.org/shopify",
+    "source": "Simple Icons",
+    "bytes": 1249
+  },
+  {
+    "id": "googleanalytics",
+    "url": "https://cdn.simpleicons.org/googleanalytics",
+    "source": "Simple Icons",
+    "bytes": 753
+  },
+  {
+    "id": "instagram",
+    "url": "https://cdn.simpleicons.org/instagram",
+    "source": "Simple Icons",
+    "bytes": 2116
+  },
+  {
+    "id": "snapchat",
+    "url": "https://cdn.simpleicons.org/snapchat",
+    "source": "Simple Icons",
+    "bytes": 1493
+  },
+  {
+    "id": "googlesearchconsole",
+    "url": "https://cdn.simpleicons.org/googlesearchconsole",
+    "source": "Simple Icons",
+    "bytes": 1083
+  },
+  {
+    "id": "youtube",
+    "url": "https://cdn.simpleicons.org/youtube",
+    "source": "Simple Icons",
+    "bytes": 474
+  },
+  {
+    "id": "blender",
+    "url": "https://cdn.simpleicons.org/blender",
+    "source": "Simple Icons",
+    "bytes": 1309
+  },
+  {
+    "id": "googlesheets",
+    "url": "https://cdn.simpleicons.org/googlesheets",
+    "source": "Simple Icons",
+    "bytes": 459
+  },
+  {
+    "id": "hubspot",
+    "url": "https://cdn.simpleicons.org/hubspot",
+    "source": "Simple Icons",
+    "bytes": 678
+  },
+  {
+    "id": "davinciresolve",
+    "url": "https://cdn.simpleicons.org/davinciresolve",
+    "source": "Simple Icons",
+    "bytes": 1790
+  },
+  {
+    "id": "amazon",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazon.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://www.amazon.com",
+    "hex": "FF9900"
+  },
+  {
+    "id": "linkedin",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/linkedin.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://brand.linkedin.com",
+    "hex": "0A66C2"
+  },
+  {
+    "id": "openai",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://openai.com/brand",
+    "hex": "412991"
+  },
+  {
+    "id": "graphql",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/graphql.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://graphql.org/brand",
+    "hex": "E10098"
+  },
+  {
+    "id": "canva",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/canva.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://www.canva.com",
+    "hex": "00C4CC"
+  },
+  {
+    "id": "mysql",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg",
+    "source": "Simple Icons 13.21.0",
+    "brandSource": "https://www.mysql.com/about/legal/logos.html",
+    "hex": "4479A1"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "creative-communication",
+    "name": "Creative & Communication",
+    "href": "/Services/creative-communication",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "Campaign ideas, graphic design and brand communication that make one clear thought work across every customer touchpoint.",
+    "keywords": "Figma DaVinci Resolve Blender Campaign concepts Creative direction Graphic design Brand communication"
+  },
+  {
+    "slug": "content-marketing",
+    "name": "Content Marketing",
+    "href": "/Services/content-marketing",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "Editorial strategy, useful articles and channel-ready content that answer customer questions and support the journey from discovery to enquiry.",
+    "keywords": "Search Console Google Analytics WordPress Google Sheets Audience and topic research Editorial planning Content creation Distribution and review"
+  },
+  {
+    "slug": "reputation-management",
+    "name": "Reputation Management",
+    "href": "/Services/reputation-management",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "A structured approach to reviews, public feedback and brand conversations, with response guidance and escalation routes your team can use.",
+    "keywords": "Google Google Sheets HubSpot Reputation audit Listening and triage Response playbooks Escalation workflows"
+  },
+  {
+    "slug": "brand-consultation",
+    "name": "Brand Consultation",
+    "href": "/Services/brand-consultation",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "Brand strategy workshops and practical recommendations that clarify who you serve, what makes your offer relevant and how to communicate it.",
+    "keywords": "Figma Google Sheets Brand discovery Audience and category mapping Positioning and messaging Activation roadmap"
+  },
+  {
+    "slug": "brand-identity-design",
+    "name": "Brand Identity & Design",
+    "href": "/Services/brand-identity-design",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "Logo design, visual language and brand guidelines that turn a clear positioning into an identity people can recognise across channels.",
+    "keywords": "Figma Blender Identity direction Logo systems Typography and colour Guidelines and applications"
+  },
+  {
+    "slug": "ai-generated-videos",
+    "name": "AI Generated Videos",
+    "href": "/Services/ai-generated-videos",
+    "category": "Strategy & Brand",
+    "parent": null,
+    "summary": "AI ad films, product videos and brand stories, written and directed through script, edit, sound and colour.",
+    "keywords": "AI video production commercials multilingual films"
+  },
+  {
+    "slug": "google-ads",
+    "name": "Google Ads",
+    "href": "/Services/google-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business.",
+    "keywords": "Google Ads Google Analytics Search Console Search strategy Campaign management Display and remarketing Conversion optimisation"
+  },
+  {
+    "slug": "meta-ads",
+    "name": "Meta Ads",
+    "href": "/Services/meta-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan.",
+    "keywords": "Meta Instagram Google Analytics Figma Campaign strategy Audience targeting Creative campaigns Lead generation and optimisation"
+  },
+  {
+    "slug": "linkedin-ads",
+    "name": "Linkedin Ads",
+    "href": "/Services/linkedin-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "B2B campaign strategy and professional audience planning that connect your expertise to the decision makers most relevant to your offer.",
+    "keywords": "LinkedIn Campaign Manager HubSpot Google Analytics Figma B2B campaign strategy Professional audience planning Business-focused creative Lead generation"
+  },
+  {
+    "slug": "amazon-ads",
+    "name": "Amazon Ads",
+    "href": "/Services/amazon-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Amazon advertising strategy that connects product readiness, search intent and campaign organisation around your catalogue.",
+    "keywords": "Amazon Ads Google Sheets Google Analytics Catalogue and account review Product and budget priorities Campaign activation Performance review"
+  },
+  {
+    "slug": "flipkart-ads",
+    "name": "Flipkart Ads",
+    "href": "/Services/flipkart-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Flipkart campaign planning and catalogue-led advertising that connect product selection, retail moments and spend review.",
+    "keywords": "Flipkart Ads Google Sheets Google Analytics Catalogue and account review Product and budget priorities Campaign activation Performance review"
+  },
+  {
+    "slug": "blinkit-ads",
+    "name": "Blinkit Ads",
+    "href": "/Services/blinkit-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Quick-commerce campaign planning that considers local availability, product relevance and the realities of your Blinkit catalogue.",
+    "keywords": "Blinkit Ads Google Sheets Google Analytics Catalogue and account review Product and budget priorities Campaign activation Performance review"
+  },
+  {
+    "slug": "myntra-ads",
+    "name": "Myntra Ads",
+    "href": "/Services/myntra-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Fashion marketplace advertising that connects collection priorities, product presentation and seasonal discovery on Myntra.",
+    "keywords": "Myntra Ads Google Sheets Google Analytics Catalogue and account review Product and budget priorities Campaign activation Performance review"
+  },
+  {
+    "slug": "meesho-ads",
+    "name": "Meesho Ads",
+    "href": "/Services/meesho-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Meesho advertising planning that puts catalogue clarity, product selection and practical budget review at the centre of the work.",
+    "keywords": "Meesho Ads Google Sheets Google Analytics Catalogue and account review Product and budget priorities Campaign activation Performance review"
+  },
+  {
+    "slug": "chatgpt-ads",
+    "name": "ChatGPT Ads",
+    "href": "/Services/chatgpt-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "ChatGPT advertising readiness, campaign planning and measurement support for eligible accounts, grounded in your offer and the platform options available to you.",
+    "keywords": "ChatGPT Ads Google Analytics Google Sheets Readiness and eligibility Offer and creative planning Test design Measurement and learning"
+  },
+  {
+    "slug": "snapchat-ads",
+    "name": "Snapchat Ads",
+    "href": "/Services/snapchat-ads",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Snapchat campaign strategy and vertical creative that communicate a clear idea quickly and connect attention to a relevant next step.",
+    "keywords": "Snapchat DaVinci Resolve Figma Google Analytics Audience and objective planning Vertical creative direction Campaign setup Creative iteration"
+  },
+  {
+    "slug": "seo-optimization",
+    "name": "SEO Optimization",
+    "href": "/Services/seo-optimization",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Technical SEO, content structure and search-focused improvements that help the right people discover and understand your business.",
+    "keywords": "Search Console Google Analytics Google WordPress Technical SEO On-page optimisation Content and local search Measurement and iteration"
+  },
+  {
+    "slug": "social-media-marketing",
+    "name": "Social Media Marketing",
+    "href": "/Services/social-media-marketing",
+    "category": "Social",
+    "parent": null,
+    "summary": "Social strategy, content creation and community planning that make your brand’s presence useful, recognisable and connected to business goals.",
+    "keywords": "Instagram Meta YouTube Figma Channel strategy Content planning and creation Community guidance Reporting and refinement"
+  },
+  {
+    "slug": "influencer-marketing",
+    "name": "Influencer Marketing",
+    "href": "/Services/influencer-marketing",
+    "category": "Social",
+    "parent": null,
+    "summary": "Creator research, campaign briefs and collaboration management that connect your brand with relevant voices and clearly defined deliverables.",
+    "keywords": "Instagram YouTube Google Sheets Creator discovery Campaign and brief development Collaboration coordination Rights and reporting"
+  },
+  {
+    "slug": "ugc-video",
+    "name": "UGC Video",
+    "href": "/Services/ugc-video",
+    "category": "Social",
+    "parent": null,
+    "summary": "Creator-style product videos with considered scripts, real demonstrations and edits designed for the channels where your audience watches.",
+    "keywords": "DaVinci Resolve Instagram Meta Concepts and hooks Creator and production briefs Editing and adaptations Usage and variation planning"
+  },
+  {
+    "slug": "vox-pop-videos",
+    "name": "Vox Pop Videos",
+    "href": "/Services/vox-pop-videos",
+    "category": "Social",
+    "parent": null,
+    "summary": "Interview-led street and event videos that capture relevant public perspectives with a clear editorial direction, consent and thoughtful editing.",
+    "keywords": "DaVinci Resolve YouTube Instagram Editorial concept Location and shoot planning Interview production Story-led editing"
+  },
+  {
+    "slug": "brand-generated-content",
+    "name": "BGC (Brand Generated Content)",
+    "href": "/Services/brand-generated-content",
+    "category": "Social",
+    "parent": null,
+    "summary": "Brand-owned content that brings your products, expertise and people into a coherent visual and editorial system.",
+    "keywords": "Figma DaVinci Resolve Instagram Content direction Production planning Asset creation Library and adaptations"
+  },
+  {
+    "slug": "social-performance-combo",
+    "name": "Social + Performance Combo",
+    "href": "/Services/social-performance-combo",
+    "category": "Social",
+    "parent": null,
+    "summary": "A coordinated programme that brings social content, paid campaigns and creative learning into the same planning and review process.",
+    "keywords": "Meta Instagram Google Analytics Figma Integrated planning Shared creative development Campaign and publishing coordination Combined learning"
+  },
+  {
+    "slug": "video-production",
+    "name": "Video Production",
+    "href": "/Services/video-production",
+    "category": "Social",
+    "parent": null,
+    "summary": "Brand films, product explainers and social videos shaped through scripting, production planning, editing, sound and delivery.",
+    "keywords": "DaVinci Resolve Blender YouTube Concept and scripting Production planning Editing and finishing Platform delivery"
+  },
+  {
+    "slug": "website-development",
+    "name": "Website Development",
+    "href": "/Services/website-development",
+    "category": "Web & Apps",
+    "parent": null,
+    "summary": "Website design and development that connect a clear customer journey with the content, commerce and systems your team needs behind it.",
+    "keywords": "Next.js React Node.js Shopify WordPress Figma Experience and frontend Backend and integrations Commerce and content platforms Launch, migration and care"
+  },
+  {
+    "slug": "web-application-development",
+    "name": "Web Application Development",
+    "href": "/Services/web-application-development",
+    "category": "Web & Apps",
+    "parent": null,
+    "summary": "Custom web applications, dashboards and customer portals designed around the roles, data and decisions that make your business work.",
+    "keywords": "Next.js TypeScript Node.js PostgreSQL Docker Product and workflow mapping Application interfaces Data and business logic Integrations and release planning"
+  },
+  {
+    "slug": "managed-it-services",
+    "name": "Managed IT Services",
+    "href": "/Services/managed-it-services",
+    "category": "Web & Apps",
+    "parent": null,
+    "summary": "Scoped maintenance, monitoring and operational support for the websites and application infrastructure your business depends on.",
+    "keywords": "Docker Git Node.js PostgreSQL Environment assessment Maintenance planning Monitoring and backups Support and handover"
+  },
+  {
+    "slug": "app-development",
+    "name": "App Development",
+    "href": "/Services/app-development",
+    "category": "Web & Apps",
+    "parent": null,
+    "summary": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them.",
+    "keywords": "React TypeScript Firebase Node.js Figma Mobile product definition Interface and interaction design Application development Backend and release integration"
+  },
+  {
+    "slug": "ui-ux-design",
+    "name": "UI/UX Design",
+    "href": "/Services/ui-ux-design",
+    "category": "Web & Apps",
+    "parent": null,
+    "summary": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language.",
+    "keywords": "Figma React TypeScript Experience audit Information architecture Interface design Prototypes and handover"
+  },
+  {
+    "slug": "frontend-development",
+    "name": "Frontend Development",
+    "href": "/Services/frontend-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Responsive frontend development that turns approved designs into fast, accessible and maintainable website experiences.",
+    "keywords": "React Next.js JavaScript TypeScript Tailwind CSS Figma Responsive interfaces Component systems Interaction and accessibility Performance and integration"
+  },
+  {
+    "slug": "backend-development",
+    "name": "Backend Development",
+    "href": "/Services/backend-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Backend services, databases and business logic that connect your interface to the information and workflows it needs.",
+    "keywords": "Node.js Python PostgreSQL MongoDB Redis Docker Data modelling Business logic and APIs Background workflows Operational readiness"
+  },
+  {
+    "slug": "authentication-api-development",
+    "name": "Authentication & API Development",
+    "href": "/Services/authentication-api-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Authentication, authorisation and API integrations designed around your users, data boundaries and connected business systems.",
+    "keywords": "Firebase Supabase Node.js GraphQL OAuth / OIDC Authentication journeys Roles and permissions API contracts Third-party integrations"
+  },
+  {
+    "slug": "threejs-development",
+    "name": "Three.js 3D Development",
+    "href": "/Services/threejs-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Interactive 3D websites and product demonstrations built with Three.js, with purposeful motion, usable controls and practical performance limits.",
+    "keywords": "Three.js Blender React WebGL Experience and scene planning Model and material integration Interactive product behaviour Performance and fallbacks"
+  },
+  {
+    "slug": "shopify-development",
+    "name": "Shopify Development",
+    "href": "/Services/shopify-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Shopify storefronts, custom theme development and integrations that connect brand expression with product discovery and everyday store operations.",
+    "keywords": "Shopify Liquid GraphQL Figma Storefront and theme development Product and collection experience Apps and integrations Launch and ownership"
+  },
+  {
+    "slug": "woocommerce-development",
+    "name": "WooCommerce Development",
+    "href": "/Services/woocommerce-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "WooCommerce development that brings product content, purchase journeys and operational integrations into a maintainable WordPress setup.",
+    "keywords": "WooCommerce WordPress JavaScript MySQL Store architecture Theme and interface development Commerce functionality Maintenance readiness"
+  },
+  {
+    "slug": "wix-development",
+    "name": "Wix Development",
+    "href": "/Services/wix-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Wix website design and development that connect clear page structure, responsive layouts and the business features your team needs to maintain.",
+    "keywords": "Wix Figma JavaScript Google Analytics Website structure and design Content and CMS setup Business features Launch and training"
+  },
+  {
+    "slug": "ai-chatbot-development",
+    "name": "AI Chatbot Development",
+    "href": "/Services/ai-chatbot-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "AI-assisted website conversations built around approved knowledge, defined tasks and responsible handover to your team.",
+    "keywords": "OpenAI API Node.js PostgreSQL React Conversation and task design Knowledge integration Interface and system connections Evaluation and handover"
+  },
+  {
+    "slug": "ai-powered-website-development",
+    "name": "AI-Powered Website Development",
+    "href": "/Services/ai-powered-website-development",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Websites with intelligent search, recommendations, personalisation and connected AI workflows, designed around specific user needs and measurable utility.",
+    "keywords": "OpenAI API Next.js Python PostgreSQL Node.js Intelligent search and recommendations Personalised interfaces Assisted content and interactions Smart dashboards and workflows"
+  }
+]

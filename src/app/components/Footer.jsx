@@ -7,12 +7,12 @@ const TAGLINE =
   "We empower brands with innovative marketing strategies to amplify growth and impact.";
 
 const SERVICES = [
-  { label: "UI/UX Design", href: "/services/ui-ux-design" },
-  { label: "Google Ads", href: "/services/google-ads" },
-  { label: "Meta Ads", href: "/services/meta-ads" },
-  { label: "Website Development", href: "/services/website-development" },
-  { label: "SEO Optimization", href: "/services/seo-optimization" },
-  { label: "Brand Consultation", href: "/services/brand-consultation" },
+  { label: "UI/UX Design", href: "/Services/ui-ux-design" },
+  { label: "Google Ads", href: "/Services/google-ads" },
+  { label: "Meta Ads", href: "/Services/meta-ads" },
+  { label: "Website Development", href: "/Services/website-development" },
+  { label: "SEO Optimization", href: "/Services/seo-optimization" },
+  { label: "Brand Consultation", href: "/Services/brand-consultation" },
 ];
 
 const LINKS = [
@@ -56,7 +56,7 @@ const SOCIALS = [
 ];
 
 /* Logo from /public/logo.png (same file the live site serves through next/image). */
-const LOGO_SRC = "https://www.unnity.in/logo.png";
+const LOGO_SRC = "/images/unnity-footer-logo.png";
 
 const FONT =
   "'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";

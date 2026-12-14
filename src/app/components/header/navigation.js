@@ -1,3 +1,4 @@
+import catalogue from "../services/service-catalogue.json";
 // Change header labels and destinations here. Work items are placeholders.
 
 // Every service page lives under this base. Change it once if your route folder is named differently
@@ -11,7 +12,7 @@ const DEMANDED = { label: "Most demanded", type: "hot" };
 const BESTSELLER = { label: "Bestseller", type: "hot" };
 
 // Services mega menu: groups, items, routes. Add, remove or reorder freely.
-export const serviceGroups = [
+const existingServiceGroups = [
   {
     title: "Strategy & Brand",
     description: "Direction, story and content that make a brand stick.",
@@ -27,26 +28,20 @@ export const serviceGroups = [
     ],
   },
   {
-    title: "SEO & Performance",
+    title: "Performance Marketing",
     description: "Be found first, then turn attention into enquiries.",
     items: [
-      { label: "SEO Services", href: s("seo-services") },
-      { label: "AEO Services", href: s("aeo-services"), tag: NEW },
-      {
-        label: "Generative Engine Optimization",
-        href: s("generative-engine-optimization"),
-        tag: NEW,
-      },
-      {
-        label: "Performance Marketing",
-        href: s("performance-marketing"),
-        tag: DEMANDED,
-      },
+      { label: "Google Ads", href: s("google-ads"), tag: DEMANDED },
+      { label: "Meta Ads", href: s("meta-ads"), tag: DEMANDED },
+      { label: "Linkedin Ads", href: s("linkedin-ads") },
+      { label: "Amazon Ads", href: s("amazon-ads") },
+      { label: "Flipkart Ads", href: s("flipkart-ads") },
+      { label: "Blinkit Ads", href: s("blinkit-ads") },
       { label: "ChatGPT Ads", href: s("chatgpt-ads"), tag: NEW },
-      { label: "Search Engine Marketing", href: s("search-engine-marketing") },
-      { label: "Digital Marketing", href: s("digital-marketing") },
-      { label: "Ad Management", href: s("ad-management") },
-    ],
+      { label: "Myntra Ads", href: s("myntra-ads") },
+      { label: "Meesho Ads", href: s("meesho-ads") },
+      { label: "Snapchat Ads", href: s("snapchat-ads") },
+    ], 
   },
   {
     title: "Social",
@@ -84,6 +79,20 @@ export const serviceGroups = [
     ],
   },
 ];
+
+export const serviceGroups = existingServiceGroups.map(group => {
+  const existing = new Set(group.items.map(item => item.href));
+  const additions = catalogue.filter(item => item.category === group.title && !item.parent && !existing.has(item.href));
+  return {
+    ...group,
+    id: group.title.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+    items: [...group.items, ...additions.map(item => ({ label: item.name, href: item.href }))].map(item => ({
+      ...item,
+      slug: item.href.split("/").pop(),
+      ...(item.href === s("website-development") ? { children: catalogue.filter(service => service.parent === "Website Development").map(service => ({ label: service.name, href: service.href, slug: service.slug })) } : {}),
+    })),
+  };
+});
 
 export const navigation = [
   { label: "Home", href: "/" },

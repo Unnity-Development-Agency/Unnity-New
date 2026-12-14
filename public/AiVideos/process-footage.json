@@ -1,0 +1,13 @@
+{
+  "usage": "Decorative stock footage illustrating production stages; not Unnity client work or AI-generated portfolio examples.",
+  "license": "https://mixkit.co/license/#videoFree",
+  "verified": "2026-12-11",
+  "delivery": "HD 720p, muted, loaded only for the active stage",
+  "clips": [
+    { "stage": "Brief & script", "id": 10395, "source": "https://mixkit.co/free-stock-video/close-up-view-of-a-typewriter-while-a-man-works-on-10395/" },
+    { "stage": "Film storyboard", "id": 29984, "source": "https://mixkit.co/free-stock-video/drawing-in-a-notebook-on-a-white-table-29984/" },
+    { "stage": "Generation", "id": 799, "source": "https://mixkit.co/free-stock-video/a-graphic-designer-working-on-a-tablet-799/" },
+    { "stage": "Edit, grade & sound", "id": 44071, "source": "https://mixkit.co/free-stock-video/boy-editing-a-video-on-a-computer-44071/" },
+    { "stage": "Release", "id": 2860, "source": "https://mixkit.co/free-stock-video/movie-tape-2860/" }
+  ]
+}

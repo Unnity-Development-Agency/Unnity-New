@@ -1,0 +1,48 @@
+{
+  "license": "Mixkit Stock Video Free License",
+  "licenseUrl": "https://mixkit.co/license/#videoFree",
+  "verified": "2026-12-14",
+  "usage": "Decorative service background footage. These are stock scenes, not Unnity premises, staff or client work.",
+  "clips": [
+    {
+      "name": "development",
+      "id": 1730,
+      "title": "Software developer working while drinks coffee",
+      "source": "https://mixkit.co/free-stock-video/software-developer-working-while-drinks-coffee-1730/",
+      "download": "https://assets.mixkit.co/videos/1730/1730-720.mp4",
+      "originalBytes": 8812741
+    },
+    {
+      "name": "design",
+      "id": 799,
+      "title": "A graphic designer working on a tablet",
+      "source": "https://mixkit.co/free-stock-video/a-graphic-designer-working-on-a-tablet-799/",
+      "download": "https://assets.mixkit.co/videos/799/799-720.mp4",
+      "originalBytes": 3022111
+    },
+    {
+      "name": "production",
+      "id": 44071,
+      "title": "Boy editing a video on a computer",
+      "source": "https://mixkit.co/free-stock-video/boy-editing-a-video-on-a-computer-44071/",
+      "download": "https://assets.mixkit.co/videos/44071/44071-720.mp4",
+      "originalBytes": 7714341
+    },
+    {
+      "name": "strategy",
+      "id": 4809,
+      "title": "Business people at work meeting",
+      "source": "https://mixkit.co/free-stock-video/business-people-at-work-meeting-4809/",
+      "download": "https://assets.mixkit.co/videos/4809/4809-720.mp4",
+      "originalBytes": 12111998
+    },
+    {
+      "name": "performance",
+      "id": 308,
+      "title": "Man working on his laptop",
+      "source": "https://mixkit.co/free-stock-video/man-working-on-his-laptop-308/",
+      "download": "https://assets.mixkit.co/videos/308/308-720.mp4",
+      "originalBytes": 5963593
+    }
+  ]
+}
