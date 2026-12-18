@@ -221,11 +221,11 @@ export async function createLetterScene(host, initial, signal, revealText, logos
     scrollContext.add("(prefers-reduced-motion: no-preference)", () => {
       hero.classList.add("svc-word-reveal");
       const animation = gsap.to(scrollState, { progress: 1, ease: "none", scrollTrigger: {
-        trigger: hero, start: "top top", end: () => `+=${Math.max(600, innerHeight * 0.85)}`,
+        trigger: hero, start: "top top", end: () => `+=${Math.max(420, innerHeight * 0.6)}`,
         pin: true, anticipatePin: 1, invalidateOnRefresh: true, scrub: 0.65,
       }, onUpdate: () => { revealProgress = scrollState.progress; } });
       return () => {
-        animation.scrollTrigger.kill();
+        animation.scrollTrigger?.kill();
         animation.kill();
         hero.classList.remove("svc-word-reveal");
         copy.style.removeProperty("opacity");
@@ -282,8 +282,8 @@ export async function createLetterScene(host, initial, signal, revealText, logos
       const wordScale = Math.min(0.8, availableWidth / (2.5 + (wordWidth - 2.5) * reveal));
       word.scale.setScalar(wordScale);
       word.position.set(compact ? 0 : camera.aspect * viewHeight * 0.275, compact ? -1.8 : 0, 0);
-      const spin = THREE.MathUtils.smoothstep(progress, 0.55, 0.93);
-      word.rotation.set(0.16, -0.12 + spin * Math.PI * 2, -0.025);
+      const settle = THREE.MathUtils.smoothstep(progress, 0.4, 0.85);
+      word.rotation.set(0.16 - settle * 0.08, -0.24 + settle * 0.18, -0.025);
       glyphs.forEach((glyph, index) => {
         const arrival = THREE.MathUtils.clamp(reveal * (glyphs.length + 2) - index, 0, 1);
         const eased = 1 - Math.pow(1 - arrival, 3);

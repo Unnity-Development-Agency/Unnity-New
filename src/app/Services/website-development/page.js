@@ -1,6 +1,5 @@
 import ServiceLayout from "../../components/services/ServiceLayout";
 import { serviceMetadata } from "../../components/services/service-seo";
-import WebsiteServiceLinks from "../../components/services/WebsiteServiceLinks";
 
 const service = {
   "slug": "website-development",
@@ -72,19 +71,38 @@ const service = {
       "role": "Design and prototyping"
     }
   ],
-  "solutionsHeading": "Built for the way your business works.",
+  "solutionsHeading": "What We Can Create",
+  "solutionsIntro": "Website, app and software development for businesses and organisations in Delhi NCR, including Gurugram, Noida and Faridabad.",
   "solutions": [
     [
-      "Business and brand websites",
-      "A structured home for services, expertise and enquiries, with content your team can maintain."
+      "Business & Brand Websites",
+      "Give customers a clear path from a local search to an enquiry. We build responsive websites with service pages, location-specific content and a CMS your team can update.",
+      "brand"
     ],
     [
-      "Ecommerce storefronts",
-      "Connect catalogue discovery, product detail and checkout into a coherent buying journey."
+      "Ecommerce Ecosystems",
+      "Connect your Shopify or WooCommerce storefront to inventory, payments and shipping. Customers can find products, check out and track orders while your team manages fulfilment.",
+      "commerce"
     ],
     [
-      "Portals and redesigns",
-      "Bring account-based workflows online or improve an existing website with a planned content and URL migration."
+      "Private & Government Portals",
+      "We design portals for employees, customers and public services. Applicants can submit forms, upload documents and check their status. Reviewers get role-based access to approvals and reports.",
+      "portal"
+    ],
+    [
+      "Custom Mobile Apps",
+      "Tell us what your users need to do. We turn your idea into an Android or iOS app, from the first prototype to bookings, payments, live updates and the admin tools behind them.",
+      "phone"
+    ],
+    [
+      "Personal AI Assistants",
+      "Build an AI assistant around your own documents, calendar and routines. Ask it to find an answer, summarise a meeting or prepare a follow-up for you to review.",
+      "ai"
+    ],
+    [
+      "Business Process Automation",
+      "Replace repeated data entry with connected workflows. A website enquiry can create a CRM record, notify the right salesperson and schedule a reminder if the lead needs a follow-up.",
+      "flow"
     ]
   ],
   "processHeading": "From a clear brief to a working experience.",
@@ -163,5 +181,5 @@ const service = {
 export const metadata = serviceMetadata(service);
 
 export default function Page() {
-  return <ServiceLayout service={service} serviceLinks={<WebsiteServiceLinks />} />;
+  return <ServiceLayout service={service} />;
 }

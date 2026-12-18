@@ -22,3 +22,9 @@ These two assets are actual local browser captures of the existing Unnity homepa
 
 ## Official Cupid logo
 `public/images/services/cupid-official-logo.svg` is the original inline header logo retrieved from https://cupidclothings.com/. It preserves the source paths, colours and 108:43 proportions. Preview size options are XL through 7XL.
+
+## Solution previews
+
+Kurja Law and Donmiller use the existing portfolio screenshots in public/shocaseimg. The illustrative city tour uses a [Delhi photograph](https://unsplash.com/photos/humayuns-tomb-in-delhi-india-at-sunrise-kjSsAu5juH8) under the [Unsplash License](https://unsplash.com/license). Booking details and application records are fictional.
+
+The social media concept uses the existing Cupid storefront screenshot, supplied campaign posters and Cupid2.webm. Scheduling, inbox and analytics examples are illustrative.

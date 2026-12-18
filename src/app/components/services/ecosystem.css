@@ -1,0 +1,177 @@
+.svc-ecosystem {
+  --node: 42px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 58%, #291b46, #120d23 55%, #0d0a19);
+  color: #faf8ff;
+  padding: clamp(40px, 5svh, 62px) 0 clamp(82px, 8vw, 122px);
+  text-align: center;
+}
+.svc-ecosystem::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(#cdb8ff25 .8px, transparent 1px) center / 22px 22px;
+  mask-image: linear-gradient(transparent, black 35%, black 80%, transparent);
+}
+.svc-ecosystem header { padding-inline: 20px; }
+.svc-ecosystem header p {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #bda5ea;
+}
+.svc-ecosystem header h2 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+  scroll-margin-top: 170px;
+}
+.svc-network {
+  position: relative;
+  width: min(1140px, 94%);
+  margin: clamp(30px, 5svh, 54px) auto 0;
+  display: grid;
+  grid-template-columns: 1fr 26% 1fr;
+  align-items: center;
+}
+.svc-network[data-dense="true"] { width: min(1400px, 96%); grid-template-columns: 1fr 18% 1fr; }
+.svc-ecosystem-wave, .svc-city {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.svc-ecosystem .svc-city { left: -12px; width: calc(100% + 24px); z-index: -2; }
+.svc-hub {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: clamp(98px, 10vw, 134px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 25%, #fff 15%, #f2ecff 67%, #c6b4ef);
+  box-shadow: 0 0 0 6px #dbbaff1a, 0 0 0 1px #f5eeff, 0 0 56px #ad82ff66, inset 0 -3px 10px #b9a2eb;
+}
+.svc-hub img { width: 77%; height: auto; }
+.svc-network-side {
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-self: stretch;
+  min-width: 0;
+  gap: 26px;
+}
+.svc-network-side[data-side="left"] { grid-column: 1; }
+.svc-network-side[data-side="right"] { grid-column: 3; }
+.svc-tech-group { display: flex; align-items: center; justify-content: space-between; gap: 8%; }
+[data-side="left"] .svc-tech-group { flex-direction: row-reverse; }
+.svc-ecosystem .svc-tech-group h3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  flex: 0 0 116px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  color: #fbfaff;
+  text-wrap: balance;
+}
+.svc-tech-group a, .svc-stack-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+  text-decoration: none;
+  transition: color .25s;
+}
+.svc-tech-group a svg { flex: none; color: #ad90dd; }
+.svc-ecosystem a:hover { color: #dbcbff; }
+.svc-stack-link { margin-top: 32px; font-size: 13px; }
+.svc-parent-logo, .svc-tech-node {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--node);
+  height: var(--node);
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #bda7ff0d, 0 4px 22px #936aff24;
+  color: #211836;
+}
+.svc-parent-logo {
+  width: 56px;
+  height: 56px;
+  box-shadow: 0 0 0 5px #bda7ff16, 0 0 0 1px #ded2ff77, 0 4px 24px #936aff24;
+}
+.svc-parent-logo img, .svc-parent-logo svg { width: 62%; height: 62%; }
+.svc-tech-node img { width: 60%; height: 60%; }
+.svc-tech-node strong { font-size: 9px; }
+.svc-tech-group ul { display: grid; gap: 18px; padding: 0; margin: 0; list-style: none; min-width: 0; }
+.svc-tech-group li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+  color: #eae4ff;
+  line-height: 1.25;
+  min-width: 0;
+}
+[data-side="left"] li { flex-direction: row-reverse; }
+.svc-tech-group li > span:last-child { overflow-wrap: anywhere; }
+.svc-tech-node { transition: transform .32s, box-shadow .32s; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .svc-tech-group li:hover .svc-tech-node { transform: scale(1.09); box-shadow: 0 0 0 5px #bda7ff24, 0 0 32px #b698ff55; }
+}
+.svc-network[data-single="true"] { grid-template-columns: 1fr 28%; max-width: 790px; }
+[data-dense="true"] .svc-tech-group ul { display: flex; flex: 1; justify-content: center; gap: 0; }
+[data-dense="true"] .svc-tech-group li { flex-direction: column; gap: 7px; width: 76px; font-size: 11px; }
+[data-dense="true"] .svc-tech-group h3 { flex-basis: 105px; }
+[data-dense="true"] .svc-tech-group { padding-block: 7px; }
+[data-dense="true"] .svc-network-side { gap: 38px; }
+@media (max-width: 1150px) {
+  .svc-network[data-dense="true"] { --node: 34px; }
+  [data-dense="true"] .svc-tech-group h3 { flex-basis: 84px; font-size: 12px; }
+  [data-dense="true"] .svc-tech-group li { font-size: 10px; }
+}
+@media (max-width: 900px) {
+  .svc-ecosystem { --node: 36px; padding: 32px 0 66px; }
+  .svc-ecosystem .svc-network {
+    width: min(96%, 550px);
+    grid-template-columns: 100%;
+    gap: 21px;
+    margin-top: 22px;
+  }
+  .svc-hub { grid-column: 1; grid-row: auto; width: 74px; }
+  .svc-network .svc-network-side { grid-column: 1; grid-row: auto; gap: 21px; }
+  .svc-network .svc-tech-group { flex-direction: row; padding: 0 0 0 7%; gap: 10%; min-height: 60px; }
+  .svc-network .svc-tech-group h3 { flex-basis: 25%; gap: 6px; font-size: 12px; }
+  .svc-parent-logo { width: 38px; height: 38px; }
+  .svc-network .svc-tech-group ul { display: flex; justify-content: flex-start; flex: 1; gap: 0; }
+  .svc-network .svc-tech-group li { width: 33.33%; max-width: 92px; flex-direction: column; gap: 6px; font-size: 10px; }
+  .svc-network .svc-tech-group ul:has(li:nth-child(4)) li { font-size: 9px; }
+  .svc-network .svc-tech-group ul:has(li:nth-child(5)) { --node: 31px; }
+  .svc-network[data-dense="true"] .svc-network-side, .svc-network[data-dense="true"] { gap: 16px; }
+  .svc-network .svc-tech-group ul:has(li:nth-child(5)) { margin-left: -5%; }
+}
+@media (max-width: 380px) {
+  .svc-network .svc-tech-group { gap: 6%; padding-left: 5%; }
+  .svc-network .svc-tech-group h3 { font-size: 11px; }
+  .svc-network .svc-tech-group li { font-size: 9px; }
+  .svc-network .svc-tech-group ul:has(li:nth-child(5)) { --node: 28px; }
+}

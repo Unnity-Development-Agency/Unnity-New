@@ -1,10 +1,33 @@
-﻿import Link from "next/link";
+import SolutionPreview from "./SolutionPreview";
+import SolutionShowcase from "./SolutionShowcase";
+import CardLogo from "../CardLogo";
+import HoverCard from "../HoverCard";
+import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Check, Plus } from "lucide-react";
+import { ArrowUpRight, Plus } from "lucide-react";
 import { serviceAreas } from "./service-seo";
 
 export function ServiceSolutions({ service }) {
-  return <section className="svc-section svc-solutions-section"><div className="svc-container"><header className="svc-section-top"><p className="svc-eyebrow">WHAT WE CAN CREATE</p><h2>{service.solutionsHeading}</h2><p>{service.overview}</p></header><div className="svc-solutions-editorial"><div className="svc-photograph"><Image src={service.photography.secondary} alt={service.photography.secondaryAlt} fill sizes="(max-width: 760px) 100vw, 50vw" /><div className="svc-photo-caption"><span>{service.name}</span><strong>Built around<br />real business needs.</strong></div></div><div className="svc-solution-rows">{service.solutions.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight size={22} aria-hidden="true" /></article>)}</div></div></div></section>;
+  const { photography, solutions, solutionsIntro } = service;
+  const defaults = [...new Set([
+    photography.secondary, photography.primary,
+    "/images/services/process-strategy.webp", "/images/services/process-performance.webp",
+    "/images/services/process-design.webp",
+  ])];
+  const labels = {
+    brand: "Websites", commerce: "Ecommerce", portal: "Portals", phone: "Mobile apps", ai: "AI assistants", flow: "Automation",
+    presence: "Brand presence", calendar: "Calendar", reels: "Reels", launch: "Launches", community: "Community", report: "Reporting",
+  };
+  const items = solutions.map(([title, text, type = "project"], index) => ({
+    title, text, type,
+    label: labels[type],
+    preview: <SolutionPreview type={type} title={title} service={service} index={index} image={defaults[index % defaults.length]} />,
+  }));
+  return (
+    <section className="svc-solutions-section" id="solutions" aria-labelledby="solutions-heading">
+      <SolutionShowcase items={items} intro={solutionsIntro || service.intro} />
+    </section>
+  );
 }
 
 export function ServiceProcess({ service }) {
@@ -16,9 +39,9 @@ export function ServiceFAQ({ service }) {
 }
 
 export function ServiceCTA({ name = "your next project", slug = "services" }) {
-  return <section className="svc-section svc-cta" id="service-enquiry"><div className="svc-container svc-cta-band"><div><p className="svc-eyebrow">LET’S MAKE IT HAPPEN</p><h2>Got a project in mind?<br /><span>Let’s make it work.</span></h2><p>Share the challenge. We’ll help shape the next step.</p></div><div className="svc-cta-contact"><a className="primary-cta" href={`mailto:sayam@unnity.in?subject=${encodeURIComponent(`${name} enquiry`)}&body=${encodeURIComponent(`Hi Unnity Media,\n\nI would like to discuss ${name}.\n\nBusiness / website:\nWhat we need:\nTarget date:\nBudget range:\n`)}`}>Let’s talk <ArrowUpRight size={20} aria-hidden="true" /></a><a href="tel:+919910187451">+91 99101 87451</a><a className="svc-text-link" href="https://calendly.com/sayam-unnity/30min">Book a conversation <ArrowUpRight size={16} aria-hidden="true" /></a></div><div className="svc-cta-bottom"><p>New Delhi · Working across {serviceAreas.slice(1).join(", ")}.</p><Link href={slug === "services" ? "/Services#directory" : "/Services"}>All services <ArrowUpRight size={14} aria-hidden="true" /></Link></div></div></section>;
+  return <section className="svc-section svc-cta" id="service-enquiry"><div className="svc-container svc-cta-band"><div><p className="svc-eyebrow">LET’S MAKE IT HAPPEN</p><h2>Got a project in mind? <span>Let’s make it work.</span></h2><p>Share the challenge. We’ll help shape the next step.</p></div><div className="svc-cta-contact"><a className="primary-cta" href={`mailto:sayam@unnity.in?subject=${encodeURIComponent(`${name} enquiry`)}&body=${encodeURIComponent(`Hi Unnity Media,\n\nI would like to discuss ${name}.\n\nBusiness / website:\nWhat we need:\nTarget date:\nBudget range:\n`)}`}>Let’s talk <ArrowUpRight size={20} aria-hidden="true" /></a><a href="tel:+919910187451">+91 99101 87451</a><a className="svc-text-link" href="https://calendly.com/sayam-unnity/30min">Book a conversation <ArrowUpRight size={16} aria-hidden="true" /></a></div><div className="svc-cta-bottom"><p>New Delhi · Working across {serviceAreas.slice(1).join(", ")}.</p><Link href={slug === "services" ? "/Services#directory" : "/Services"}>All services <ArrowUpRight size={14} aria-hidden="true" /></Link></div></div></section>;
 }
 
 export function ServiceReasons({ service }) {
-  return <section className="svc-section svc-reasons-section"><div className="svc-container"><header className="svc-section-top"><p className="svc-eyebrow">WHY UNNITY</p><h2>Thoughtful work.<br /><span>Clear accountability.</span></h2></header><ul className="svc-reasons">{service.reasons.map(([title, text]) => <li key={title}><Check size={20} aria-hidden="true" /><div><h3>{title}</h3><p>{text}</p></div></li>)}</ul></div></section>;
+  return <section className="svc-section svc-reasons-section"><div className="svc-container"><header className="svc-section-top"><p className="svc-eyebrow">WHY UNNITY</p><h2>Thoughtful work. <span>Clear accountability.</span></h2></header><ul className="svc-reasons">{service.reasons.map(([title, text]) => <HoverCard brand="unnity" as="li" key={title}><CardLogo size={44} /><div><h3>{title}</h3><p>{text}</p></div></HoverCard>)}</ul></div></section>;
 }

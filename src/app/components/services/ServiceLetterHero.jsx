@@ -11,10 +11,20 @@ export default function ServiceLetterHero({ initial, revealText, logos }) {
   useEffect(() => {
     const abort = new AbortController();
     let disposed = false;
-    import("./service-letter-scene")
-      .then(({ createLetterScene }) =>
-        createLetterScene(host.current, initial, abort.signal, revealText, JSON.parse(logoKey)),
-      )
+    const hero = host.current.parentElement;
+    // ScrollTrigger reparents the hero when pinning, which can restart CSS animations.
+    const intro = hero.getAnimations({ subtree: true }).filter(
+      animation => ["svc-sweep", "svc-slide-in"].includes(animation.animationName),
+    );
+    Promise.all([
+      import("./service-letter-scene"),
+      Promise.allSettled(intro.map(animation => animation.finished)),
+    ])
+      .then(([{ createLetterScene }]) => {
+        if (disposed) return;
+        hero.dataset.introDone = "true";
+        return createLetterScene(host.current, initial, abort.signal, revealText, JSON.parse(logoKey));
+      })
       .then((scene) => {
         if (disposed) scene?.dispose();
         else controller.current = scene;
@@ -35,6 +45,11 @@ export default function ServiceLetterHero({ initial, revealText, logos }) {
   }, [initial, revealText, logoKey]);
   return (
     <>
+      <div className="svc-hero-wipe" aria-hidden="true" key={revealText}>
+        {Array.from({ length: 6 }, (_, index) => (
+          <span key={index} style={{ "--row": index }} />
+        ))}
+      </div>
       <div className="svc-letter-world" ref={host} aria-hidden="true">
         <span className="svc-letter-fallback">{initial}</span>
       </div>

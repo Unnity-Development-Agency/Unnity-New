@@ -1,9 +1,10 @@
+import CardLogo from "../CardLogo";
 import Link from "next/link";
-import { ArrowUpRight, Code2, Megaphone, Users, Palette } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { serviceGroups, SERVICES_BASE } from "./navigation";
 import "./services-menu.css";
 
-const icons = [Palette, Megaphone, Users, Code2];
+const brands = ["figma", "googleads", "instagram", "react"];
 
 export default function ServicesMenu({ pathname, onNavigate }) {
   return (
@@ -14,10 +15,9 @@ export default function ServicesMenu({ pathname, onNavigate }) {
       </div>
       <div className="service-menu-flat-grid">
         {serviceGroups.map((group, index) => {
-          const Icon = icons[index];
           return (
             <section className="service-menu-flat-group" key={group.id} aria-labelledby={"menu-heading-" + group.id}>
-              <div className="service-menu-group-heading"><Icon size={18} aria-hidden="true" /><h3 id={"menu-heading-" + group.id}>{group.title}</h3><span>{group.items.length}</span></div>
+              <div className="service-menu-group-heading"><CardLogo brand={brands[index]} size={22} /><h3 id={"menu-heading-" + group.id}>{group.title}</h3><span>{group.items.length}</span></div>
               <p className="service-menu-group-description">{group.description}</p>
               <ul>
                 {group.items.map(service => (

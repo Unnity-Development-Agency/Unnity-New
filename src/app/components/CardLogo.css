@@ -1,0 +1,26 @@
+img.card-brand-logo {
+  display: block;
+  object-fit: contain;
+  aspect-ratio: 1;
+  flex: none;
+}
+.expertise-icon:has(.card-brand-logo) {
+  background: white;
+  box-shadow: inset 0 0 0 1px #45305714;
+}
+.service-hover-card .card-brand-logo,
+.expertise-card .card-brand-logo {
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.expertise-card, .service-hover-card):hover .expertise-icon:has(.card-brand-logo) {
+    background: white;
+    box-shadow: 0 5px 18px color-mix(in srgb, var(--brand-accent, var(--expertise-ink)) 25%, transparent);
+  }
+  :is(.expertise-card, .service-hover-card):hover .card-brand-logo {
+    transform: scale(1.08);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.expertise-card, .service-hover-card):hover .card-brand-logo { transform: none; }
+}

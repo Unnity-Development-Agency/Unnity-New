@@ -232,5 +232,83 @@
     "source": "Simple Icons 13.21.0",
     "brandSource": "https://www.mysql.com/about/legal/logos.html",
     "hex": "4479A1"
+  },
+  {
+    "id": "myntra",
+    "url": "https://www.google.com/s2/favicons?domain=myntra.com&sz=128",
+    "source": "myntra.com favicon",
+    "bytes": 2560
+  },
+  {
+    "id": "meesho",
+    "url": "https://www.google.com/s2/favicons?domain=meesho.com&sz=128",
+    "source": "meesho.com favicon",
+    "bytes": 350
+  },
+  {
+    "id": "flipkart",
+    "url": "https://www.google.com/s2/favicons?domain=flipkart.com&sz=128",
+    "source": "flipkart.com favicon",
+    "bytes": 3856
+  },
+  {
+    "id": "blinkit",
+    "url": "https://www.google.com/s2/favicons?domain=blinkit.com&sz=128",
+    "source": "blinkit.com favicon",
+    "bytes": 1006
+  },
+  {
+    "id": "chatgpt",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/openai.svg",
+    "source": "Lobe Icons",
+    "bytes": 1687
+  },
+  {
+    "id": "gemini",
+    "url": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg",
+    "source": "Lobe Icons",
+    "bytes": 2836
+  },
+  {
+    "id": "vercel",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vercel/vercel-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 113
+  },
+  {
+    "id": "render",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/render.svg",
+    "source": "Simple Icons",
+    "bytes": 381
+  },
+  {
+    "id": "github",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1866
+  },
+  {
+    "id": "googlecloud",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/googlecloud/googlecloud-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 782
+  },
+  {
+    "id": "webgl",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/webgl.svg",
+    "source": "Simple Icons",
+    "bytes": 2453
+  },
+  {
+    "id": "oauth",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oauth/oauth-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 11230
+  },
+  {
+    "id": "liquid",
+    "url": "https://cdn.jsdelivr.net/gh/vscode-icons/vscode-icons@master/icons/file_type_liquid.svg",
+    "source": "vscode-icons",
+    "bytes": 1207
   }
 ]

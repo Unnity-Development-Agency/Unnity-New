@@ -1,3 +1,4 @@
+import ServiceTechnology from "../../components/services/ServiceTechnology";
 import Link from "next/link";
 import { ArrowUpRight, ArrowDown } from "lucide-react";
 import { site } from "../../site";
@@ -42,6 +43,15 @@ export default function AiGeneratedVideosPage() {
       </section>
       <WorkVideos />
       <AiUseCases />
+      <ServiceTechnology service={{
+        slug: "ai-generated-videos", name: "AI video production",
+        tools: [
+          { name: "DaVinci Resolve", logo: "davinciresolve" },
+          { name: "Blender", logo: "blender" },
+          { name: "Instagram", logo: "instagram" },
+          { name: "YouTube", logo: "youtube" },
+        ],
+      }} />
       <AiFilmApproach />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FILM_FAQS.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }).replace(/</g, "\\u003c") }} />
       <AiFilmProcess />
