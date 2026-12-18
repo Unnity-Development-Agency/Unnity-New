@@ -50,12 +50,12 @@ export async function createServiceLogos(scene, names, signal) {
         const i = group.userData.index;
         const angle = (i / Math.min(names.length, 8)) * Math.PI * 2 - Math.PI / 2 + progress * Math.PI * 0.8;
         const centerX = compact ? 0 : viewWidth * 0.285;
-        const centerY = compact ? -2.05 : 0.12;
-        const scale = group.userData.scale * (compact ? 0.65 : 1);
+        const centerY = compact ? 0 : 0.12;
+        const scale = group.userData.scale;
         group.scale.set(scale, -scale, scale);
         group.position.set(
           centerX + Math.cos(angle) * viewWidth * (compact ? 0.34 : 0.165),
-          centerY + Math.sin(angle) * (compact ? 0.62 : 1.6) + Math.sin(time * 0.22 + i) * 0.025,
+          centerY + Math.sin(angle) * (compact ? 2.15 : 1.6) + Math.sin(time * 0.22 + i) * 0.025,
           -0.3 + Math.sin(angle) * 0.5,
         );
         group.rotation.set(0.12, 0.2 + 0.12 * Math.sin(time * 0.18 + i * 0.8), (i % 2 ? 1 : -1) * 0.08);

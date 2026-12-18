@@ -14,17 +14,12 @@ export function ServiceSolutions({ service }) {
     "/images/services/process-strategy.webp", "/images/services/process-performance.webp",
     "/images/services/process-design.webp",
   ])];
-  const labels = {
-    brand: "Websites", commerce: "Ecommerce", portal: "Portals", phone: "Mobile apps", ai: "AI assistants", flow: "Automation",
-    presence: "Brand presence", calendar: "Calendar", reels: "Reels", launch: "Launches", community: "Community", report: "Reporting",
-  };
   const items = solutions.map(([title, text, type = "project"], index) => ({
     title, text, type,
-    label: labels[type],
     preview: <SolutionPreview type={type} title={title} service={service} index={index} image={defaults[index % defaults.length]} />,
   }));
   return (
-    <section className="svc-solutions-section" id="solutions" aria-labelledby="solutions-heading">
+    <section className="svc-section svc-solutions-section" id="solutions" aria-labelledby="solutions-heading">
       <SolutionShowcase items={items} intro={solutionsIntro || service.intro} />
     </section>
   );

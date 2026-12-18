@@ -1,4 +1,3 @@
-import ServiceTechnology from "../../components/services/ServiceTechnology";
 import Link from "next/link";
 import { ArrowUpRight, ArrowDown } from "lucide-react";
 import { site } from "../../site";
@@ -11,6 +10,7 @@ import AiFilmProcess from "../../components/AigeneratedVideoparts/AiFilmProcess"
 import AiFilmGuide, { AiFilmApproach, AiFilmFaq, FILM_FAQS } from "../../components/AigeneratedVideoparts/AiFilmGuide";
 import Footer from "../../components/Footer";
 import "./ai-video-hero.css";
+import "../../components/services/service-glass.css";
 
 const description = "AI video production in Delhi NCR for brand commercials, product films, social ads and multilingual videos. Written, directed and produced by Unnity Media.";
 export const metadata = {
@@ -43,15 +43,6 @@ export default function AiGeneratedVideosPage() {
       </section>
       <WorkVideos />
       <AiUseCases />
-      <ServiceTechnology service={{
-        slug: "ai-generated-videos", name: "AI video production",
-        tools: [
-          { name: "DaVinci Resolve", logo: "davinciresolve" },
-          { name: "Blender", logo: "blender" },
-          { name: "Instagram", logo: "instagram" },
-          { name: "YouTube", logo: "youtube" },
-        ],
-      }} />
       <AiFilmApproach />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FILM_FAQS.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }).replace(/</g, "\\u003c") }} />
       <AiFilmProcess />

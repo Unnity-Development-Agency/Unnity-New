@@ -29,13 +29,15 @@ function Site({ shop }) {
         <Image src={`/images/services/${project}-preview.webp`} width={1560} height={872} alt="" unoptimized />
       </Browser>
       {shop ? (
-        <div className="preview-order">
-          <b><Check /> Order confirmed</b>
-          <div><Image src="/images/services/donmiller-leather.webp" alt="" width={80} height={80} unoptimized />
-            <span>Leather essentials<small>Qty 1 · Chestnut</small></span></div>
-          <div className="preview-track"><i /><i /><i /></div>
-          <small>Confirmed　　 Packed　　 Shipped</small>
-        </div>
+        <Phone>
+          <div className="preview-order">
+            <Image src="/images/services/donmiller-leather.webp" alt="" width={900} height={900} unoptimized />
+            <strong>Leather essentials</strong>
+            <small>Chestnut · Qty 1</small>
+            <b><Check /> Order confirmed</b>
+            <em>Track order</em>
+          </div>
+        </Phone>
       ) : (
         <Phone>
           <div className="preview-law"><b>Kurja Law <Menu /></b><strong>For disputes<br />that demand<br />precision.</strong><span>Book a consultation</span></div>
@@ -101,6 +103,7 @@ function Booking() {
 
 function Assistant() {
   return (
+    <>
     <div className="demo-chat">
       <div className="assistant-head"><div className="demo-orb" /><b>Personal assistant<small>Calendar connected</small></b><AudioLines /></div>
       <span>When is my next meeting?</span>
@@ -110,6 +113,18 @@ function Assistant() {
       <div className="assistant-actions"><span>Show agenda</span><span>Remind me in 10 min</span></div>
       <div className="demo-input">Ask a follow-up <AudioLines /></div>
     </div>
+    <Phone>
+      <div className="preview-agenda">
+        <CalendarDays />
+        <strong>My day</strong>
+        <small>Today · 3 events</small>
+        <b>3:00 PM<span>Design review</span></b>
+        <b>4:15 PM<span>Team check-in</span></b>
+        <b>5:30 PM<span>Weekly recap</span></b>
+        <em>Join next call</em>
+      </div>
+    </Phone>
+    </>
   );
 }
 
@@ -203,18 +218,25 @@ function SocialPreview({ type }) {
   );
 }
 
-function ProjectPreview({ service, title, image, index }) {
+function ProjectPreview({ service, image, index, title }) {
   return (
-    <Browser address={service.name}>
-      <div className="solution-project">
-        <Image src={image} fill unoptimized alt="" />
-        <div>
-          <CardLogo service={service.slug} />
+    <>
+      <Phone>
+        <div className="project-cover">
+          <Image src={image} alt="" fill unoptimized />
+          <span>{service.name}</span>
           <strong>{title}</strong>
-          {service.signals.map((signal, i) => <span key={signal} data-selected={i === index}><Check />{signal}</span>)}
         </div>
-      </div>
-    </Browser>
+      </Phone>
+      <Phone>
+        <div className="project-plan">
+          <CardLogo service={service.slug} />
+          <strong>{service.name}</strong>
+          {service.signals.map((signal, i) => <span key={signal} data-selected={i === index}><Check />{signal}</span>)}
+          <em>View plan</em>
+        </div>
+      </Phone>
+    </>
   );
 }
 

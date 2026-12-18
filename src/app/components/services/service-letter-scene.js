@@ -253,10 +253,10 @@ export async function createLetterScene(host, initial, signal, revealText, logos
     );
     const viewHeight = 2 * camera.position.z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
     const fit = compact ? Math.min(0.85, camera.aspect * viewHeight * 0.7 / (width * scale)) : Math.min(0.95, camera.aspect * viewHeight * 0.32 / (width * scale));
-    letter.scale.setScalar(scale * fit * 0.48);
+    letter.scale.setScalar(scale * fit * (compact ? 0.72 : 0.48));
     letter.position.set(
       compact ? 0 : camera.aspect * viewHeight * 0.265,
-      compact ? (revealText ? -1.8 : -0.35) : 0,
+      0,
       0,
     );
     letter.position.y +=
@@ -281,7 +281,7 @@ export async function createLetterScene(host, initial, signal, revealText, logos
       clipRight.constant = worldWidth * 0.47;
       const wordScale = Math.min(0.8, availableWidth / (2.5 + (wordWidth - 2.5) * reveal));
       word.scale.setScalar(wordScale);
-      word.position.set(compact ? 0 : camera.aspect * viewHeight * 0.275, compact ? -1.8 : 0, 0);
+      word.position.set(compact ? 0 : camera.aspect * viewHeight * 0.275, 0, 0);
       const settle = THREE.MathUtils.smoothstep(progress, 0.4, 0.85);
       word.rotation.set(0.16 - settle * 0.08, -0.24 + settle * 0.18, -0.025);
       glyphs.forEach((glyph, index) => {

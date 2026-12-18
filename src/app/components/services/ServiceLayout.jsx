@@ -3,11 +3,11 @@ import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Footer from "../Footer";
 import ServiceLetterHero from "./ServiceLetterHero";
-import ServiceTechnology from "./ServiceTechnology";
 import ServiceMotion from "./ServiceMotion";
 import { ServiceSolutions, ServiceProcess, ServiceFAQ, ServiceCTA, ServiceReasons } from "./ServiceSections";
 import { serviceSchema } from "./service-seo";
 import "./service-system.css";
+import "./service-glass.css";
 
 // Shared specialist sections go here. Individual routes can append their own sections as children.
 function SpecialistSections({ children }) {
@@ -41,7 +41,6 @@ export default function ServiceLayout({ service, children }) {
     </section>
     <ServiceSolutions service={service} />
     <ServiceLinks service={service} website={website} />
-    <ServiceTechnology service={service} website={website} logos={logos} />
     {service.parent && <SpecialistSections service={service}>{children}</SpecialistSections>}
     <ServiceProcess service={service} />
     <ServiceReasons service={service} /><ServiceFAQ service={service} />

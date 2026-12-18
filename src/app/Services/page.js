@@ -7,6 +7,7 @@ import { ServiceCTA } from "../components/services/ServiceSections";
 import catalogue from "../components/services/service-catalogue.json";
 import { site } from "../site";
 import "../components/services/service-system.css";
+import "../components/services/service-glass.css";
 
 const description = "Explore Unnity Media’s strategy, advertising, social, website and app development services for businesses across Delhi NCR.";
 export const metadata = {

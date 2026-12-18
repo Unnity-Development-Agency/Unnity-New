@@ -811,13 +811,16 @@
 @media (max-width: 760px) {
   .svc-hero-letter {
     padding-top: 112px;
-    min-height: 820px;
+  }
+  .svc-hero-letter, .svc-hero-letter.svc-word-reveal {
+    min-height: 0;
+    height: auto;
   }
   .svc-hero-grid {
-    min-height: 590px;
+    min-height: 0;
     align-items: flex-start;
     padding-top: 35px;
-    padding-bottom: 350px;
+    padding-bottom: 300px;
     justify-content: center;
   }
   .svc-hero-copy {
@@ -843,15 +846,17 @@
       #030106 100%
     );
   }
-  .svc-letter-world {
-    inset: auto 0 100px;
-    height: 340px;
+  .svc-hero-letter .svc-letter-world {
+    inset: auto 0 120px;
+    height: 290px;
     opacity: 1;
   }
   .svc-letter-fallback {
-    top: 20%;
-    right: 8%;
-    font-size: 430px;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    translate: -50% -50%;
+    font-size: min(74vw, 270px);
   }
   .svc-breadcrumb {
     margin-bottom: 15px;
@@ -907,15 +912,11 @@
   .svc-section-top > p:last-child:not(.svc-eyebrow) {
     font-size: 13px;
   }
-  .svc-hero-letter {
-    min-height: 800px;
-  }
   .svc-breadcrumb {
     font-size: 9px;
     gap: 7px;
   }
   .svc-hero-grid {
-    min-height: 565px;
     padding-top: 28px;
   }
   .svc-hero-copy .svc-eyebrow {
@@ -1112,4 +1113,5 @@
 .svc-hero-studio .svc-text-link,
 .svc-hero-studio .svc-breadcrumb a:hover { color: #35204f; }
 .svc-hero-studio .svc-motion-toggle { color: #453057; border-color: #45305730; background: #ffffff80; }
+.svc-letter-world[data-unavailable] + .svc-motion-toggle { display: none; }
 .svc-hero-studio .svc-letter-fallback { color: #76528d; -webkit-text-stroke: 1px #b7a0cc; text-shadow: 12px 16px 24px #45305725; }
