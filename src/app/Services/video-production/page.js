@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "Video Production Services in Delhi NCR",
-  "description": "Brand films, product explainers and social videos shaped through scripting, production planning, editing, sound and delivery. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Brand films, product explainers and social videos shaped through scripting, production planning, editing, sound and delivery.",
   "headline": "A clear story.",
   "accent": "Carefully produced.",
   "intro": "Brand films, product explainers and social videos shaped through scripting, production planning, editing, sound and delivery.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Concept and scripting",
-      "Develop the story, message hierarchy and script with a clear audience and purpose."
+      "Develop the story, message hierarchy and script with a clear audience and purpose.",
+      "notion"
     ],
     [
       "Production planning",
-      "Agree the filming approach, locations, people, shot requirements and practical schedule."
+      "Agree the filming approach, locations, people, shot requirements and practical schedule.",
+      "trello"
     ],
     [
       "Editing and finishing",
-      "Shape the footage through edit, sound, captions and colour to create a coherent finished piece."
+      "Shape the footage through edit, sound, captions and colour to create a coherent finished piece.",
+      "davinciresolve"
     ],
     [
       "Platform delivery",
-      "Prepare the agreed aspect ratios, durations and file specifications for publication."
+      "Prepare the agreed aspect ratios, durations and file specifications for publication.",
+      "youtube"
+    ],
+    [
+      "Location sound recording",
+      "Plan microphone placement, record dialogue and capture room tone so interviews stay clear through the final edit.",
+      "premierepro"
+    ],
+    [
+      "Shot lists and storyboards",
+      "Map scenes, camera angles and product details before filming so the crew captures every required shot.",
+      "photoshop"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Clarify audience, message and distribution."
+      "Where will people watch your video and what should they remember? We agree who the film needs to reach, what they should remember and where they will watch it."
     ],
     [
       "Shape",
-      "Approve script, production plan and budget."
+      "Which shoot days, locations and edits are included in the production plan? We turn the message into a script, shot list and production schedule for approval."
     ],
     [
       "Create",
-      "Produce footage and review the first edit."
+      "Does the first cut tell the story clearly before finishing work starts? We shoot the planned footage and assemble a first cut so your team can review the story."
     ],
     [
       "Review & deliver",
-      "Complete sound, colour, captions and exports."
+      "Which aspect ratios and captioned versions do your channels need? We refine sound and colour, check captions and export the film for each agreed channel."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What changes the cost of a brand video shoot?",
+      "Shoot days, locations, crew, talent, sound and post-production affect the estimate. Share the script or idea, launch date and list of final versions so suppliers quote against the same scope."
+    ],
+    [
+      "When should we request vertical cuts and subtitles?",
+      "Specify them before storyboarding. Planning shot composition, text placement and speaking pace early makes it easier to produce a readable vertical edit from the same shoot."
+    ],
+    [
       "Do you handle scripting and post-production?",
       "These can be included as part of the full production scope or as separate workstreams. We agree the production responsibilities, review rounds and final formats before starting."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate video production projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate video production projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

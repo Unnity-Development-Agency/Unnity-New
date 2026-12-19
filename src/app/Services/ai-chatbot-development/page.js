@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "AI Chatbot Development Services in Delhi NCR",
-  "description": "AI-assisted website conversations built around approved knowledge, defined tasks and responsible handover to your team. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "AI-assisted website conversations built around approved knowledge, defined tasks and responsible handover to your team.",
   "headline": "Useful answers.",
   "accent": "A clear route to a human.",
   "intro": "AI-assisted website conversations built around approved knowledge, defined tasks and responsible handover to your team.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Conversation and task design",
-      "Define the questions the assistant should help with and the actions it is allowed to perform."
+      "Define the questions the assistant should help with and the actions it is allowed to perform.",
+      "openai"
     ],
     [
       "Knowledge integration",
-      "Connect approved content and retrieval sources with an update process and access boundaries."
+      "Connect approved content and retrieval sources with an update process and access boundaries.",
+      "postgresql"
     ],
     [
       "Interface and system connections",
-      "Build the chat experience and agreed CRM or support integrations with clear loading and failure states."
+      "Build the chat experience and agreed CRM or support integrations with clear loading and failure states.",
+      "whatsapp"
     ],
     [
       "Evaluation and handover",
-      "Test representative questions, refusal boundaries and human escalation before release."
+      "Test representative questions, refusal boundaries and human escalation before release.",
+      "googlesheets"
+    ],
+    [
+      "Human support handoff",
+      "Route unresolved questions to a support agent with the conversation summary and the details the customer has already provided.",
+      "hubspot"
+    ],
+    [
+      "Multilingual conversations",
+      "Prepare examples in the languages your customers use and check product names, local wording and fallback replies with your team.",
+      "gemini"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Map questions, knowledge sources and data boundaries."
+      "Which support questions can your chatbot answer from approved material? We collect common support questions and identify the approved sources a chatbot can use."
     ],
     [
       "Shape",
-      "Design conversations and human handover."
+      "When should the conversation move to a human agent? We map conversation paths, including when the bot should ask for clarification or contact a person."
     ],
     [
       "Create",
-      "Build the interface and approved integrations."
+      "Which actions can the assistant safely complete for a customer? We connect the chat interface to approved knowledge sources and business integrations."
     ],
     [
       "Review & deliver",
-      "Evaluate answers, failure states and ongoing costs."
+      "How does the bot respond when its sources lack an answer? We check answer quality and handoff behaviour against realistic customer conversations."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What happens if the chatbot cannot find an approved answer?",
+      "Give it a clear fallback and a route to a person. For an order-specific question, agree what details it can request and what context should accompany the handoff."
+    ],
+    [
+      "How do we test a website chatbot before launch?",
+      "Build a test set from real customer questions, ambiguous requests and topics outside its remit. Check the answer against approved sources and record whether the bot should answer, clarify or escalate."
+    ],
+    [
       "Will the chatbot always answer correctly?",
       "No AI system can guarantee that. We limit the scope, use approved knowledge, evaluate representative questions and provide a clear fallback when the answer is uncertain or outside the assistant’s role."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate ai chatbot development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate ai chatbot development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

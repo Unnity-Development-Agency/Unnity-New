@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Myntra Ads Services in Delhi NCR",
-  "description": "Fashion marketplace advertising that connects collection priorities, product presentation and seasonal discovery on Myntra. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Myntra Ads management in Delhi NCR for fashion brands planning collection launches around size availability, seasonal demand and returns.",
   "headline": "Put the collection",
   "accent": "in the right context.",
   "intro": "Fashion marketplace advertising that connects collection priorities, product presentation and seasonal discovery on Myntra.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Myntra Ads account, catalogue, stock priorities and commercial targets. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Catalogue and account review",
-      "Myntra Ads planning starts with account access, product information and the eligibility of the catalogue you want to promote."
+      "Style selection",
+      "Shortlist styles by season, collection and price range for your Myntra campaign.",
+      "myntra"
     ],
     [
-      "Product and budget priorities",
-      "Define the product groups, commercial objectives and budget boundaries for collection-led activity."
+      "Size availability",
+      "Check whether popular sizes and colours are in stock before promoting a style.",
+      "pandas"
     ],
     [
-      "Campaign activation",
-      "Prepare the agreed assets and settings for available Myntra Ads options, with checks before spend begins."
+      "Collection launches",
+      "Coordinate product imagery, offer dates and budgets for new arrivals and seasonal sales.",
+      "trello"
     ],
     [
-      "Performance review",
-      "Review product interest alongside the buying journey. Use the findings to decide what to improve, pause or test next."
+      "Style performance",
+      "Review orders alongside discounts and returns to decide which styles deserve more spend.",
+      "matplotlib"
+    ],
+    [
+      "Fashion imagery review",
+      "Check cover images, colour accuracy and fit details so shoppers can compare styles before opening the product page.",
+      "photoshop"
+    ],
+    [
+      "Markdown planning",
+      "Compare sale prices with expected returns and margins to decide which discounted styles can still support advertising.",
+      "googlesheets"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review Myntra Ads access, catalogue and business goals."
+      "Which styles have enough sizes in stock for a seasonal promotion? We review your Myntra assortment against seasonal demand, sizes in stock and merchandising priorities."
     ],
     [
       "Shape",
-      "Select products and define season priorities."
+      "Which collection fits the shopping occasion and price range? We select styles for promotion and agree how to present each collection to shoppers."
     ],
     [
       "Create",
-      "Prepare assets and launch the eligible campaign scope."
+      "Does the creative lead to the exact style shown in the ad? We prepare fashion catalogue assets and launch eligible placements for the selected styles."
     ],
     [
       "Review & deliver",
-      "Review discovery signals, stock and budget decisions."
+      "Which styles should stay in the campaign as sizes sell out? We review style-level interest, sales and size availability before planning the next campaign."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How do I plan ads for a collection with uneven size availability?",
+      "Rank styles by demand and size coverage. A bestseller with only one size left may be a poor use of budget until stock is replenished."
+    ],
+    [
+      "How should I review a seasonal fashion campaign?",
+      "Compare promoted styles over the same sale period and note discounts, returns and stockouts. Those details help distinguish creative performance from changes in price or availability."
+    ],
+    [
       "Do you produce fashion campaign assets?",
       "Creative development can be scoped alongside advertising. We agree the required photography, edits, formats and usage rights before production."
     ],
@@ -123,7 +145,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate myntra ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate myntra ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

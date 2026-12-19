@@ -8,7 +8,7 @@ const service = {
   parent: null,
   seoTitle: "Social Media Marketing Services in Delhi NCR",
   description:
-    "Social strategy, content creation and community planning that make your brand’s presence useful, recognisable and connected to business goals. Serving Delhi NCR with a clearly scoped project approach.",
+    "Social strategy, content creation and community planning that make your brand’s presence useful, recognisable and connected to business goals.",
   headline: "Grow Your Brand with ",
   accent: "Social Media Marketing.",
   intro:
@@ -29,18 +29,32 @@ const service = {
     [
       "Channel strategy",
       "Define the role of each selected platform and the audience behaviours the content should support.",
+      "meta",
     ],
     [
       "Content planning and creation",
       "Develop themes, posts, short-form ideas and practical production briefs around the brand’s priorities.",
+      "canva",
     ],
     [
       "Community guidance",
       "Agree response principles, escalation routes and the boundaries of day-to-day moderation.",
+      "instagram",
     ],
     [
       "Reporting and refinement",
       "Review useful engagement, audience questions and enquiries to shape the next editorial cycle.",
+      "googleanalytics",
+    ],
+    [
+      "Short-form video briefs",
+      "Plan opening shots, talking points, captions and closing prompts so each reel answers a specific audience question.",
+      "davinciresolve",
+    ],
+    [
+      "Publishing approvals",
+      "Set review deadlines and assign owners for copy, artwork and scheduling so posts are approved before their planned dates.",
+      "trello",
     ],
   ],
   tools: [
@@ -76,7 +90,8 @@ const service = {
     },
   ],
   solutionsHeading: "What We Can Create",
-  solutionsIntro: "Social media strategy, content and community management for brands in Delhi NCR.",
+  solutionsIntro:
+    "Social media strategy, content and community management for brands in Delhi NCR.",
   solutions: [
     [
       "Brand Presence",
@@ -111,10 +126,22 @@ const service = {
   ],
   processHeading: "From the first conversation to the next decision.",
   process: [
-    ["Understand", "Review channels, audience and current content."],
-    ["Shape", "Agree themes, formats and approval responsibilities."],
-    ["Create", "Produce and publish the planned content cycle."],
-    ["Review & deliver", "Review response and adjust the next cycle."],
+    [
+      "Understand",
+      "Which posts start conversations with people who could become customers? We review your social channels, recent posts and the questions followers ask in comments.",
+    ],
+    [
+      "Shape",
+      "How often can your team review and approve new content? We agree content themes, publishing formats and who approves each post.",
+    ],
+    [
+      "Create",
+      "Which formats fit the way followers use each channel? We produce the approved posts and schedule them across the selected social platforms.",
+    ],
+    [
+      "Review & deliver",
+      "What did customers save, ask about or enquire about this month? We review saves, replies and enquiries to plan the next content calendar.",
+    ],
   ],
   reasons: [
     [
@@ -125,12 +152,21 @@ const service = {
       "Connected specialists",
       "The social media marketing brief is considered alongside the content, design and systems it depends on. Decisions are reviewed in context.",
     ],
+
     [
       "A reviewable delivery",
       "You see the direction before the final delivery. We agree what is included, how feedback is handled and what your team needs to own afterwards.",
     ],
   ],
   faqs: [
+    [
+      "Which social metrics matter if my goal is local enquiries?",
+      "Track relevant messages, calls or bookings alongside the posts that prompted them. Ask which service and area the customer needs so a spike in reach can be compared with enquiries you can serve."
+    ],
+    [
+      "Who approves posts and handles questions after publication?",
+      "Name a content approver and a contact for pricing, availability and complaints. Agree on response hours and escalation examples before the first publishing cycle."
+    ],
     [
       "Does social media management include paid advertising?",
       "Organic content and paid media are different workstreams. They can be combined, but the proposal should specify production, publishing, community work and advertising management separately.",
@@ -145,7 +181,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate social media marketing projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city.",
+      "Yes. Unnity Media is based in New Delhi and can coordinate social media marketing projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad.",
     ],
   ],
   related: [

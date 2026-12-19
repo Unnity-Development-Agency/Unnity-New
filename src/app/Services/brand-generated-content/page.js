@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "BGC (Brand Generated Content) Services in Delhi NCR",
-  "description": "Brand-owned content that brings your products, expertise and people into a coherent visual and editorial system. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Brand-owned content that brings your products, expertise and people into a coherent visual and editorial system.",
   "headline": "Your brand’s point of view.",
   "accent": "Made visible.",
   "intro": "Brand-owned content that brings your products, expertise and people into a coherent visual and editorial system.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Content direction",
-      "Define the brand themes, voice and visual standards that connect the assets."
+      "Define the brand themes, voice and visual standards that connect the assets.",
+      "pinterest"
     ],
     [
       "Production planning",
-      "Group product, people and process stories into a practical production schedule."
+      "Group product, people and process stories into a practical production schedule.",
+      "trello"
     ],
     [
       "Asset creation",
-      "Create agreed photography-led, video or designed content with clear review milestones."
+      "Create agreed photography-led, video or designed content with clear review milestones.",
+      "photoshop"
     ],
     [
       "Library and adaptations",
-      "Organise delivery formats and variations so the team can find and reuse approved assets."
+      "Organise delivery formats and variations so the team can find and reuse approved assets.",
+      "googlecloud"
+    ],
+    [
+      "Reusable post templates",
+      "Create editable layouts for product launches, customer questions and announcements so recurring posts stay visually consistent.",
+      "canva"
+    ],
+    [
+      "Asset handover",
+      "Organise approved images, clips and working files by campaign, format and usage rights for easy retrieval.",
+      "notion"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Audit current assets and brand themes."
+      "Which product questions are missing from your existing content library? We audit your existing brand content to identify missing product stories and reusable assets."
     ],
     [
       "Shape",
-      "Build the production plan and shot requirements."
+      "What shots will your team need for product pages and social posts? We plan the shot list, formats and approvals for the next production cycle."
     ],
     [
       "Create",
-      "Create content and review against the direction."
+      "Does the first edit demonstrate the product clearly in use? We produce the approved content and review first edits against your brand direction."
     ],
     [
       "Review & deliver",
-      "Deliver organised files and agreed adaptations."
+      "Which approved files can your publishing team reuse across channels? We deliver organised masters and channel-specific versions ready for your publishing team."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should a brand send before a product content shoot?",
+      "Send the actual product, current packaging, approved claims, brand references and the pages or ads that need assets. Flag any detail that must appear exactly as sold."
+    ],
+    [
+      "How can one shoot cover product pages and social ads?",
+      "Build the shot list around placements. Capture clean product details for the store, demonstrations for social and enough framing space for vertical and landscape versions."
+    ],
+    [
       "How is BGC different from UGC?",
       "BGC is produced from the brand’s own perspective and under its creative direction. UGC-style work uses a creator-led presentation. Both can be useful, but they serve different storytelling needs."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate bgc (brand generated content) projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate bgc (brand generated content) projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Three.js 3D Development Services in Delhi NCR",
-  "description": "Interactive 3D websites and product demonstrations built with Three.js, with purposeful motion, usable controls and practical performance limits. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Interactive 3D websites and product demonstrations built with Three.js, with purposeful motion, usable controls and practical performance limits.",
   "headline": "Bring the product",
   "accent": "into the experience.",
   "intro": "Interactive 3D websites and product demonstrations built with Three.js, with purposeful motion, usable controls and practical performance limits.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Experience and scene planning",
-      "Define the object, camera, controls and the user decision the scene should support."
+      "Define the object, camera, controls and the user decision the scene should support.",
+      "figma"
     ],
     [
       "Model and material integration",
-      "Prepare or integrate appropriate assets with considered lighting, materials and texture budgets."
+      "Prepare or integrate appropriate assets with considered lighting, materials and texture budgets.",
+      "blender"
     ],
     [
       "Interactive product behaviour",
-      "Connect rotation, selection and configuration controls to understandable interface feedback."
+      "Connect rotation, selection and configuration controls to understandable interface feedback.",
+      "threejs"
     ],
     [
       "Performance and fallbacks",
-      "Manage pixel ratio, asset loading and rendering demand, with a usable alternative when WebGL is unavailable."
+      "Manage pixel ratio, asset loading and rendering demand, with a usable alternative when WebGL is unavailable.",
+      "webgl"
+    ],
+    [
+      "3D product configurators",
+      "Let customers switch colours, materials or parts and see the selected combination from different angles before enquiring.",
+      "javascript"
+    ],
+    [
+      "Interactive product hotspots",
+      "Add selectable details that explain features, dimensions or assembly steps while keeping camera controls usable on touch screens.",
+      "react"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define the product decision and interaction scope."
+      "What should a buyer learn by rotating or exploring the product? We identify what visitors need to inspect or configure in the interactive 3D scene."
     ],
     [
       "Shape",
-      "Prepare scene assets and a performance budget."
+      "How detailed can the model be on the phones your customers use? We plan model assets, camera views and a rendering budget for target devices."
     ],
     [
       "Create",
-      "Build controls, lighting and interface integration."
+      "Can someone inspect the important features using touch controls? We build the Three.js scene, lighting and controls inside the website interface."
     ],
     [
       "Review & deliver",
-      "Test devices, reduced motion and WebGL fallback."
+      "What experience is available when a device cannot render the scene? We test interaction speed, reduced motion and the fallback for devices without WebGL."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What files do you need for a 3D product viewer?",
+      "Send the available 3D model, reference photos, material details and the product options customers should inspect. Model complexity and texture size help determine how much preparation the scene needs."
+    ],
+    [
+      "Do customers need to interact with the 3D scene to buy?",
+      "Keep price, specifications and the purchase action available in the regular interface. A static product image or gallery can support the same decision when the scene is still loading."
+    ],
+    [
       "Will 3D slow down the website?",
       "It can if assets and rendering are uncontrolled. We plan model complexity, texture sizes, loading and render frequency, and test representative devices before launch."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate three.js 3d development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate three.js 3d development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

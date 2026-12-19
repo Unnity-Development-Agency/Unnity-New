@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "ChatGPT Ads Services in Delhi NCR",
-  "description": "ChatGPT advertising readiness, campaign planning and measurement support for eligible accounts, grounded in your offer and the platform options available to you. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "ChatGPT advertising readiness, campaign planning and measurement support for eligible accounts, grounded in your offer and the platform options available to you.",
   "headline": "Explore a new channel.",
   "accent": "Start with a clear brief.",
   "intro": "ChatGPT advertising readiness, campaign planning and measurement support for eligible accounts, grounded in your offer and the platform options available to you.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Readiness and eligibility",
-      "Review current account access, target markets and platform requirements before committing campaign resources."
+      "Review current account access, target markets and platform requirements before committing campaign resources.",
+      "openai"
     ],
     [
       "Offer and creative planning",
-      "Develop a clear message and destination that suit the customer need and available advertising formats."
+      "Develop a clear message and destination that suit the customer need and available advertising formats.",
+      "canva"
     ],
     [
       "Test design",
-      "Define the budget, evaluation window and success measures for a controlled initial campaign."
+      "Define the budget, evaluation window and success measures for a controlled initial campaign.",
+      "jupyter"
     ],
     [
       "Measurement and learning",
-      "Review the available reporting alongside downstream enquiries or purchases, acknowledging attribution limits."
+      "Review the available reporting alongside downstream enquiries or purchases, acknowledging attribution limits.",
+      "googleanalytics"
+    ],
+    [
+      "Landing page review",
+      "Check that the destination explains the offer, answers likely buyer questions and provides a clear way to enquire.",
+      "chrome"
+    ],
+    [
+      "Launch approval checklist",
+      "Document eligibility, creative restrictions and budget approval so the team knows what must be confirmed before any spend.",
+      "notion"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Verify current eligibility and available platform options."
+      "Can your business currently access a suitable ChatGPT advertising placement? We check current ChatGPT advertising availability and whether your account can access a suitable placement."
     ],
     [
       "Shape",
-      "Review audience relevance, offer and destination."
+      "Which buyer question makes your offer relevant in context? We review the offer and landing page against the questions a potential buyer might ask."
     ],
     [
       "Create",
-      "Prepare a controlled campaign where access is available."
+      "What can you test with the placements available to your account? Where access is available, we prepare an approved pilot with a defined budget and measurement plan."
     ],
     [
       "Review & deliver",
-      "Evaluate outcomes and document the next decision."
+      "Is there enough evidence to justify a second pilot? We document the results and recommend whether to continue testing based on the evidence available."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should I verify before budgeting for a ChatGPT ads pilot?",
+      "Confirm advertiser access, supported market, billing and available reporting directly in the account or official programme materials. Set the pilot budget only after you know what placement you can buy."
+    ],
+    [
+      "How would we judge whether a pilot is worth continuing?",
+      "Choose one observable outcome, such as qualified enquiries from a dedicated destination. Record the baseline and spend cap in advance, and identify any attribution gaps when reviewing results."
+    ],
+    [
       "Will advertising make ChatGPT recommend our brand in its answers?",
       "No. Paid placements are separate from ChatGPT’s responses. Advertising does not buy influence over the model’s answers or organic recommendations."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate chatgpt ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate chatgpt ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

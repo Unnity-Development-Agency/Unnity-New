@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "Vox Pop Videos Services in Delhi NCR",
-  "description": "Interview-led street and event videos that capture relevant public perspectives with a clear editorial direction, consent and thoughtful editing. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Interview-led street and event videos that capture relevant public perspectives with a clear editorial direction, consent and thoughtful editing.",
   "headline": "Real questions.",
   "accent": "Different perspectives.",
   "intro": "Interview-led street and event videos that capture relevant public perspectives with a clear editorial direction, consent and thoughtful editing.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Editorial concept",
-      "Choose a relevant topic and question structure that encourages clear, natural answers."
+      "Choose a relevant topic and question structure that encourages clear, natural answers.",
+      "notion"
     ],
     [
       "Location and shoot planning",
-      "Define practical filming locations, crew requirements and the permissions needed for production."
+      "Define practical filming locations, crew requirements and the permissions needed for production.",
+      "google"
     ],
     [
       "Interview production",
-      "Capture usable sound and footage while explaining the intended use to participants."
+      "Capture usable sound and footage while explaining the intended use to participants.",
+      "instagram"
     ],
     [
       "Story-led editing",
-      "Build a concise sequence with accurate context, captions and channel-ready formats."
+      "Build a concise sequence with accurate context, captions and channel-ready formats.",
+      "davinciresolve"
+    ],
+    [
+      "Participant permissions",
+      "Explain the intended use of each interview and organise consent records alongside the footage selected for publication.",
+      "googlesheets"
+    ],
+    [
+      "Interview subtitles",
+      "Transcribe selected answers, check names and translations and time subtitles to preserve the speaker’s meaning.",
+      "premierepro"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define the topic, audience and editorial boundaries."
+      "Whose opinions will help answer the interview question credibly? We define the interview topic and decide whose perspectives the vox pop should capture."
     ],
     [
       "Shape",
-      "Plan locations, permissions and interview logistics."
+      "Where can you reach those people and obtain permission to film? We prepare open questions, location plans and participant permissions."
     ],
     [
       "Create",
-      "Record conversations and supporting footage."
+      "Are participants answering an open question in their own words? We record interviews and supporting footage while preserving the context of each answer."
     ],
     [
       "Review & deliver",
-      "Edit, caption and review participant context."
+      "Does each edited answer preserve what the participant meant? We edit and caption the strongest responses, checking each cut against what the participant said."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What makes a good street-interview question?",
+      "Ask one short, open question that a participant can answer from experience. Avoid putting the desired opinion into the question and keep follow-ups consistent across interviews."
+    ],
+    [
+      "Can interviews in Hindi and English be edited into one film?",
+      "Yes, when the brief includes language selection, transcription and subtitle review. Have a fluent reviewer check the meaning of each chosen excerpt before the final cut."
+    ],
+    [
       "Are vox pop responses representative market research?",
       "No. A short edited sample illustrates selected perspectives; it should not be presented as a statistically representative survey."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate vox pop videos projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate vox pop videos projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

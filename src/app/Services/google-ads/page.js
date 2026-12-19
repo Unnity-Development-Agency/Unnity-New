@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Google Ads Services in Delhi NCR",
-  "description": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business.",
   "headline": "Be there when intent",
   "accent": "becomes action.",
   "intro": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Search strategy",
-      "Organise keywords, match approaches and exclusions around services, products and customer intent."
+      "Organise keywords, match approaches and exclusions around services, products and customer intent.",
+      "google"
     ],
     [
       "Campaign management",
-      "Structure campaigns, budgets and ad assets so performance can be reviewed against the right objective."
+      "Structure campaigns, budgets and ad assets so performance can be reviewed against the right objective.",
+      "googleads"
     ],
     [
       "Display and remarketing",
-      "Plan supporting audience activity where it fits the journey and available consent-based data."
+      "Plan supporting audience activity where it fits the journey and available consent-based data.",
+      "youtube"
     ],
     [
       "Conversion optimisation",
-      "Review landing pages, lead quality and tracking so decisions reflect useful actions rather than clicks alone."
+      "Review landing pages, lead quality and tracking so decisions reflect useful actions rather than clicks alone.",
+      "googleanalytics"
+    ],
+    [
+      "Negative keyword reviews",
+      "Check the searches triggering your ads and exclude irrelevant terms that consume budget without bringing suitable enquiries.",
+      "googlesheets"
+    ],
+    [
+      "Call and form tracking",
+      "Test how calls and submitted forms are recorded so campaign decisions reflect completed enquiries instead of button clicks.",
+      "hubspot"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review account history, goals and conversion setup."
+      "Which searches have already led to a call, booking or sale? We review search terms, account history and conversion tracking to see which searches lead to business."
     ],
     [
       "Shape",
-      "Build intent groups and landing-page recommendations."
+      "What should a Delhi NCR customer see after clicking a local search ad? We group queries by intent and match each ad group to a relevant landing page."
     ],
     [
       "Create",
-      "Launch agreed campaigns with budget controls."
+      "How will you control spend while testing a new group of keywords? We write Google Ads copy, configure bids and launch within the agreed budget."
     ],
     [
       "Review & deliver",
-      "Review search terms, lead quality and next experiments."
+      "Which search terms bring qualified leads at a sustainable cost? We check lead quality against search terms and recommend exclusions and new tests."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How do I tell whether Google Ads leads are turning into customers?",
+      "Give each enquiry a status in your CRM, such as qualified, booked or sold. Compare spend with qualified enquiries and sales. Where your setup supports it, importing those outcomes gives Google Ads a signal beyond a form submission."
+    ],
+    [
+      "Should a Delhi NCR business target the whole region?",
+      "Start with the areas you can actually serve. For example, a clinic in Noida can compare booked appointments by location before allocating budget to enquiries from Gurugram."
+    ],
+    [
       "Is advertising spend included in your fee?",
       "Media spend and agency work are scoped separately. The proposal should identify the platform budget, management work, creative requirements and any tracking or landing-page development."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate google ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate google ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

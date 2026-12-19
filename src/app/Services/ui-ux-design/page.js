@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": null,
   "seoTitle": "UI/UX Design Services in Delhi NCR",
-  "description": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language.",
   "headline": "Make the next step",
   "accent": "feel obvious.",
   "intro": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Experience audit",
-      "Review the existing journey, friction points and inconsistencies against the users’ actual tasks."
+      "Review the existing journey, friction points and inconsistencies against the users’ actual tasks.",
+      "googleanalytics"
     ],
     [
       "Information architecture",
-      "Organise pages, navigation and content around findability and decision-making."
+      "Organise pages, navigation and content around findability and decision-making.",
+      "notion"
     ],
     [
       "Interface design",
-      "Develop responsive layouts, component states and visual hierarchy using the existing brand language."
+      "Develop responsive layouts, component states and visual hierarchy using the existing brand language.",
+      "figma"
     ],
     [
       "Prototypes and handover",
-      "Create reviewable interactions and document behaviour so implementation preserves the design intent."
+      "Create reviewable interactions and document behaviour so implementation preserves the design intent.",
+      "xd"
+    ],
+    [
+      "Usability testing",
+      "Observe users completing key tasks in a prototype and prioritise changes where people hesitate, make mistakes or abandon a step.",
+      "chrome"
+    ],
+    [
+      "Design system library",
+      "Document colours, spacing and reusable components with interaction states so designers and developers can build consistent screens.",
+      "storybook"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Understand the users, goals and existing experience."
+      "Where do people get stuck while trying to finish a task? We review the screens people use today and identify where they hesitate or abandon a task."
     ],
     [
       "Shape",
-      "Map the structure and prototype key journeys."
+      "Can a first-time visitor find the next step in the prototype? We map the user journey and build a clickable prototype for the decisions that need testing."
     ],
     [
       "Create",
-      "Develop responsive visual designs and states."
+      "What does a user see while waiting or after entering invalid details? We design responsive screens, including loading, empty and error states for each key interaction."
     ],
     [
       "Review & deliver",
-      "Review usability and prepare implementation guidance."
+      "What will developers receive to implement each interaction? We review usability feedback and hand over component specifications and interaction notes to developers."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What is the difference between a wireframe and a clickable prototype?",
+      "A wireframe shows what belongs on a screen. A clickable prototype links screens into a task, such as requesting a quote, so you can test navigation before development."
+    ],
+    [
+      "What should developers receive from a UI design handoff?",
+      "Ask for responsive layouts, reusable components and examples of loading, empty, error and success states. Include notes for keyboard focus and what happens after each important action."
+    ],
+    [
       "Does UI/UX design include development?",
       "Design and development can be combined, but they are separate scopes. A design engagement specifies the screens, prototypes, components and handover materials to be delivered."
     ],
@@ -119,12 +141,12 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate ui/ux design projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate ui/ux design projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [
     "frontend-development",
-    "web-application-development",
+    "app-development",
     "brand-identity-design"
   ],
   "heroVisual": {

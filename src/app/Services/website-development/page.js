@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": null,
   "seoTitle": "Website Development Services in Delhi NCR",
-  "description": "Website design and development that connect a clear customer journey with the content, commerce and systems your team needs behind it. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Website design and development that connect a clear customer journey with the content, commerce and systems your team needs behind it.",
   "headline": "A better website.",
   "accent": "Built around your business.",
   "intro": "Website design and development that connect a clear customer journey with the content, commerce and systems your team needs behind it.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Experience and frontend",
-      "Plan the sitemap, content hierarchy and responsive interface so visitors understand the offer and can take the next step."
+      "Plan the sitemap, content hierarchy and responsive interface so visitors understand the offer and can take the next step.",
+      "react"
     ],
     [
       "Backend and integrations",
-      "Connect the agreed data, authentication, payments, CRM and business workflows with clear error and permission handling."
+      "Connect the agreed data, authentication, payments, CRM and business workflows with clear error and permission handling.",
+      "nodejs"
     ],
     [
       "Commerce and content platforms",
-      "Choose a suitable CMS or commerce foundation around editing needs, catalogue complexity and ongoing ownership."
+      "Choose a suitable CMS or commerce foundation around editing needs, catalogue complexity and ongoing ownership.",
+      "shopify"
     ],
     [
       "Launch, migration and care",
-      "Plan metadata, redirects, device checks, deployment, documentation and the responsibilities for ongoing maintenance."
+      "Plan metadata, redirects, device checks, deployment, documentation and the responsibilities for ongoing maintenance.",
+      "vercel"
+    ],
+    [
+      "Editable page templates",
+      "Build reusable layouts for services, case studies and articles so your team can publish updates without rebuilding each page.",
+      "wordpress"
+    ],
+    [
+      "Search visibility checks",
+      "Review headings, internal links, redirects and indexing settings before launch to help people find the correct pages.",
+      "googlesearchconsole"
     ]
   ],
   "tools": [
@@ -92,7 +106,7 @@ const service = {
     [
       "Custom Mobile Apps",
       "Tell us what your users need to do. We turn your idea into an Android or iOS app, from the first prototype to bookings, payments, live updates and the admin tools behind them.",
-      "phone"
+      "project"
     ],
     [
       "Personal AI Assistants",
@@ -109,19 +123,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define the audience, journeys, content and integrations."
+      "What should a customer be able to do on your website? We map how visitors find your business, what they need to know and which actions the website must support."
     ],
     [
       "Shape",
-      "Review responsive designs and platform decisions."
+      "Which pages and integrations affect the project scope and timeline? We review mobile and desktop page designs with your team before settling the platform and integrations."
     ],
     [
       "Create",
-      "Develop the interface and connected business systems."
+      "How does an enquiry move from the website to your team? We build responsive pages, connect forms and business systems, and populate the agreed content."
     ],
     [
       "Review & deliver",
-      "Validate, deploy and hand over the agreed scope."
+      "What will you be able to manage yourself after launch? We test enquiry and purchase journeys, resolve launch issues and walk your team through editing the website."
     ]
   ],
   "reasons": [
@@ -140,6 +154,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Can we redesign our website without losing important search landing pages?",
+      "Record existing URLs and their traffic before changing the structure. Keep useful addresses where possible, map changed URLs to relevant replacements and check navigation and redirects after launch."
+    ],
+    [
+      "What access should our team have at website handover?",
+      "Agree who controls the domain, hosting, CMS, analytics and integrations. Ask for an editing walkthrough and a record of recurring costs so routine updates can continue after launch."
+    ],
+    [
       "Does website development include frontend and backend?",
       "The scope can cover both. A content website may use a managed CMS backend, while a portal may need custom APIs, authentication and a database. We establish the necessary architecture before quoting."
     ],
@@ -157,7 +179,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate website development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate website development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

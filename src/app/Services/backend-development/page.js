@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Backend Development Services in Delhi NCR",
-  "description": "Backend services, databases and business logic that connect your interface to the information and workflows it needs. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Backend development in Delhi NCR for business applications. Get custom APIs, database design, background jobs and deployment support.",
   "headline": "The systems behind",
   "accent": "a dependable experience.",
   "intro": "Backend services, databases and business logic that connect your interface to the information and workflows it needs.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your business rules, data model, current stack and integration requirements. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Data modelling",
-      "Define entities, relationships and data constraints around the actual business workflow."
+      "Database design",
+      "Model customers, orders and other business records with rules that prevent duplicate or inconsistent data.",
+      "postgresql"
     ],
     [
-      "Business logic and APIs",
-      "Implement validated operations with predictable responses and appropriate access checks."
+      "APIs and permissions",
+      "Build API endpoints that validate requests and check which records each user can read or change.",
+      "nodejs"
     ],
     [
-      "Background workflows",
-      "Plan queues, scheduled jobs and integration handling where work should happen outside a page request."
+      "Background jobs",
+      "Queue tasks such as invoice generation and data syncs, with retries for temporary failures.",
+      "redis"
     ],
     [
-      "Operational readiness",
-      "Include logging, environment configuration, backup responsibilities and deployment documentation in the agreed scope."
+      "Deployment and monitoring",
+      "Configure environments and logs, document deployment steps and agree who handles backups and recovery.",
+      "docker"
+    ],
+    [
+      "Third-party integrations",
+      "Connect payment, shipping or CRM systems and handle delayed or duplicate updates without creating duplicate records.",
+      "postman"
+    ],
+    [
+      "API performance tuning",
+      "Measure slow endpoints, inspect database queries and test indexing or caching changes against representative workloads.",
+      "grafana"
     ]
   ],
   "tools": [
@@ -90,19 +104,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Map business rules, data and external dependencies."
+      "Which records need to stay consistent when several users act at once? We map your business rules, data ownership and external service dependencies."
     ],
     [
       "Shape",
-      "Design the API contracts and storage model."
+      "What data does each client need to send and receive? We design API contracts and storage models around the operations the product needs."
     ],
     [
       "Create",
-      "Implement operations and failure handling."
+      "How should the service respond when an integration is unavailable? We implement backend services with validation and handling for failed requests."
     ],
     [
       "Review & deliver",
-      "Test boundaries and document deployment ownership."
+      "Who will deploy updates and investigate failed requests? We test permissions and failure paths, then document deployment and maintenance responsibilities."
     ]
   ],
   "reasons": [
@@ -121,6 +135,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should an API handover include?",
+      "Request endpoint documentation, example requests and responses, environment setup and a named owner for deployments. Include expected error cases so another team can integrate without guessing."
+    ],
+    [
+      "How should we plan a database change on a live application?",
+      "Identify which existing records and app versions depend on the current format. Agree on backups, a staged migration, verification steps and what to do if the rollout has to be paused."
+    ],
+    [
       "Which backend technology should we use?",
       "We assess the current stack, team skills, workload and integrations before choosing. The aim is a maintainable fit, not the largest possible technology list."
     ],
@@ -134,13 +156,13 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate backend development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate backend development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [
     "authentication-api-development",
-    "web-application-development",
-    "managed-it-services"
+    "app-development",
+    "frontend-development"
   ],
   "heroVisual": {
     "initial": "B",

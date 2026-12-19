@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": null,
   "seoTitle": "App Development Services in Delhi NCR",
-  "description": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them.",
   "headline": "A mobile experience",
   "accent": "worth coming back to.",
   "intro": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Mobile product definition",
-      "Map the core use cases, platform needs and first-release priorities before expanding the feature list."
+      "Map the core use cases, platform needs and first-release priorities before expanding the feature list.",
+      "android"
     ],
     [
       "Interface and interaction design",
-      "Design navigation, forms and feedback around touch interaction and mobile context."
+      "Design navigation, forms and feedback around touch interaction and mobile context.",
+      "figma"
     ],
     [
       "Application development",
-      "Build the agreed screens and features, including appropriate loading, offline and permission states."
+      "Build the agreed screens and features, including appropriate loading, offline and permission states.",
+      "react"
     ],
     [
       "Backend and release integration",
-      "Connect accounts and data, test the app journey and plan store submission and ownership requirements."
+      "Connect accounts and data, test the app journey and plan store submission and ownership requirements.",
+      "nodejs"
+    ],
+    [
+      "Push notifications",
+      "Set up opt-in reminders and order updates that open the relevant screen and respect user notification preferences.",
+      "firebase"
+    ],
+    [
+      "Offline behaviour",
+      "Decide which records stay available without a connection and show users when pending changes have synced successfully.",
+      "apple"
     ]
   ],
   "tools": [
@@ -85,19 +99,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define users, platforms and the first release."
+      "Which customer task belongs in the first app release? We identify the first mobile journey worth releasing and the platforms it needs to support."
     ],
     [
       "Shape",
-      "Prototype the main journeys and feedback states."
+      "How should the app behave when a permission is declined? We prototype core screens and check what users see when data is missing or a request fails."
     ],
     [
       "Create",
-      "Develop the app and backend connections."
+      "Can a tester complete the core journey with realistic data? We build the app and connect approved services using realistic test data."
     ],
     [
       "Review & deliver",
-      "Test devices and prepare the release process."
+      "Which devices and release accounts are needed for launch? We check the core journey on agreed devices and prepare the release handover."
     ]
   ],
   "reasons": [
@@ -116,6 +130,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should we include in the first version of a mobile app?",
+      "Choose one task a real user needs to complete end to end, such as booking an appointment. Prioritise the screens, backend operations and recovery steps required for that task."
+    ],
+    [
+      "Who should own the app store accounts and ongoing services?",
+      "Identify the business owner for store accounts, hosting, notifications and analytics before release. Document billing and team access so future updates do not depend on a single developer."
+    ],
+    [
       "Can you build for both iOS and Android?",
       "Yes, the platform scope is agreed at the start. We assess shared-code and platform-specific requirements based on features, performance needs and long-term maintenance."
     ],
@@ -129,7 +151,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate app development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate app development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

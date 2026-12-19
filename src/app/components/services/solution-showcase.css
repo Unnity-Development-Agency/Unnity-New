@@ -141,6 +141,7 @@
   .solution-stage .solution-art[inert] { transform: translateX(14px); }
 }
 @media (max-width: 760px) {
+  .svc-solutions-section .svc-section-top > p:not(.svc-eyebrow) { display: none; }
   .svc-solutions-section .svc-container { max-width: 540px; }
   .solution-stage { grid-template-columns: 1fr; grid-template-rows: auto; gap: 20px; padding: 0; }
   .solution-controls { justify-content: space-between; gap: 6px; }

@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Amazon Ads Services in Delhi NCR",
-  "description": "Amazon advertising strategy that connects product readiness, search intent and campaign organisation around your catalogue. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Amazon Ads management in Delhi NCR for sellers who need help with Sponsored Products, search terms, product targeting and ad spend.",
   "headline": "Meet shoppers",
   "accent": "closer to the purchase.",
   "intro": "Amazon advertising strategy that connects product readiness, search intent and campaign organisation around your catalogue.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Amazon Ads account, catalogue, stock priorities and commercial targets. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Catalogue and account review",
-      "Amazon Ads planning starts with account access, product information and the eligibility of the catalogue you want to promote."
+      "Product listing review",
+      "Check titles, images, pricing and stock before sending shoppers to an Amazon product page.",
+      "amazon"
     ],
     [
-      "Product and budget priorities",
-      "Define the product groups, commercial objectives and budget boundaries for search terms-led activity."
+      "Search term targeting",
+      "Group relevant shopper queries by product and separate branded searches from category searches.",
+      "pandas"
     ],
     [
-      "Campaign activation",
-      "Prepare the agreed assets and settings for available Amazon Ads options, with checks before spend begins."
+      "Product targeting",
+      "Select comparable products and categories for eligible Sponsored Products campaigns.",
+      "jupyter"
     ],
     [
-      "Performance review",
-      "Read advertising outcomes alongside stock and margin. Use the findings to decide what to improve, pause or test next."
+      "Ad spend review",
+      "Compare search term costs with attributed sales and product margins before adjusting bids.",
+      "matplotlib"
+    ],
+    [
+      "Negative targeting",
+      "Review irrelevant queries and product placements and recommend exclusions where supported to reduce spend on poorly matched shoppers.",
+      "python"
+    ],
+    [
+      "Launch budgets",
+      "Separate new listings from established sellers and set spending limits based on available stock, selling price and margin.",
+      "googlesheets"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review Amazon Ads access, catalogue and business goals."
+      "Which listings can sustain extra orders without running out of stock? We review your Amazon catalogue, stock cover and advertising goals to identify products ready for paid traffic."
     ],
     [
       "Shape",
-      "Select products and define product detail priorities."
+      "Which product detail pages need better images or clearer buying information? We group priority products by shopping intent and identify detail pages that need work before launch."
     ],
     [
       "Create",
-      "Prepare assets and launch the eligible campaign scope."
+      "How much can each campaign spend and where will shoppers land? We prepare eligible Amazon ad placements, set campaign budgets and check the product destinations."
     ],
     [
       "Review & deliver",
-      "Review sales signals signals, stock and budget decisions."
+      "Which products generated enough attributed sales to justify their ad spend? We compare attributed sales with ad spend and stock levels before recommending the next budget split."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Why might an advertised Amazon product stop receiving impressions?",
+      "Check stock, listing eligibility and campaign status first. Sponsored Products depend on the advertised item being available. Raising bids will not fix an unavailable product."
+    ],
+    [
+      "What advertising cost of sales can my product afford?",
+      "Start with the money left from a sale after product cost, selling fees and fulfilment. Compare that margin with ad spend divided by attributed sales, allowing room for returns and your profit target."
+    ],
+    [
       "Can you manage campaigns for an existing Amazon seller account?",
       "Yes. We review account permissions, catalogue condition and available campaign options before defining the scope. Product content and operational changes are agreed separately."
     ],
@@ -123,7 +145,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate amazon ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate amazon ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

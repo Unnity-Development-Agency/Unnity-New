@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "UGC Video Services in Delhi NCR",
-  "description": "Creator-style product videos with considered scripts, real demonstrations and edits designed for the channels where your audience watches. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Creator-style product videos with considered scripts, real demonstrations and edits designed for the channels where your audience watches.",
   "headline": "Product stories",
   "accent": "that feel human.",
   "intro": "Creator-style product videos with considered scripts, real demonstrations and edits designed for the channels where your audience watches.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Concepts and hooks",
-      "Develop opening ideas around the customer problem, product benefit and intended placement."
+      "Develop opening ideas around the customer problem, product benefit and intended placement.",
+      "instagram"
     ],
     [
       "Creator and production briefs",
-      "Set the filming requirements, demonstrations, spoken points and visual references."
+      "Set the filming requirements, demonstrations, spoken points and visual references.",
+      "notion"
     ],
     [
       "Editing and adaptations",
-      "Shape pacing, captions, sound and aspect ratios for the agreed distribution channels."
+      "Shape pacing, captions, sound and aspect ratios for the agreed distribution channels.",
+      "davinciresolve"
     ],
     [
       "Usage and variation planning",
-      "Agree rights and create meaningful variations in message or structure for testing."
+      "Agree rights and create meaningful variations in message or structure for testing.",
+      "meta"
+    ],
+    [
+      "Product demonstrations",
+      "Plan close-ups and practical usage shots that show how the product works and answer common purchase questions.",
+      "youtube"
+    ],
+    [
+      "Captioned mobile edits",
+      "Add readable subtitles, keep important text clear of app controls and check each edit with the sound off.",
+      "premierepro"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review product information, audience and usage rights."
+      "Where will you use the creator video and for how long? We review product details, creator fit and the usage rights your UGC campaign needs."
     ],
     [
       "Shape",
-      "Approve concepts and creator production briefs."
+      "Which product benefit should the creator demonstrate on camera? We agree hooks and talking points while leaving room for the creator’s own voice."
     ],
     [
       "Create",
-      "Film or coordinate footage and create first edits."
+      "Does the opening show a real use case in the creator's own voice? We coordinate filming and assemble short-form edits from the approved footage."
     ],
     [
       "Review & deliver",
-      "Review claims, captions and delivery formats."
+      "Which edits, captions and usage permissions are covered by the brief? We check product claims, captions and export formats before delivering each version."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Does a UGC quote include raw footage and alternate hooks?",
+      "Only when the brief includes them. List each finished edit, opening variation, captioned version and raw clip pack so you can compare creator quotes on the same basis."
+    ],
+    [
+      "What happens if we want a different script after filming?",
+      "Agree on the script and product claims before recording. A caption change can usually be handled in the edit, while a different demonstration may require new footage and a revised estimate."
+    ],
+    [
       "Is UGC always filmed by customers?",
       "In this service, UGC refers to creator-style branded content. It may be commissioned from creators and should not be represented as unsolicited customer testimony when it is not."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate ugc video projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate ugc video projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

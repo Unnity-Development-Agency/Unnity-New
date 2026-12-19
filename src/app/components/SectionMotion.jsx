@@ -34,20 +34,20 @@ const CONTENT = [
   ".web-faq-list > details",
 ].join(", ");
 
-export default function HomeMotion({ rootSelector = ".home-page" }) {
+export default function SectionMotion() {
   useEffect(() => {
-    const root = document.querySelector(rootSelector);
+    const root = document.body;
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (!root || !window.IntersectionObserver) return;
     let observer;
     let mutations;
-    let frame;
+    const selector = [CARDS, CONTENT, "main h1", "main h2", "main footer h3", ".svc-faq details", ".svc-process-copy", ".svc-process-story figure", "main section"].join(", ");
     const animations = new Map();
 
     function stop() {
       observer?.disconnect();
       mutations?.disconnect();
-      cancelAnimationFrame(frame);
+
       animations.forEach(animation => animation.cancel());
       animations.clear();
     }
@@ -58,24 +58,26 @@ export default function HomeMotion({ rootSelector = ".home-page" }) {
       const registered = new WeakSet();
       observer = new IntersectionObserver(entries => {
         entries.forEach(({ target, isIntersecting }) => {
-          if (!isIntersecting) return;
+          if (!isIntersecting || !target.isConnected) return;
           observer.unobserve(target);
           // Re-entering the viewport never replays an entrance.
-          if (target.dataset.homeEntered) return;
-          target.dataset.homeEntered = "true";
-          const index = [...target.parentElement.children].indexOf(target);
+          if (target.dataset.sectionEntered) return;
+          target.dataset.sectionEntered = "true";
+          const index = Array.prototype.indexOf.call(target.parentElement.children, target);
           const card = target.matches(CARDS);
           const sign = index % 2 ? 1 : -1;
           const compact = window.innerWidth <= 650;
-          const from = card
+          const heading = target.matches("h1,h2");
+          const surface = target.matches("section");
+          const from = surface ? { opacity: .78 } : heading ? { opacity: .24, translate: "0 .45em", scale: ".99" } : card
             ? { opacity: 0, transform: `perspective(1000px) translateY(${compact ? 14 : 24}px) rotateX(6deg) rotateY(${sign * (compact ? 3 : 8)}deg) scale(.985)` }
             : { opacity: 0, translate: `${sign * (compact ? 8 : 16)}px 10px` };
-          const to = card
+          const to = surface ? { opacity: 1 } : heading ? { opacity: 1, translate: "0 0", scale: "1" } : card
             ? { opacity: 1, transform: "perspective(1000px) translateY(0) rotateX(0) rotateY(0) scale(1)" }
             : { opacity: 1, translate: "0 0" };
           if (target.contains(document.activeElement)) return;
           const animation = target.animate([from, to], {
-            duration: card ? 520 : 400,
+            duration: heading ? 620 : card ? 520 : 400,
             delay: Math.min(index % 4, 3) * 30,
             easing: "cubic-bezier(.16, 1, .3, 1)",
             fill: "backwards",
@@ -83,20 +85,23 @@ export default function HomeMotion({ rootSelector = ".home-page" }) {
           animations.set(target, animation);
           animation.onfinish = () => animations.delete(target);
         });
-      }, { threshold: 0.06, rootMargin: "0px 0px -16px 0px" });
+      }, { threshold: 0 });
 
-      function register() {
-        root.querySelectorAll(`${CARDS}, ${CONTENT}`).forEach(element => {
-          if (registered.has(element) || element.dataset.homeEntered) return;
-          registered.add(element);
-          observer.observe(element);
-        });
+      function observe(element) {
+        if (registered.has(element) || element.dataset.sectionEntered) return;
+        if (element.matches("section") && element.querySelector("section,h1,h2")) return;
+        if (element.closest("[aria-hidden=true], [hidden]")) return;
+        registered.add(element);
+        observer.observe(element);
       }
-      register();
-      // Category changes and Explore more introduce fresh cards.
-      mutations = new MutationObserver(() => {
-        cancelAnimationFrame(frame);
-        frame = requestAnimationFrame(register);
+      function register(node) {
+        if (!(node instanceof Element)) return;
+        if (node.matches(selector)) observe(node);
+        node.querySelectorAll(selector).forEach(observe);
+      }
+      register(root);
+      mutations = new MutationObserver(records => {
+        for (const record of records) record.addedNodes.forEach(register);
       });
       mutations.observe(root, { childList: true, subtree: true });
     }
@@ -115,7 +120,7 @@ export default function HomeMotion({ rootSelector = ".home-page" }) {
       preference.removeEventListener("change", start);
       root.removeEventListener("focusin", finishFocused);
     };
-  }, [rootSelector]);
+  }, []);
 
   return null;
 }

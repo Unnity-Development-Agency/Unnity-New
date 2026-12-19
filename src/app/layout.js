@@ -1,5 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "lenis/dist/lenis.css";
+import PointerAccent from "./components/PointerAccent";
+import SectionMotion from "./components/SectionMotion";
+import SmoothScroll from "./components/SmoothScroll";
 import { site } from "./site";
 import Header from "./components/header/Header";
 import QuoteWidget from "./components/quote/QuoteWidget";
@@ -56,6 +60,9 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <SmoothScroll />
+        <SectionMotion />
+        <PointerAccent />
         <Header />
         {children}
         <QuoteWidget />

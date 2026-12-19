@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Authentication & API Development Services in Delhi NCR",
-  "description": "Authentication, authorisation and API integrations designed around your users, data boundaries and connected business systems. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Authentication, authorisation and API integrations designed around your users, data boundaries and connected business systems.",
   "headline": "The right access.",
   "accent": "The right connection.",
   "intro": "Authentication, authorisation and API integrations designed around your users, data boundaries and connected business systems.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Authentication journeys",
-      "Design sign-in, registration, recovery and session states around the chosen identity provider."
+      "Design sign-in, registration, recovery and session states around the chosen identity provider.",
+      "oauth"
     ],
     [
       "Roles and permissions",
-      "Define and enforce access rules on the server, with appropriate resource-level checks."
+      "Define and enforce access rules on the server, with appropriate resource-level checks.",
+      "supabase"
     ],
     [
       "API contracts",
-      "Create clear request and response structures with validation, errors and versioning considerations."
+      "Create clear request and response structures with validation, errors and versioning considerations.",
+      "graphql"
     ],
     [
       "Third-party integrations",
-      "Connect approved services with scoped credentials, webhook verification and failure handling."
+      "Connect approved services with scoped credentials, webhook verification and failure handling.",
+      "postman"
+    ],
+    [
+      "Multi-factor sign-in",
+      "Add a second verification step and plan recovery for users who lose access to their registered device.",
+      "firebase"
+    ],
+    [
+      "Developer documentation",
+      "Provide example requests, response formats and error explanations so client teams can integrate and test each endpoint.",
+      "swagger"
     ]
   ],
   "tools": [
@@ -85,19 +99,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define identities, roles and data boundaries."
+      "Which users and applications need access to each resource? We identify who needs access, what each role can do and which systems hold user data."
     ],
     [
       "Shape",
-      "Choose providers and document API contracts."
+      "How should a session start, expire and recover? We select identity providers and document sign-in, session and API requirements."
     ],
     [
       "Create",
-      "Implement flows, integrations and error states."
+      "What should a user see if a sign-in or verification step fails? We implement the approved authentication flows and connect them to protected endpoints."
     ],
     [
       "Review & deliver",
-      "Test access boundaries and hand over configuration."
+      "Can each role access only the records it needs? We test role boundaries and recovery flows, then hand over configuration guidance."
     ]
   ],
   "reasons": [
@@ -116,6 +130,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How should we decide which staff roles need access?",
+      "List the tasks each role performs and the records those tasks require. Review that permission matrix with the business owner before connecting it to your identity provider."
+    ],
+    [
+      "What account recovery journeys should we review before launch?",
+      "Walk through a forgotten password, an expired invitation and loss of access to a sign-in device. Agree on recovery ownership and user-facing guidance for each supported sign-in method."
+    ],
+    [
       "Should we build our own login system?",
       "A suitable managed identity provider can reduce implementation burden. We compare its capabilities and costs with your requirements before deciding whether custom work is needed."
     ],
@@ -129,12 +151,12 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate authentication & api development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate authentication & api development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [
     "backend-development",
-    "web-application-development",
+    "app-development",
     "ai-chatbot-development"
   ],
   "heroVisual": {

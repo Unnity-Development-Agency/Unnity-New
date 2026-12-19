@@ -7,7 +7,7 @@ const service = {
   "category": "Strategy & Brand",
   "parent": null,
   "seoTitle": "Brand Consultation Services in Delhi NCR",
-  "description": "Brand strategy workshops and practical recommendations that clarify who you serve, what makes your offer relevant and how to communicate it. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Brand strategy workshops and practical recommendations that clarify who you serve, what makes your offer relevant and how to communicate it.",
   "headline": "Find your position.",
   "accent": "Give your brand direction.",
   "intro": "Brand strategy workshops and practical recommendations that clarify who you serve, what makes your offer relevant and how to communicate it.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Brand discovery",
-      "Review business goals, customer perceptions, product strengths and the story your team currently tells."
+      "Review business goals, customer perceptions, product strengths and the story your team currently tells.",
+      "notion"
     ],
     [
       "Audience and category mapping",
-      "Understand the alternatives customers consider and the needs your proposition can credibly address."
+      "Understand the alternatives customers consider and the needs your proposition can credibly address.",
+      "google"
     ],
     [
       "Positioning and messaging",
-      "Define the value proposition, reasons to believe, message hierarchy and tone principles."
+      "Define the value proposition, reasons to believe, message hierarchy and tone principles.",
+      "canva"
     ],
     [
       "Activation roadmap",
-      "Translate strategy into priorities for identity, content, customer experience and campaign development."
+      "Translate strategy into priorities for identity, content, customer experience and campaign development.",
+      "trello"
+    ],
+    [
+      "Positioning workshops",
+      "Compare potential brand promises against customer needs and available evidence, then agree which promise the team can support.",
+      "figma"
+    ],
+    [
+      "Sales messaging toolkit",
+      "Turn positioning into a short pitch, answers to common objections and examples your sales team can use in meetings.",
+      "hubspot"
     ]
   ],
   "tools": [
@@ -70,19 +84,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Gather business context and existing research."
+      "Why would customers choose your brand over the closest alternative? We review customer research and discuss where your brand fits in the buying decision."
     ],
     [
       "Shape",
-      "Explore audience needs and category alternatives."
+      "Which point of difference can your business credibly demonstrate? We compare audience needs with competitor positioning to identify a credible point of difference."
     ],
     [
       "Create",
-      "Develop and review positioning options."
+      "Would a customer recognise the promised benefit in the actual product? We draft positioning options and test each against your offer and supporting evidence."
     ],
     [
       "Review & deliver",
-      "Document the direction and activation priorities."
+      "Where should the new positioning appear first? We document the chosen position and identify which customer touchpoints should change first."
     ]
   ],
   "reasons": [
@@ -101,6 +115,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Should we reposition our brand before commissioning a redesign?",
+      "Consider positioning first if customers struggle to explain who the offer is for or why it costs more. If the proposition is clear and the visuals are inconsistent, identity design may be the more focused brief."
+    ],
+    [
+      "What evidence helps a positioning workshop?",
+      "Bring recent sales objections, customer language, competitor alternatives and examples of repeat purchases. These give the team something concrete against which to test a proposed brand promise."
+    ],
+    [
       "Is logo design included in brand consultation?",
       "Consultation establishes the strategy. Logo and visual identity work can follow as a separate or combined scope, with the strategy guiding the creative decisions."
     ],
@@ -114,7 +136,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate brand consultation projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate brand consultation projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

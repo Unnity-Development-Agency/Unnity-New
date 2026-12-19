@@ -4,6 +4,8 @@ import HoverCard from "../HoverCard";
 import "./ai-film-guide.css";
 
 export const FILM_FAQS = [
+  { question: "Can we approve the look before generating the whole film?", answer: "Ask for a storyboard and representative stills or a short motion test. Use that review to settle product appearance, camera movement and colour before commissioning the remaining shots." },
+  { question: "What if our packaging changes after the first cut?", answer: "Send the new artwork and identify every shot where the pack appears. A flat label in a composited shot may be editable, while a moving product close-up may need a replacement shot. Confirm the affected versions before approving the change." },
   { question: "What is AI video production?", answer: "AI video production uses generative tools to create or extend footage within a filmmaking workflow. At Unnity Media, that workflow includes a brief, script, storyboard, shot selection, editing, colour and sound. The result can be a brand film, product video, commercial or social campaign." },
   { question: "How much does an AI video cost?", answer: "The quote depends on the film length, number and complexity of scenes, product references, voice-over, languages and final versions. Share your brief, reference films and intended channels so we can define a scope and estimate. A six-second cutdown and a narrative brand film need different production plans." },
   { question: "How long does production take?", answer: "Timing depends on the creative direction, shot complexity and review rounds. We agree milestones for the script, storyboard and final edit before production. Share a fixed launch date at the briefing stage so the scope can be planned around it." },

@@ -1,0 +1,15 @@
+.pointer-accent { position: fixed; inset: 0; z-index: 9999; pointer-events: none; overflow: hidden; }
+.pointer-halo, .pointer-word { position: absolute; pointer-events: none; }
+.pointer-halo { top: -9px; left: -9px; width: 18px; height: 18px; border: 1px solid #8366aa78; border-radius: 50%; background: #bda0e31c; box-shadow: 0 0 0 2px #fff3; }
+.pointer-word { padding: 3px 9px; border-radius: 20px; color: var(--brand); background: #fcf9fff2; font: 550 12px/1.4 var(--font-geist-sans), sans-serif; animation: pointer-word-rise 850ms cubic-bezier(.22,.7,.25,1) both; }
+.pointer-word::before { content: ""; position: absolute; left: 50%; top: 100%; width: 14px; height: 14px; border-radius: 50%; border: 1px solid #9672b6; animation: pointer-echo 600ms ease-out both; }
+@keyframes pointer-word-rise {
+  0% { opacity: 0; transform: translate(-50%, -60%) scale(.93); }
+  20%, 65% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -165%); }
+}
+@keyframes pointer-echo {
+  from { transform: translate(-50%, -25%) scale(.4); opacity: .7; }
+  to { transform: translate(-50%, 40%) scale(2.8); opacity: 0; }
+}
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .pointer-accent { display: none; } }

@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Wix Development Services in Delhi NCR",
-  "description": "Wix website design and development that connect clear page structure, responsive layouts and the business features your team needs to maintain. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Wix website design and development that connect clear page structure, responsive layouts and the business features your team needs to maintain.",
   "headline": "A polished website.",
   "accent": "A practical way to manage it.",
   "intro": "Wix website design and development that connect clear page structure, responsive layouts and the business features your team needs to maintain.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Website structure and design",
-      "Plan pages, navigation and responsive layouts around the offer and customer journey."
+      "Plan pages, navigation and responsive layouts around the offer and customer journey.",
+      "wix"
     ],
     [
       "Content and CMS setup",
-      "Organise the agreed editable content so updates follow a clear publishing process."
+      "Organise the agreed editable content so updates follow a clear publishing process.",
+      "googlecloud"
     ],
     [
       "Business features",
-      "Configure supported forms, bookings, commerce or other features after checking plan and platform capabilities."
+      "Configure supported forms, bookings, commerce or other features after checking plan and platform capabilities.",
+      "googleanalytics"
     ],
     [
       "Launch and training",
-      "Review mobile behaviour, metadata and key actions, then walk the team through maintaining the site."
+      "Review mobile behaviour, metadata and key actions, then walk the team through maintaining the site.",
+      "googlesearchconsole"
+    ],
+    [
+      "Custom Velo development",
+      "Add JavaScript interactions, filtered CMS listings and custom form validation when standard Wix widgets do not cover the workflow.",
+      "javascript"
+    ],
+    [
+      "Enquiry routing",
+      "Connect forms to the correct inbox, set up confirmation emails and test what customers receive after submitting an enquiry.",
+      "hubspot"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Confirm requirements and platform suitability."
+      "Can Wix support the bookings, forms or pages your business needs? We review your content and check how the required customer journeys fit Wix."
     ],
     [
       "Shape",
-      "Design the page structure and responsive direction."
+      "How quickly can a phone visitor find your service and enquire? We plan the page hierarchy and design responsive layouts for key screens."
     ],
     [
       "Create",
-      "Build layouts and configure supported features."
+      "Who should receive each enquiry submitted through the website? We build the Wix pages and configure the approved forms and platform features."
     ],
     [
       "Review & deliver",
-      "Check key journeys and provide an editing walkthrough."
+      "Which content can your team safely edit after launch? We check mobile layouts and form submissions, then show your editors how to make updates."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Can our staff update a Wix site after handover?",
+      "Agree which pages, collections and forms staff need to maintain. Ask an editor to change a real item during handover so permissions and the publishing process are clear."
+    ],
+    [
+      "What should we check when replacing an old Wix page?",
+      "Record its current URL and incoming links. If the address changes, plan a relevant redirect, update navigation and test the enquiry form on the replacement page."
+    ],
+    [
       "Can you redesign an existing Wix website?",
       "Yes. We assess the existing structure, content and platform setup before defining the redesign scope and any URL changes."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate wix development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate wix development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

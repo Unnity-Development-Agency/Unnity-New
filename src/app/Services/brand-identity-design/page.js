@@ -7,7 +7,7 @@ const service = {
   "category": "Strategy & Brand",
   "parent": null,
   "seoTitle": "Brand Identity & Design Services in Delhi NCR",
-  "description": "Logo design, visual language and brand guidelines that turn a clear positioning into an identity people can recognise across channels. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Logo design, visual language and brand guidelines that turn a clear positioning into an identity people can recognise across channels.",
   "headline": "Distinct by design.",
   "accent": "Consistent everywhere.",
   "intro": "Logo design, visual language and brand guidelines that turn a clear positioning into an identity people can recognise across channels.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Identity direction",
-      "Explore visual territories that follow the brand strategy and suit the contexts in which the identity will appear."
+      "Explore visual territories that follow the brand strategy and suit the contexts in which the identity will appear.",
+      "pinterest"
     ],
     [
       "Logo systems",
-      "Develop primary and supporting marks with practical variants for scale, contrast and placement."
+      "Develop primary and supporting marks with practical variants for scale, contrast and placement.",
+      "illustrator"
     ],
     [
       "Typography and colour",
-      "Define readable type relationships and a colour palette with usable combinations for digital and print."
+      "Define readable type relationships and a colour palette with usable combinations for digital and print.",
+      "figma"
     ],
     [
       "Guidelines and applications",
-      "Document the system and demonstrate how it works in selected everyday communication materials."
+      "Document the system and demonstrate how it works in selected everyday communication materials.",
+      "canva"
+    ],
+    [
+      "Packaging applications",
+      "Apply the identity to a sample pack, checking product names, variants and essential details at actual print size.",
+      "photoshop"
+    ],
+    [
+      "Production files",
+      "Supply organised vector artwork, web exports and light and dark logo variations with guidance on where to use each.",
+      "googlecloud"
     ]
   ],
   "tools": [
@@ -70,19 +84,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review positioning and practical use cases."
+      "Where must your identity work, from a profile icon to printed packaging? We review your positioning and collect examples of where the identity needs to work."
     ],
     [
       "Shape",
-      "Present distinct identity directions."
+      "How will each design direction look on a real customer touchpoint? We present visual directions using typography, colour and logo studies in realistic applications."
     ],
     [
       "Create",
-      "Refine the selected system and applications."
+      "Does the logo remain legible at the smallest size you use? We refine the selected direction into a consistent set of marks, layouts and usage rules."
     ],
     [
       "Review & deliver",
-      "Prepare guidelines and agreed file formats."
+      "Which logo files and usage rules will your team receive? We hand over approved brand assets and a guide for print and digital teams."
     ]
   ],
   "reasons": [
@@ -101,6 +115,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should a small brand ask for beyond a logo?",
+      "Prioritise the places customers already see you. For example, an ecommerce brand may need a readable profile mark, packaging colours and product image templates before it needs a large brand manual."
+    ],
+    [
+      "How do we test a logo before approving it?",
+      "Review it at actual size on a phone, in one colour and on the intended packaging or signage. Fine details that look good in a presentation can disappear in everyday use."
+    ],
+    [
       "Will we receive different logo file formats?",
       "The delivery scope specifies vector and raster files, colour variants and usage guidance. We also document relevant font and asset licenses."
     ],
@@ -114,7 +136,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate brand identity & design projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate brand identity & design projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

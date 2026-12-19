@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Flipkart Ads Services in Delhi NCR",
-  "description": "Flipkart campaign planning and catalogue-led advertising that connect product selection, retail moments and spend review. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Flipkart Ads management in Delhi NCR for sellers planning listing promotions, sale budgets and product-level performance reviews.",
   "headline": "Make your catalogue",
   "accent": "easier to discover.",
   "intro": "Flipkart campaign planning and catalogue-led advertising that connect product selection, retail moments and spend review.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Flipkart Ads account, catalogue, stock priorities and commercial targets. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Catalogue and account review",
-      "Flipkart Ads planning starts with account access, product information and the eligibility of the catalogue you want to promote."
+      "Flipkart listing checks",
+      "Review product titles, variants, prices and delivery availability for the listings you want to advertise.",
+      "flipkart"
     ],
     [
-      "Product and budget priorities",
-      "Define the product groups, commercial objectives and budget boundaries for catalogue-led activity."
+      "Seller catalogue selection",
+      "Group products by category, selling price and available stock to decide which listings to promote.",
+      "pandas"
     ],
     [
-      "Campaign activation",
-      "Prepare the agreed assets and settings for available Flipkart Ads options, with checks before spend begins."
+      "Sale campaign budgets",
+      "Set separate spending limits for sale days and regular trading days.",
+      "trello"
     ],
     [
-      "Performance review",
-      "Review product-level outcomes and the next actions. Use the findings to decide what to improve, pause or test next."
+      "Listing performance",
+      "Compare clicks and orders by listing to spot products that attract traffic but lose buyers.",
+      "matplotlib"
+    ],
+    [
+      "Offer review",
+      "Compare advertised prices with planned discounts and seller costs to identify which products can support a sale campaign.",
+      "googlesheets"
+    ],
+    [
+      "Inventory planning",
+      "Check available variants before a promotion and prepare alternative listings if popular products run low during the event.",
+      "notion"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review Flipkart Ads access, catalogue and business goals."
+      "Which Flipkart listings have the stock and margins to advertise? We check Flipkart listings, available inventory and seller account access before choosing what to promote."
     ],
     [
       "Shape",
-      "Select products and define placement priorities."
+      "Where do competing products appear when shoppers browse your category? We shortlist products and placements around the categories where shoppers compare your offer."
     ],
     [
       "Create",
-      "Prepare assets and launch the eligible campaign scope."
+      "Which seller listings will receive paid traffic and at what budget? We prepare listing assets and launch eligible Flipkart campaigns within the approved budget."
     ],
     [
       "Review & deliver",
-      "Review review signals, stock and budget decisions."
+      "Are shoppers clicking the product and then leaving without ordering? We review product clicks, orders and availability to decide which listings need investment or revision."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Which Flipkart listings should I promote first?",
+      "Shortlist products with dependable stock, clear variant photos and enough margin to cover advertising. Check delivery availability and the offer shoppers see before sending traffic."
+    ],
+    [
+      "Why are Flipkart shoppers clicking without ordering?",
+      "Open the exact advertised listing on a phone. Compare its price, images, size options and delivery estimate with competing listings, then check whether the issue affects one product or the whole campaign."
+    ],
+    [
       "Do you also improve product listings?",
       "Listing recommendations can accompany the advertising review. Copy, imagery and catalogue updates are included only when explicitly scoped."
     ],
@@ -123,7 +145,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate flipkart ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate flipkart ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

@@ -9,6 +9,7 @@
   width: min(1240px, calc(100% - 64px));
   margin-inline: auto;
 }
+.svc-page :is(h1, h2) { overflow-wrap: anywhere; }
 .svc-page h1 {
   font-size: clamp(40px, 4.1vw, 64px);
   line-height: 1.09;
@@ -262,6 +263,7 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
+.svc-scope-grid { grid-auto-rows: 1fr; }
 .svc-scope-grid > a {
   display: flex;
   flex-direction: column;
@@ -285,12 +287,6 @@
   .svc-scope-grid { grid-template-columns: 1fr; gap: 14px; }
   .svc-scope-grid > a { padding: 22px 22px 0; }
 }
-.svc-page .svc-reasons .service-hover-card {
-  padding: 22px;
-  border: 1px solid var(--svc-line);
-  background: white;
-}
-.svc-page .svc-reasons .service-hover-card:hover { border-color: var(--brand-accent, #cbbbd5); }
 
 /* Photographic service applications and a deliberate, reviewable process. */
 .svc-photograph {
@@ -399,33 +395,6 @@
   padding: 12px 15px;
   background: #e9e0f0;
   border-left: 2px solid #aa8abc;
-}
-.svc-reasons {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 38px;
-}
-.svc-reasons li {
-  display: flex;
-  gap: 16px;
-  border-top: 1px solid var(--svc-line);
-  padding-top: 25px;
-}
-.svc-reasons svg {
-  flex: none;
-  margin-top: 3px;
-  color: #947ca5;
-}
-.svc-reasons h3 {
-  font-size: 19px;
-}
-.svc-reasons p {
-  font-size: 13px;
-  color: #74677d;
-  margin: 15px 0 0;
 }
 .svc-faq {
   background: #f8f6fa;
@@ -778,9 +747,6 @@
   .svc-approach-layout {
     gap: 30px;
   }
-  .svc-reasons {
-    gap: 24px;
-  }
   .svc-paths {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -797,12 +763,6 @@
   }
 }
 @media (max-width: 899px) {
-  .svc-reasons {
-    grid-template-columns: 1fr;
-  }
-  .svc-reasons li {
-    padding-top: 22px;
-  }
   .svc-editorial {
     grid-template-columns: 1fr;
     gap: 28px;

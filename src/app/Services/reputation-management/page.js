@@ -7,7 +7,7 @@ const service = {
   "category": "Strategy & Brand",
   "parent": null,
   "seoTitle": "Reputation Management Services in Delhi NCR",
-  "description": "A structured approach to reviews, public feedback and brand conversations, with response guidance and escalation routes your team can use. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "A structured approach to reviews, public feedback and brand conversations, with response guidance and escalation routes your team can use.",
   "headline": "Listen carefully.",
   "accent": "Respond with clarity.",
   "intro": "A structured approach to reviews, public feedback and brand conversations, with response guidance and escalation routes your team can use.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Reputation audit",
-      "Review public profiles, recurring feedback themes and inconsistencies in how the brand is represented."
+      "Review public profiles, recurring feedback themes and inconsistencies in how the brand is represented.",
+      "google"
     ],
     [
       "Listening and triage",
-      "Define the channels, issue categories and review cadence that fit your business."
+      "Define the channels, issue categories and review cadence that fit your business.",
+      "instagram"
     ],
     [
       "Response playbooks",
-      "Prepare respectful response principles and examples for common issues without disclosing customer information."
+      "Prepare respectful response principles and examples for common issues without disclosing customer information.",
+      "messenger"
     ],
     [
       "Escalation workflows",
-      "Identify who investigates complaints, approves sensitive responses and follows through on resolution."
+      "Identify who investigates complaints, approves sensitive responses and follows through on resolution.",
+      "slack"
+    ],
+    [
+      "Review response templates",
+      "Prepare replies for positive reviews, delivery delays and unresolved complaints, including when to move a conversation to private support.",
+      "facebook"
+    ],
+    [
+      "Recurring complaint reports",
+      "Group feedback by issue and channel so your support team can assign owners and track whether the same complaints return.",
+      "googlesheets"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review profiles and past customer feedback."
+      "What do customers repeatedly mention in reviews of your business? We review business profiles and customer feedback to identify recurring concerns."
     ],
     [
       "Shape",
-      "Define issue categories and response ownership."
+      "Which complaints need a manager and which can your support team answer? We group issues by urgency and agree who can respond or approve an escalation."
     ],
     [
       "Create",
-      "Create response guidance and escalation rules."
+      "How should staff respond when an issue needs private follow-up? We write response guidance for routine reviews and sensitive complaints."
     ],
     [
       "Review & deliver",
-      "Review recurring issues and refine the workflow."
+      "Which recurring problems should reach the operations team? We review recurring issues with your team and update the response workflow."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How should we respond to a negative review about a real order?",
+      "Acknowledge the specific concern and give the customer a private route to share order details. Assign an owner to resolve the issue and record the outcome for the support team."
+    ],
+    [
+      "Can review feedback help improve our local business operations?",
+      "Group feedback by location and issue, such as wait time, delivery or billing. Repeated reports at one branch give its manager a clearer action than an overall star average."
+    ],
+    [
       "Can you remove negative reviews?",
       "We do not promise removal of genuine criticism or manufacture positive reviews. Content that appears to violate a platform policy can be documented and submitted through that platform’s reporting process."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate reputation management projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate reputation management projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

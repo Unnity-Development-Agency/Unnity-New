@@ -310,5 +310,1037 @@
     "url": "https://cdn.jsdelivr.net/gh/vscode-icons/vscode-icons@master/icons/file_type_liquid.svg",
     "source": "vscode-icons",
     "bytes": 1207
+  },
+  {
+    "id": "illustrator",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/illustrator/illustrator-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 929
+  },
+  {
+    "id": "photoshop",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/photoshop/photoshop-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2234
+  },
+  {
+    "id": "notion",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/notion/notion-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4603
+  },
+  {
+    "id": "trello",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/trello/trello-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 704
+  },
+  {
+    "id": "slack",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/slack/slack-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1248
+  },
+  {
+    "id": "pandas",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 462
+  },
+  {
+    "id": "jupyter",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1343
+  },
+  {
+    "id": "matplotlib",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 23506
+  },
+  {
+    "id": "chrome",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/chrome/chrome-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3380
+  },
+  {
+    "id": "premierepro",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/premierepro/premierepro-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 418
+  },
+  {
+    "id": "postman",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3729
+  },
+  {
+    "id": "linux",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 193922
+  },
+  {
+    "id": "grafana",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grafana/grafana-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4958
+  },
+  {
+    "id": "jira",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jira/jira-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1092
+  },
+  {
+    "id": "android",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/android/android-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3827
+  },
+  {
+    "id": "apple",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apple/apple-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 691
+  },
+  {
+    "id": "xd",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/xd/xd-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1952
+  },
+  {
+    "id": "storybook",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/storybook/storybook-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 871
+  },
+  {
+    "id": "html5",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 607
+  },
+  {
+    "id": "playwright",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3760
+  },
+  {
+    "id": "swagger",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swagger/swagger-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2278
+  },
+  {
+    "id": "php",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4624
+  },
+  {
+    "id": "reactnative",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactnative/reactnative-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4462
+  },
+  {
+    "id": "flutter",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 646
+  },
+  {
+    "id": "kotlin",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kotlin/kotlin-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 502
+  },
+  {
+    "id": "swift",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swift/swift-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1294
+  },
+  {
+    "id": "java",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1540
+  },
+  {
+    "id": "dart",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dart/dart-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 710
+  },
+  {
+    "id": "objectivec",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/objectivec/objectivec-plain.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1948
+  },
+  {
+    "id": "jetpackcompose",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jetpackcompose/jetpackcompose-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 6802
+  },
+  {
+    "id": "androidstudio",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/androidstudio/androidstudio-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1852
+  },
+  {
+    "id": "xcode",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/xcode/xcode-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 21354
+  },
+  {
+    "id": "expo",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/expo/expo-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 593
+  },
+  {
+    "id": "ionic",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ionic/ionic-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 294
+  },
+  {
+    "id": "capacitor",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/capacitor/capacitor-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 670
+  },
+  {
+    "id": "xamarin",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/xamarin/xamarin-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 646
+  },
+  {
+    "id": "appstore",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/appstore.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 2017
+  },
+  {
+    "id": "googleplay",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/googleplay.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 454
+  },
+  {
+    "id": "redux",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redux/redux-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1213
+  },
+  {
+    "id": "reactnavigation",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactnavigation/reactnavigation-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4893
+  },
+  {
+    "id": "realm",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/realm/realm-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2623
+  },
+  {
+    "id": "sqlite",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sqlite/sqlite-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2422
+  },
+  {
+    "id": "githubactions",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2854
+  },
+  {
+    "id": "sentry",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sentry/sentry-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 871
+  },
+  {
+    "id": "stripe",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/stripe.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 603
+  },
+  {
+    "id": "amazonwebservices",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3743
+  },
+  {
+    "id": "azure",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1713
+  },
+  {
+    "id": "kubernetes",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 8951
+  },
+  {
+    "id": "express",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 914
+  },
+  {
+    "id": "prisma",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/prisma/prisma-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 474
+  },
+  {
+    "id": "claude",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/claude.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1936
+  },
+  {
+    "id": "huggingface",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/huggingface.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 3042
+  },
+  {
+    "id": "langchain",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/langchain.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 2975
+  },
+  {
+    "id": "ollama",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/ollama.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 4784
+  },
+  {
+    "id": "pytorch",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytorch/pytorch-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 404
+  },
+  {
+    "id": "tensorflow",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tensorflow/tensorflow-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 291
+  },
+  {
+    "id": "n8n",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/n8n.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1588
+  },
+  {
+    "id": "csharp",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 851
+  },
+  {
+    "id": "dotnetcore",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3057
+  },
+  {
+    "id": "unity",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/unity/unity-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 879
+  },
+  {
+    "id": "cplusplus",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1143
+  },
+  {
+    "id": "qt",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/qt/qt-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1048
+  },
+  {
+    "id": "framework7",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framework7/framework7-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 378
+  },
+  {
+    "id": "jest",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jest/jest-plain.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3118
+  },
+  {
+    "id": "gradle",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gradle/gradle-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1134
+  },
+  {
+    "id": "junit",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/junit/junit-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1061
+  },
+  {
+    "id": "materialui",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/materialui/materialui-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 400
+  },
+  {
+    "id": "sketch",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sketch/sketch-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 589
+  },
+  {
+    "id": "css3",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 778
+  },
+  {
+    "id": "vuejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vuejs/vuejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 561
+  },
+  {
+    "id": "nuxt",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nuxt/nuxt-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 855
+  },
+  {
+    "id": "angular",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/angular/angular-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1115
+  },
+  {
+    "id": "angularjs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/angularjs/angularjs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 621
+  },
+  {
+    "id": "svelte",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/svelte/svelte-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3833
+  },
+  {
+    "id": "astro",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/astro/astro-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1796
+  },
+  {
+    "id": "jquery",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jquery/jquery-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3326
+  },
+  {
+    "id": "bootstrap",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bootstrap/bootstrap-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2075
+  },
+  {
+    "id": "sass",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sass/sass-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5469
+  },
+  {
+    "id": "vitejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitejs/vitejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1276
+  },
+  {
+    "id": "webpack",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/webpack/webpack-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 502
+  },
+  {
+    "id": "webflow",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/webflow/webflow-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 466
+  },
+  {
+    "id": "drupal",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/drupal/drupal-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4053
+  },
+  {
+    "id": "magento",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/magento/magento-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 305
+  },
+  {
+    "id": "laravel",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/laravel/laravel-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2339
+  },
+  {
+    "id": "django",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/django/django-plain.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 644
+  },
+  {
+    "id": "rails",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rails/rails-original-wordmark.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3795
+  },
+  {
+    "id": "ruby",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ruby/ruby-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 8328
+  },
+  {
+    "id": "spring",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 943
+  },
+  {
+    "id": "dot-net",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dot-net/dot-net-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 14229
+  },
+  {
+    "id": "go",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 8965
+  },
+  {
+    "id": "rust",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rust/rust-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5897
+  },
+  {
+    "id": "gatsby",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gatsby/gatsby-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 443
+  },
+  {
+    "id": "remix",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/remix/remix-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 510
+  },
+  {
+    "id": "backbonejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/backbonejs/backbonejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 529
+  },
+  {
+    "id": "ember",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ember/ember-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 793
+  },
+  {
+    "id": "htmx",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/htmx/htmx-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 944
+  },
+  {
+    "id": "alpinejs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/alpinejs/alpinejs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 302
+  },
+  {
+    "id": "netlify",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/netlify/netlify-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 753
+  },
+  {
+    "id": "nginx",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nginx/nginx-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1094
+  },
+  {
+    "id": "apache",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apache/apache-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 8424
+  },
+  {
+    "id": "cloudflare",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cloudflare/cloudflare-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1175
+  },
+  {
+    "id": "reactrouter",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/reactrouter/reactrouter-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1286
+  },
+  {
+    "id": "zustand",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/zustand/zustand-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 123894
+  },
+  {
+    "id": "cypressio",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cypressio/cypressio-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2545
+  },
+  {
+    "id": "framermotion",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/framermotion/framermotion-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 182
+  },
+  {
+    "id": "babel",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/babel/babel-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 28013
+  },
+  {
+    "id": "npm",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/npm/npm-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 538
+  },
+  {
+    "id": "yarn",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/yarn/yarn-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2150
+  },
+  {
+    "id": "pnpm",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pnpm/pnpm-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 302
+  },
+  {
+    "id": "vitest",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 973
+  },
+  {
+    "id": "fastapi",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3065
+  },
+  {
+    "id": "flask",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flask/flask-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 9161
+  },
+  {
+    "id": "symfony",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/symfony/symfony-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1182
+  },
+  {
+    "id": "codeigniter",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/codeigniter/codeigniter-plain.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1041
+  },
+  {
+    "id": "nestjs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nestjs/nestjs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5571
+  },
+  {
+    "id": "denojs",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/denojs/denojs-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 3304
+  },
+  {
+    "id": "bun",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bun/bun-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5552
+  },
+  {
+    "id": "apachekafka",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apachekafka/apachekafka-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1711
+  },
+  {
+    "id": "rabbitmq",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rabbitmq/rabbitmq-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 634
+  },
+  {
+    "id": "elasticsearch",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/elasticsearch/elasticsearch-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 552
+  },
+  {
+    "id": "mariadb",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mariadb/mariadb-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1831
+  },
+  {
+    "id": "oracle",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1244
+  },
+  {
+    "id": "dynamodb",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dynamodb/dynamodb-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2584
+  },
+  {
+    "id": "auth0",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/auth0.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 364
+  },
+  {
+    "id": "okta",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/okta/okta-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4703
+  },
+  {
+    "id": "passport",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/passport/passport-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 505
+  },
+  {
+    "id": "openapi",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/openapi/openapi-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 6894
+  },
+  {
+    "id": "insomnia",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/insomnia/insomnia-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1054
+  },
+  {
+    "id": "grpc",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grpc/grpc-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 4733
+  },
+  {
+    "id": "webgpu",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/webgpu/webgpu-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 491
+  },
+  {
+    "id": "opengl",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/opengl/opengl-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5656
+  },
+  {
+    "id": "wasm",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/wasm/wasm-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 525
+  },
+  {
+    "id": "maya",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/maya/maya-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 2673
+  },
+  {
+    "id": "unrealengine",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/unrealengine/unrealengine-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 1079
+  },
+  {
+    "id": "framer",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/framer.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 161
+  },
+  {
+    "id": "miro",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/miro.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 274
+  },
+  {
+    "id": "behance",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/behance/behance-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 924
+  },
+  {
+    "id": "dribbble",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/dribbble.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 999
+  },
+  {
+    "id": "aftereffects",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/aftereffects/aftereffects-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 490
+  },
+  {
+    "id": "hotjar",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/hotjar.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 440
+  },
+  {
+    "id": "loom",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/loom.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 540
+  },
+  {
+    "id": "paypal",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/paypal.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 652
+  },
+  {
+    "id": "razorpay",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/razorpay.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 253
+  },
+  {
+    "id": "googletagmanager",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/googletagmanager.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 765
+  },
+  {
+    "id": "mailchimp",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/mailchimp.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 4193
+  },
+  {
+    "id": "zapier",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/zapier.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 2847
+  },
+  {
+    "id": "whatsapp",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/whatsapp.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1231
+  },
+  {
+    "id": "messenger",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/messenger.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 590
+  },
+  {
+    "id": "airtable",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/airtable.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 667
+  },
+  {
+    "id": "audacity",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/audacity.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1173
+  },
+  {
+    "id": "obsstudio",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/obsstudio.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1042
+  },
+  {
+    "id": "vimeo",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/vimeo.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 712
+  },
+  {
+    "id": "elevenlabs",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/elevenlabs.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 173
+  },
+  {
+    "id": "pinterest",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/pinterest.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 924
+  },
+  {
+    "id": "inkscape",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/inkscape/inkscape-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 15403
+  },
+  {
+    "id": "gimp",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/gimp/gimp-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 12617
+  },
+  {
+    "id": "typeform",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/typeform.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1786
+  },
+  {
+    "id": "semrush",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/semrush.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 944
+  },
+  {
+    "id": "looker",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/looker.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1109
+  },
+  {
+    "id": "facebook",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/facebook/facebook-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 343
+  },
+  {
+    "id": "threads",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/threads.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1302
+  },
+  {
+    "id": "buffer",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/buffer.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 312
+  },
+  {
+    "id": "hootsuite",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/hootsuite.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1451
+  },
+  {
+    "id": "trustpilot",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/trustpilot.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 279
+  },
+  {
+    "id": "g2",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/g2.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 804
+  },
+  {
+    "id": "reddit",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/reddit.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 1248
+  },
+  {
+    "id": "youtubestudio",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/youtubestudio.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 863
+  },
+  {
+    "id": "youtubeshorts",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/youtubeshorts.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 517
+  },
+  {
+    "id": "pagespeedinsights",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/pagespeedinsights.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 882
+  },
+  {
+    "id": "googlemarketingplatform",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/googlemarketingplatform.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 823
+  },
+  {
+    "id": "salesforce",
+    "url": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/salesforce/salesforce-original.svg",
+    "source": "Devicon v2.17.0",
+    "bytes": 5785
+  },
+  {
+    "id": "perplexity",
+    "url": "https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/perplexity.svg",
+    "source": "Simple Icons 14.15.0",
+    "bytes": 633
   }
 ]

@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "SEO Optimization Services in Delhi NCR",
-  "description": "Technical SEO, content structure and search-focused improvements that help the right people discover and understand your business. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Technical SEO, content structure and search-focused improvements that help the right people discover and understand your business.",
   "headline": "Be easier to find.",
   "accent": "Be more useful when found.",
   "intro": "Technical SEO, content structure and search-focused improvements that help the right people discover and understand your business.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Technical SEO",
-      "Review indexing signals, canonical URLs, page structure, redirects and performance issues that affect discovery."
+      "Review indexing signals, canonical URLs, page structure, redirects and performance issues that affect discovery.",
+      "googlesearchconsole"
     ],
     [
       "On-page optimisation",
-      "Align titles, headings, content and internal links with the purpose and search intent of each page."
+      "Align titles, headings, content and internal links with the purpose and search intent of each page.",
+      "wordpress"
     ],
     [
       "Content and local search",
-      "Plan useful topic coverage and accurate business information for relevant locations and customer questions."
+      "Plan useful topic coverage and accurate business information for relevant locations and customer questions.",
+      "google"
     ],
     [
       "Measurement and iteration",
-      "Review search visibility and landing-page outcomes to prioritise the next set of improvements."
+      "Review search visibility and landing-page outcomes to prioritise the next set of improvements.",
+      "googleanalytics"
+    ],
+    [
+      "Internal linking",
+      "Connect related pages with descriptive links, fix broken destinations and make important service pages easier to reach.",
+      "python"
+    ],
+    [
+      "Answer-focused content",
+      "Use real customer questions to write concise answers supported by service details, examples and clearly identified sources.",
+      "chatgpt"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Audit technical foundations and search performance."
+      "Which customer questions already generate impressions but few clicks? We audit indexing, search queries and landing pages to see where customers struggle to find an answer."
     ],
     [
       "Shape",
-      "Prioritise fixes and content opportunities."
+      "Which pages deserve a technical fix or a clearer answer first? We prioritise technical SEO fixes and map customer questions to pages that can answer them fully."
     ],
     [
       "Create",
-      "Implement agreed page and structural improvements."
+      "Can a reader find a specific answer under the right heading? We improve headings, internal links and on-page answers so readers and search systems can follow the content."
     ],
     [
       "Review & deliver",
-      "Review search data and update the roadmap."
+      "Which search queries and landing pages changed after the update? We review Search Console impressions, clicks and indexed pages to decide which improvements to make next."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Which pages should I improve first for search and AI answers?",
+      "Start with pages that already earn impressions for a relevant question. Give the direct answer near the heading, support it with an example or original evidence, and check that search engines can access the page."
+    ],
+    [
+      "Does my business need a separate page for every Delhi NCR city?",
+      "Create a location page when it helps a customer decide. Include genuine service coverage, visit arrangements or local work. Keep a single service-area page when the only detail that changes is the city name."
+    ],
+    [
       "Can you guarantee first-page rankings?",
       "No. Search engines determine rankings, and outcomes depend on competition, content, authority and technical factors. We define the work and report the evidence without promising positions."
     ],
@@ -128,7 +150,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate seo optimization projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate seo optimization projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

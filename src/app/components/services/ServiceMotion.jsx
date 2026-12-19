@@ -18,7 +18,7 @@ export default function ServiceMotion() {
         animations.add(animation);
         animation.onfinish = () => animations.delete(animation);
       }), { threshold: .08 });
-      document.querySelectorAll(".svc-section-top, .svc-approach-steps details, .svc-faq details, .svc-reasons li").forEach(element => observer.observe(element));
+      document.querySelectorAll(".svc-section-top, .svc-approach-steps details, .svc-faq details").forEach(element => observer.observe(element));
     }
     start(); preference.addEventListener("change", start);
     return () => { stop(); preference.removeEventListener("change", start); };

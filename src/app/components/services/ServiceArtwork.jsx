@@ -38,15 +38,9 @@ function Development() {
           <stop offset=".5" stopColor="#b9bbc1" />
           <stop offset="1" stopColor="#8c8e96" />
         </linearGradient>
-        <linearGradient id="iphone-edge">
-          <stop stopColor="#85818a" />
-          <stop offset=".2" stopColor="#29272d" />
-          <stop offset=".8" stopColor="#151419" />
-          <stop offset="1" stopColor="#8d8991" />
-        </linearGradient>
-      </defs>
+        </defs>
       <rect width="640" height="460" fill="#e9e6ef" />
-      <g transform="translate(35 56)">
+      <g transform="translate(60 56)">
         <rect width="520" height="314" rx="12" fill="#b7b8be" />
         <rect x="2" y="2" width="516" height="309" rx="10" fill="#202126" />
         <circle cx="260" cy="8" r="2" fill="#414955" />
@@ -77,37 +71,6 @@ function Development() {
           strokeWidth=".5"
         />
         <path d="M217 314h86l-4 5h-78Z" fill="#9a9ba3" />
-      </g>
-      <g transform="translate(458 132)">
-        <rect x="-2" y="53" width="3" height="21" rx="1" fill="#66616c" />
-        <rect x="-2" y="83" width="3" height="31" rx="1" fill="#66616c" />
-        <rect x="155" y="77" width="3" height="39" rx="1" fill="#66616c" />
-        <rect width="156" height="307" rx="25" fill="url(#iphone-edge)" />
-        <rect x="3" y="3" width="150" height="301" rx="23" fill="#111115" />
-        <rect x="7" y="7" width="142" height="293" rx="19" fill="#fdfcfe" />
-        <svg
-          x="9"
-          y="27"
-          width="138"
-          height="260"
-          viewBox="0 0 138 260"
-          overflow="hidden"
-        >
-          <image
-            href="/images/services/unnity-hero-mobile.webp"
-            width="138"
-            height="280"
-            preserveAspectRatio="xMidYMin meet"
-          />
-        </svg>
-        <rect x="54" y="12" width="48" height="13" rx="7" fill="#111115" />
-        <circle cx="94" cy="18" r="2.4" fill="#263144" />
-        <path
-          d="M59 294h38"
-          stroke="#26212d"
-          strokeWidth="3"
-          strokeLinecap="round"
-        />
       </g>
       <text x="35" y="421" fontSize="10" fill="#766681">
         Unnity / Designed for every screen.

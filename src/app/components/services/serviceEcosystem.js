@@ -9,8 +9,8 @@ const families = [
   [null, "Backend & APIs", "backend-development", ["nodejs", "express", "python", "graphql"]],
   [null, "Authentication", "authentication-api-development", ["firebase", "supabase", "oauth"]],
   [null, "Databases", "backend-development", ["postgresql", "mongodb", "mysql", "redis"]],
-  [null, "Server & deployment", "managed-it-services", ["render", "vercel", "docker", "googlecloud"]],
-  [null, "Version control", "managed-it-services", ["git", "github"]],
+  [null, "Server & deployment", "backend-development", ["render", "vercel", "docker", "googlecloud"]],
+  [null, "Version control", "backend-development", ["git", "github"]],
   [null, "AI integration", "ai-powered-website-development", ["chatgpt", "gemini", "openai"]],
   [null, "Commerce & CMS", null, ["shopify", "liquid", "woocommerce", "wordpress", "wix"]],
   [null, "Customer management", null, ["hubspot"]],
@@ -56,7 +56,7 @@ export function ecosystemGroups(service, heroLogos = []) {
     for (const logo of ["render", "vercel", "docker", "git", "github"]) {
       if (!tools.has(logo)) tools.set(logo, { logo, name: names[logo] });
     }
-    if (service.slug === "managed-it-services" || service.slug === "website-development") {
+    if (service.slug === "backend-development" || service.slug === "website-development") {
       tools.set("googlecloud", { logo: "googlecloud", name: names.googlecloud });
     }
   }

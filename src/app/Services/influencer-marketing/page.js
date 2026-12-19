@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "Influencer Marketing Services in Delhi NCR",
-  "description": "Creator research, campaign briefs and collaboration management that connect your brand with relevant voices and clearly defined deliverables. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Creator research, campaign briefs and collaboration management that connect your brand with relevant voices and clearly defined deliverables.",
   "headline": "The right creator.",
   "accent": "A more credible connection.",
   "intro": "Creator research, campaign briefs and collaboration management that connect your brand with relevant voices and clearly defined deliverables.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Creator discovery",
-      "Research audience relevance, content quality and brand fit against the campaign brief."
+      "Research audience relevance, content quality and brand fit against the campaign brief.",
+      "instagram"
     ],
     [
       "Campaign and brief development",
-      "Define the proposition, creative boundaries, deliverables and required disclosures."
+      "Define the proposition, creative boundaries, deliverables and required disclosures.",
+      "notion"
     ],
     [
       "Collaboration coordination",
-      "Organise outreach, product logistics, review stages and publication requirements."
+      "Organise outreach, product logistics, review stages and publication requirements.",
+      "whatsapp"
     ],
     [
       "Rights and reporting",
-      "Agree usage permissions and review available campaign evidence without overstating attribution."
+      "Agree usage permissions and review available campaign evidence without overstating attribution.",
+      "googlesheets"
+    ],
+    [
+      "Product seeding",
+      "Coordinate product selection, dispatch dates and creator confirmations so samples arrive before the agreed filming window.",
+      "trello"
+    ],
+    [
+      "Creator attribution",
+      "Assign trackable links or offer codes and compare visits, enquiries and orders across participating creators.",
+      "googleanalytics"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Define the audience, message and collaboration budget."
+      "Whose buying decision should the creator collaboration influence? We define the audience, collaboration budget and action you want creator content to inspire."
     ],
     [
       "Shape",
-      "Research creators and confirm commercial terms."
+      "Does the creator reach the right audience for your product and budget? We shortlist creators by audience fit and agree deliverables, usage terms and approval dates."
     ],
     [
       "Create",
-      "Coordinate briefs, production and approvals."
+      "When will your team see the content before it goes live? We coordinate creator briefs, content reviews and the publishing schedule."
     ],
     [
       "Review & deliver",
-      "Review deliverables and available audience response."
+      "Did you receive the agreed posts and reporting from each creator? We check contracted deliverables and review available audience response with your team."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How can I check whether a creator reaches buyers in my market?",
+      "Ask for recent audience geography, typical content views and examples of relevant collaborations. Read comments on comparable posts to see if the audience asks genuine product questions."
+    ],
+    [
+      "What should the brief settle before the creator films?",
+      "Agree on the message, deliverables, approval date, disclosure, usage period and who can request changes. Specify paid reuse and extra versions separately so the creator can price them."
+    ],
+    [
       "Are creator fees included in the agency fee?",
       "Creator fees, product logistics, usage rights and agency coordination are identified separately in the proposal. Costs depend on the creator and agreed deliverables."
     ],
@@ -119,7 +141,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate influencer marketing projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate influencer marketing projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

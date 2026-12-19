@@ -1,0 +1,1307 @@
+{
+  "google-ads": {
+    "intro": "We connect local search campaigns to qualified calls, form submissions and confirmed bookings, so you can see where your budget goes.",
+    "points": [
+      {
+        "title": "Search intent mapping",
+        "copy": "We separate price checks, comparisons and booking searches so each ad answers the right question."
+      },
+      {
+        "title": "Local campaign coverage",
+        "copy": "We match Delhi NCR targeting to the areas you serve and call schedules to staffed hours."
+      },
+      {
+        "title": "Search term reviews",
+        "copy": "We show which queries used budget and which irrelevant searches we recommend excluding."
+      },
+      {
+        "title": "Landing page alignment",
+        "copy": "We check that the advertised service, price and next action appear on the destination page."
+      },
+      {
+        "title": "Remarketing audiences",
+        "copy": "We separate past visitors from new prospects so you can compare their response."
+      },
+      {
+        "title": "Call and form tracking",
+        "copy": "We test enquiry events and distinguish a phone link click from a confirmed call."
+      },
+      {
+        "title": "Lead quality reporting",
+        "copy": "With sales feedback, we compare cost per qualified enquiry against cost per form submission."
+      }
+    ]
+  },
+  "meta-ads": {
+    "intro": "We connect Facebook and Instagram creative to your sales process, so you can see which ads bring enquiries worth following up.",
+    "points": [
+      {
+        "title": "Facebook and Instagram planning",
+        "copy": "We choose a campaign objective around the action you want, from an enquiry to a catalogue purchase."
+      },
+      {
+        "title": "Audience separation",
+        "copy": "We review prospecting and returning visitor audiences separately to spot overlap."
+      },
+      {
+        "title": "Creative split tests",
+        "copy": "We change one element at a time so you can tell which hook or offer made a difference."
+      },
+      {
+        "title": "Catalogue checks",
+        "copy": "We compare product images, prices and availability with the pages shoppers reach."
+      },
+      {
+        "title": "Lead form design",
+        "copy": "We ask only the questions sales needs to decide who should follow up."
+      },
+      {
+        "title": "Sales handoff",
+        "copy": "We agree where enquiries go and test whether the team receives the campaign and contact details."
+      },
+      {
+        "title": "Qualified lead costs",
+        "copy": "We compare ad costs with your sales outcomes when you can share the status of each lead."
+      }
+    ]
+  },
+  "linkedin-ads": {
+    "intro": "We plan B2B campaigns around the companies and people you want to reach, then follow responses through to sales meetings.",
+    "points": [
+      {
+        "title": "B2B account selection",
+        "copy": "We define target companies by industry, size and sales territory before building the audience."
+      },
+      {
+        "title": "Buying committee roles",
+        "copy": "We separate technical evaluators, budget owners and daily users when their priorities differ."
+      },
+      {
+        "title": "Professional audience checks",
+        "copy": "We review job titles against functions and seniority so equivalent roles are less likely to be missed."
+      },
+      {
+        "title": "Role-specific creative",
+        "copy": "We match the proof in each ad to the decision that person needs to make."
+      },
+      {
+        "title": "Lead Gen Forms",
+        "copy": "We balance contact details with qualification questions and check the submission experience."
+      },
+      {
+        "title": "Sales routing",
+        "copy": "We agree who receives each lead and what context travels with the enquiry."
+      },
+      {
+        "title": "Pipeline visibility",
+        "copy": "We distinguish downloads, sales conversations and booked meetings using the outcomes your team records."
+      }
+    ]
+  },
+  "amazon-ads": {
+    "intro": "We review product listings, shopper searches and selling costs together before recommending which Amazon campaigns to scale.",
+    "points": [
+      {
+        "title": "ASIN readiness",
+        "copy": "We check the advertised variation, stock and product detail page before allocating budget."
+      },
+      {
+        "title": "Shopper search terms",
+        "copy": "We review the phrases that led to clicks and orders to identify useful keyword targets."
+      },
+      {
+        "title": "Product targeting",
+        "copy": "We test relevant product pages separately from keyword campaigns so their costs stay visible."
+      },
+      {
+        "title": "Negative targeting",
+        "copy": "We flag unrelated queries and products that consume spend without matching the listing."
+      },
+      {
+        "title": "Launch budgets",
+        "copy": "We agree a test limit for new products before comparing them with established sellers."
+      },
+      {
+        "title": "Advertising cost of sales",
+        "copy": "We compare ad spend with attributed sales and your margin to explain what the ratio means for profitability."
+      },
+      {
+        "title": "Spend decisions by product",
+        "copy": "We show which ASINs merit a budget change and which need listing work first."
+      }
+    ]
+  },
+  "flipkart-ads": {
+    "intro": "We compare selling prices, stock and delivery coverage before allocating Flipkart ad spend across your catalogue.",
+    "points": [
+      {
+        "title": "Listing selection",
+        "copy": "We map campaign products to Flipkart listing IDs so spend can be reviewed by variant."
+      },
+      {
+        "title": "Catalogue checks",
+        "copy": "We verify the title, main image and pack details shoppers see before clicking."
+      },
+      {
+        "title": "Offer economics",
+        "copy": "We compare the sale price, discount and selling costs before recommending an ad budget."
+      },
+      {
+        "title": "Inventory planning",
+        "copy": "We check available stock and likely replenishment before featuring a product in a sale."
+      },
+      {
+        "title": "Sale-day budgets",
+        "copy": "We agree spend limits for sale periods and keep regular campaign costs separate."
+      },
+      {
+        "title": "Click-to-order review",
+        "copy": "We investigate price, delivery coverage and product details when clicks fail to become orders."
+      },
+      {
+        "title": "Listing-level reporting",
+        "copy": "We compare spend and attributed orders by listing so you can prioritise fixes."
+      }
+    ]
+  },
+  "blinkit-ads": {
+    "intro": "We plan Blinkit promotions around the packs shoppers can order in each delivery area and the stock your team can replenish.",
+    "points": [
+      {
+        "title": "Delivery area planning",
+        "copy": "We check where shoppers can actually order each product before selecting areas to promote."
+      },
+      {
+        "title": "Pack size strategy",
+        "copy": "We compare prices and purchase occasions before choosing a trial pack, single unit or multipack."
+      },
+      {
+        "title": "Category discovery",
+        "copy": "We match the promoted product to the category or search context available in your account."
+      },
+      {
+        "title": "Local stock checks",
+        "copy": "We review stock by delivery area where inventory data is available."
+      },
+      {
+        "title": "Replenishment timing",
+        "copy": "We schedule activity around expected restocks so a promotion has stock behind it."
+      },
+      {
+        "title": "Area budget decisions",
+        "copy": "We compare coverage and demand before dividing spend across eligible locations."
+      },
+      {
+        "title": "Local sales analysis",
+        "copy": "We read order trends alongside stock gaps so unavailable inventory is visible in the campaign review."
+      }
+    ]
+  },
+  "myntra-ads": {
+    "intro": "We compare styles by size availability, imagery and sales after returns to decide which collections deserve more ad spend.",
+    "points": [
+      {
+        "title": "Style selection",
+        "copy": "We group styles by audience, season and price range before choosing what to advertise."
+      },
+      {
+        "title": "Size availability",
+        "copy": "We check which sizes shoppers can order before committing budget to a style."
+      },
+      {
+        "title": "Fashion image review",
+        "copy": "We compare the first image with the actual fit, colour and garment details."
+      },
+      {
+        "title": "Collection launch planning",
+        "copy": "We separate new arrivals from established styles so each gets an appropriate test."
+      },
+      {
+        "title": "Markdown planning",
+        "copy": "We compare discounted prices with product margins before increasing promotion."
+      },
+      {
+        "title": "Style-level performance",
+        "copy": "We identify styles that attract clicks but lose shoppers before purchase."
+      },
+      {
+        "title": "Returns context",
+        "copy": "Where return data is available, we compare orders placed with orders kept by style."
+      }
+    ]
+  },
+  "meesho-ads": {
+    "intro": "We check the cost of advertising against the orders customers keep, including the impact of cancellations and returns.",
+    "points": [
+      {
+        "title": "Catalogue readiness",
+        "copy": "We check whether the title and first image make the product and quantity clear."
+      },
+      {
+        "title": "Pack comparisons",
+        "copy": "We compare like-for-like quantities so a multipack is priced against relevant alternatives."
+      },
+      {
+        "title": "Margin review",
+        "copy": "We use your selling costs and expected returns to estimate room for advertising."
+      },
+      {
+        "title": "Daily spend limits",
+        "copy": "We agree a daily test budget before adding more catalogues."
+      },
+      {
+        "title": "Image tests",
+        "copy": "We compare product presentation while keeping the offer consistent where possible."
+      },
+      {
+        "title": "Order quality",
+        "copy": "We separate placed, cancelled and returned orders when seller records allow."
+      },
+      {
+        "title": "Catalogue decisions",
+        "copy": "We show which catalogues to retest, pause or expand based on spend and retained orders."
+      }
+    ]
+  },
+  "chatgpt-ads": {
+    "intro": "We check market and account eligibility before planning an ad test, including the offer, landing page and measurement limits.",
+    "points": [
+      {
+        "title": "Market eligibility",
+        "copy": "We confirm whether your market and account have access before proposing any paid launch."
+      },
+      {
+        "title": "Account requirements",
+        "copy": "We list the access, approvals and materials still needed for a test."
+      },
+      {
+        "title": "Customer question research",
+        "copy": "We use real buyer questions to decide which offer is relevant to a conversation."
+      },
+      {
+        "title": "Offer verification",
+        "copy": "We check product details and price claims against your approved sources."
+      },
+      {
+        "title": "Landing page review",
+        "copy": "We follow the proposed ad destination through to the enquiry or purchase action."
+      },
+      {
+        "title": "Pilot approval",
+        "copy": "We document the test budget, success criteria and conditions for stopping before you approve spend."
+      },
+      {
+        "title": "Measurement limits",
+        "copy": "We distinguish available platform reporting from outcomes that require your own records."
+      }
+    ]
+  },
+  "snapchat-ads": {
+    "intro": "We design vertical ads around a strong opening shot and check the full mobile journey from the first frame to the product page.",
+    "points": [
+      {
+        "title": "Audience planning",
+        "copy": "We define the audience and the action a Snapchat viewer should take after watching."
+      },
+      {
+        "title": "Opening frame design",
+        "copy": "We show the product or problem immediately so the first frame makes sense on its own."
+      },
+      {
+        "title": "Vertical video production",
+        "copy": "We position captions, demonstrations and calls to action within the usable phone screen."
+      },
+      {
+        "title": "Sound-off clarity",
+        "copy": "We check whether viewers can understand the offer with audio muted."
+      },
+      {
+        "title": "Mobile destination testing",
+        "copy": "We follow the tap through to the product, form or checkout on a phone."
+      },
+      {
+        "title": "Creative variations",
+        "copy": "We test different openings against the same offer to isolate the effect of the edit."
+      },
+      {
+        "title": "Campaign review",
+        "copy": "We compare viewing behaviour with destination visits and available conversion data before recommending the next edit."
+      }
+    ]
+  },
+  "seo-optimization": {
+    "intro": "We connect technical SEO, local business details and clear answers to customer questions so the right pages are easier to find.",
+    "points": [
+      {
+        "title": "Technical SEO audits",
+        "copy": "We check crawling, indexing and redirects to identify pages search engines struggle to reach."
+      },
+      {
+        "title": "Search intent mapping",
+        "copy": "We match each priority query to a page that answers the visitor’s actual question."
+      },
+      {
+        "title": "On-page optimisation",
+        "copy": "We align titles, headings and page copy with the service customers expect to find."
+      },
+      {
+        "title": "Local SEO",
+        "copy": "We verify service areas and business details before publishing location-specific information."
+      },
+      {
+        "title": "Internal linking",
+        "copy": "We connect related pages so visitors can move from a question to the relevant service."
+      },
+      {
+        "title": "AI search readiness",
+        "copy": "We structure answers around verifiable facts, clear definitions and sources readers can check."
+      },
+      {
+        "title": "Search performance reviews",
+        "copy": "We compare query visibility, clicks and recorded enquiries without promising rankings or AI citations."
+      }
+    ]
+  },
+  "creative-communication": {
+    "intro": "We turn one campaign idea into copy and artwork that read clearly on a phone, a poster or a shopfront.",
+    "points": [
+      {
+        "title": "Campaign message strategy",
+        "copy": "We agree what a passer-by should remember and what a mobile viewer should do next."
+      },
+      {
+        "title": "Creative concept development",
+        "copy": "We compare campaign ideas against the same audience, offer and business objective."
+      },
+      {
+        "title": "Brand voice guidelines",
+        "copy": "We show how your brand sounds in a headline, a caption and a call to action."
+      },
+      {
+        "title": "Copy and art direction",
+        "copy": "We pair the main claim with a visual that helps customers understand it."
+      },
+      {
+        "title": "Print and outdoor design",
+        "copy": "We review type size, contrast and message length at the intended viewing distance."
+      },
+      {
+        "title": "Digital adaptations",
+        "copy": "We adjust crops and copy for mobile placements so the main message stays visible."
+      },
+      {
+        "title": "Campaign consistency",
+        "copy": "We check names, offers and artwork across approved formats before handover."
+      }
+    ]
+  },
+  "content-marketing": {
+    "intro": "We use the questions your sales team hears to plan articles, comparison guides and emails that help customers decide.",
+    "points": [
+      {
+        "title": "Audience research",
+        "copy": "We turn questions from sales conversations into topics customers actually need explained."
+      },
+      {
+        "title": "Search-led topic planning",
+        "copy": "We distinguish how-to queries from comparisons and buying questions before choosing a format."
+      },
+      {
+        "title": "Editorial calendars",
+        "copy": "We agree the audience, purpose, reviewer and publishing date for each piece."
+      },
+      {
+        "title": "Expert input",
+        "copy": "We flag claims that need evidence or a subject expert’s approval before publication."
+      },
+      {
+        "title": "Article and guide production",
+        "copy": "We use examples, comparisons and direct answers to help readers make a decision."
+      },
+      {
+        "title": "Newsletter distribution",
+        "copy": "We adapt longer pieces into emails with a clear reason to visit the full resource."
+      },
+      {
+        "title": "Content refreshes",
+        "copy": "We review older pages for outdated facts, missed questions and changes in reader response."
+      }
+    ]
+  },
+  "reputation-management": {
+    "intro": "We help your team recognise recurring complaints, respond to public reviews and follow up privately on sensitive issues.",
+    "points": [
+      {
+        "title": "Reputation audit",
+        "copy": "We group public feedback by channel, location and issue to establish what customers report."
+      },
+      {
+        "title": "Review monitoring",
+        "copy": "We agree which profiles to check and which mentions need a prompt response."
+      },
+      {
+        "title": "Complaint triage",
+        "copy": "We separate routine service questions from cases that need a manager’s decision."
+      },
+      {
+        "title": "Response templates",
+        "copy": "We draft replies that acknowledge the specific issue and give the customer a next step."
+      },
+      {
+        "title": "Private follow-up",
+        "copy": "We move order details and personal information out of public review threads."
+      },
+      {
+        "title": "Escalation ownership",
+        "copy": "We define who investigates each issue and who approves sensitive replies."
+      },
+      {
+        "title": "Recurring issue reports",
+        "copy": "We highlight repeated complaints and track whether the underlying service issue was addressed."
+      }
+    ]
+  },
+  "brand-consultation": {
+    "intro": "We compare what customers value with what competitors promise, then give your sales team a clear way to explain the difference.",
+    "points": [
+      {
+        "title": "Brand discovery",
+        "copy": "We compare how your team describes the business with why customers say they chose it."
+      },
+      {
+        "title": "Audience priorities",
+        "copy": "We identify which buyer groups need different messages and what each values."
+      },
+      {
+        "title": "Competitor mapping",
+        "copy": "We compare category promises to find differences your business can substantiate."
+      },
+      {
+        "title": "Positioning workshops",
+        "copy": "We test alternative positions against customer needs and evidence from your product or service."
+      },
+      {
+        "title": "Messaging hierarchy",
+        "copy": "We define the core promise, supporting proof and answers to common objections."
+      },
+      {
+        "title": "Sales messaging toolkit",
+        "copy": "We translate the positioning into introductions and responses your sales team can use."
+      },
+      {
+        "title": "Rollout priorities",
+        "copy": "We identify which website pages, campaigns and sales materials need updating first."
+      }
+    ]
+  },
+  "brand-identity-design": {
+    "intro": "We test your logo, colours and typography on the places customers actually see them, from packaging to social profiles.",
+    "points": [
+      {
+        "title": "Visual direction",
+        "copy": "We compare design routes using real applications before committing to a logo direction."
+      },
+      {
+        "title": "Logo variations",
+        "copy": "We check the mark at profile, packaging and signage sizes, including single-colour use."
+      },
+      {
+        "title": "Typography system",
+        "copy": "We establish readable type sizes and hierarchy for headings, labels and longer copy."
+      },
+      {
+        "title": "Colour specifications",
+        "copy": "We define colour combinations for screen and print and check text contrast."
+      },
+      {
+        "title": "Packaging applications",
+        "copy": "We test product names, variants and mandatory copy on the intended pack layout."
+      },
+      {
+        "title": "Brand guidelines",
+        "copy": "We document spacing, logo placement and common mistakes with practical examples."
+      },
+      {
+        "title": "Production handover",
+        "copy": "We identify editable source files and export formats so your team knows what it can reuse."
+      }
+    ]
+  },
+  "ai-generated-videos": {
+    "intro": "We combine product references, generated scenes and hands-on editing to keep your product recognisable throughout the film.",
+    "points": [
+      {
+        "title": "Product references",
+        "copy": "We establish the shape, colours and packaging details that must remain consistent."
+      },
+      {
+        "title": "AI scene planning",
+        "copy": "We identify which shots suit generation and which need original product assets."
+      },
+      {
+        "title": "Storyboard approval",
+        "copy": "We review the sequence and camera direction before producing the full set of shots."
+      },
+      {
+        "title": "Visual continuity",
+        "copy": "We compare frames for changes in proportions, materials and lighting."
+      },
+      {
+        "title": "Label accuracy",
+        "copy": "We use supplied artwork for critical logos and labels when generated lettering is unreliable."
+      },
+      {
+        "title": "Editing and delivery",
+        "copy": "We assemble approved shots and check pacing, captions and crops for the agreed channels."
+      },
+      {
+        "title": "Production transparency",
+        "copy": "We identify generated elements and flag details that need client review before publication."
+      }
+    ]
+  },
+  "social-media-marketing": {
+    "intro": "We plan posts, reels and replies around the questions customers ask before they buy. Each month, we review what brought people back or led to an enquiry.",
+    "points": [
+      {
+        "title": "Channel selection",
+        "copy": "We prioritise platforms based on where customers ask questions, compare products or enquire."
+      },
+      {
+        "title": "Content themes",
+        "copy": "We turn frequent customer questions into recurring post and reel ideas."
+      },
+      {
+        "title": "Publishing calendars",
+        "copy": "We agree what goes live, when it runs and who signs it off."
+      },
+      {
+        "title": "Short-form video briefs",
+        "copy": "We plan the opening, demonstration and next action before recording a reel."
+      },
+      {
+        "title": "Community responses",
+        "copy": "We define which comments need a public answer and which should move to private support."
+      },
+      {
+        "title": "Approval workflow",
+        "copy": "We flag prices, claims and time-sensitive offers for review before scheduling."
+      },
+      {
+        "title": "Performance reviews",
+        "copy": "We compare saves, visits and enquiries by format to guide the next content plan."
+      }
+    ]
+  },
+  "influencer-marketing": {
+    "intro": "We assess creator audiences, agree on content rights and track how each collaboration contributes to enquiries or visits.",
+    "points": [
+      {
+        "title": "Creator discovery",
+        "copy": "We shortlist creators whose content and audience fit your product category."
+      },
+      {
+        "title": "Audience geography",
+        "copy": "We request available city and audience data before recommending creators for a local campaign."
+      },
+      {
+        "title": "Product seeding",
+        "copy": "We track samples and distinguish gifting from agreed posting commitments."
+      },
+      {
+        "title": "Creator briefs",
+        "copy": "We specify product facts and required shots while leaving room for the creator’s own delivery."
+      },
+      {
+        "title": "Collaboration approvals",
+        "copy": "We agree draft reviews, posting windows and disclosure wording before publication."
+      },
+      {
+        "title": "Usage rights",
+        "copy": "We document where content can be reused, for how long and whether paid promotion is included."
+      },
+      {
+        "title": "Creator attribution",
+        "copy": "We compare reach with tracked visits, codes or enquiries where those signals are available."
+      }
+    ]
+  },
+  "ugc-video": {
+    "intro": "We help creators demonstrate your product in everyday situations, with clear disclosures and edits made for mobile viewing.",
+    "points": [
+      {
+        "title": "Buyer question research",
+        "copy": "We build each video around an objection or question customers raise before purchase."
+      },
+      {
+        "title": "Creator selection",
+        "copy": "We match the demonstration to someone who can credibly show the product in context."
+      },
+      {
+        "title": "Hook variations",
+        "copy": "We write different opening lines for the same demonstration to support creative testing."
+      },
+      {
+        "title": "Product demonstrations",
+        "copy": "We map the actions viewers need to see to understand how the product works."
+      },
+      {
+        "title": "Authentic claims",
+        "copy": "We distinguish a scripted demonstration from a creator’s personal experience."
+      },
+      {
+        "title": "Mobile edits",
+        "copy": "We check vertical crops, captions and pacing on a phone before delivery."
+      },
+      {
+        "title": "Reuse permissions",
+        "copy": "We clarify which edits can run on brand channels or in paid ads and for how long."
+      }
+    ]
+  },
+  "vox-pop-videos": {
+    "intro": "We plan locations, questions and participant permissions for street interviews that keep the meaning of each answer intact.",
+    "points": [
+      {
+        "title": "Interview design",
+        "copy": "We phrase questions to invite candid answers without suggesting the response."
+      },
+      {
+        "title": "Location planning",
+        "copy": "We review foot traffic, noise and filming conditions before choosing a shoot location."
+      },
+      {
+        "title": "Participation choices",
+        "copy": "We explain the intended use of footage and record who agreed to appear."
+      },
+      {
+        "title": "On-location sound",
+        "copy": "We check speech clarity against street noise before recording interviews."
+      },
+      {
+        "title": "Editorial context",
+        "copy": "We keep enough of each question and response to preserve the speaker’s meaning."
+      },
+      {
+        "title": "Interview subtitles",
+        "copy": "We compare captions with the recording, especially names and local expressions."
+      },
+      {
+        "title": "Audience context",
+        "copy": "We describe where interviews took place so viewers can judge what the sample represents."
+      }
+    ]
+  },
+  "brand-generated-content": {
+    "intro": "We plan each shoot around the formats you need and organise approved assets so your team can reuse them across campaigns.",
+    "points": [
+      {
+        "title": "Asset audit",
+        "copy": "We identify which existing product shots, templates and brand files can be reused."
+      },
+      {
+        "title": "Content direction",
+        "copy": "We agree the visual style and message each new asset needs to communicate."
+      },
+      {
+        "title": "Production planning",
+        "copy": "We group shots by setup and plan crops before the shoot."
+      },
+      {
+        "title": "Product consistency",
+        "copy": "We check product names, colours and visible details against approved references."
+      },
+      {
+        "title": "Channel formats",
+        "copy": "We prepare versions for the agreed placements and review how text fits each crop."
+      },
+      {
+        "title": "Reusable templates",
+        "copy": "We define which text and images your team can change without disturbing the layout."
+      },
+      {
+        "title": "Asset library",
+        "copy": "We organise final files by product, campaign and format so future teams can locate them."
+      }
+    ]
+  },
+  "social-performance-combo": {
+    "intro": "We use real audience questions to shape paid creative and track organic and paid responses separately through to enquiry.",
+    "points": [
+      {
+        "title": "Shared campaign goals",
+        "copy": "We align social publishing and paid activity around one offer and a defined customer action."
+      },
+      {
+        "title": "Organic content testing",
+        "copy": "We use comments, saves and audience questions to identify ideas worth testing in ads."
+      },
+      {
+        "title": "Paid creative development",
+        "copy": "We adapt promising posts into ads with a clear offer and destination."
+      },
+      {
+        "title": "Publishing coordination",
+        "copy": "We align launch dates, stock updates and promotion windows across posts and ads."
+      },
+      {
+        "title": "Source tracking",
+        "copy": "We separate organic and paid traffic where tracking allows so results are easier to interpret."
+      },
+      {
+        "title": "Sales feedback",
+        "copy": "We compare enquiry quality with your sales team before recommending more spend."
+      },
+      {
+        "title": "Combined reporting",
+        "copy": "We show which messages earned attention and which generated measurable sales conversations."
+      }
+    ]
+  },
+  "video-production": {
+    "intro": "We plan the script, shoot and edit around what viewers need to see, from product demonstrations to customer interviews.",
+    "points": [
+      {
+        "title": "Concept development",
+        "copy": "We define the audience, intended action and key scenes before scripting."
+      },
+      {
+        "title": "Script review",
+        "copy": "We match each spoken claim to the demonstration or evidence viewers will see."
+      },
+      {
+        "title": "Storyboards and shot lists",
+        "copy": "We map essential shots, locations and participants so you can approve coverage."
+      },
+      {
+        "title": "Shoot planning",
+        "copy": "We coordinate location access, product availability and recording schedules."
+      },
+      {
+        "title": "Location sound",
+        "copy": "We test dialogue and background noise before filming interviews."
+      },
+      {
+        "title": "Editing and finishing",
+        "copy": "We review the cut for pacing, colour, sound and caption accuracy."
+      },
+      {
+        "title": "Platform delivery",
+        "copy": "We agree aspect ratios, durations and export formats for each destination."
+      }
+    ]
+  },
+  "website-development": {
+    "intro": "We build websites that help visitors compare your services, find the right location and send an enquiry from any device.",
+    "points": [
+      {
+        "title": "Website planning",
+        "copy": "We map how visitors compare services, find locations and reach an enquiry or purchase."
+      },
+      {
+        "title": "Responsive frontend",
+        "copy": "We check navigation, forms and page layouts across phone and desktop sizes."
+      },
+      {
+        "title": "Editable page templates",
+        "copy": "We define which sections your team can update without asking a developer."
+      },
+      {
+        "title": "Backend integrations",
+        "copy": "We trace where each enquiry goes and how the site handles a failed submission."
+      },
+      {
+        "title": "Commerce requirements",
+        "copy": "We review catalogue, payment and fulfilment needs before recommending a platform."
+      },
+      {
+        "title": "SEO migration checks",
+        "copy": "We map old URLs to new pages and check redirects, page titles and indexability at launch."
+      },
+      {
+        "title": "Launch and care",
+        "copy": "We agree who handles updates, issue reporting and maintenance after the site goes live."
+      }
+    ]
+  },
+  "app-development": {
+    "intro": "We help Delhi NCR businesses choose native Android, iOS or React Native app development based on device needs, product priorities and the cost of maintaining each platform.",
+    "points": [
+      {
+        "title": "Modern Android Expertise",
+        "copy": "We use Kotlin, Jetpack Compose, the Android SDK and Android Studio to build native Android features."
+      },
+      {
+        "title": "Product-Led Development",
+        "copy": "We connect technical decisions to user needs, business objectives and first-release priorities."
+      },
+      {
+        "title": "Multi-Form-Factor Thinking",
+        "copy": "We plan layouts for phones, tablets, foldables and other Android devices relevant to your users."
+      },
+      {
+        "title": "Scalable Architecture",
+        "copy": "We separate interface, business logic and data access so new integrations and features can be added as usage grows."
+      },
+      {
+        "title": "Security and Privacy",
+        "copy": "We plan authentication, API access and how the app stores and uses personal data throughout development."
+      },
+      {
+        "title": "Quality Across Devices",
+        "copy": "We test critical journeys across agreed operating system versions, screen sizes and device configurations."
+      },
+      {
+        "title": "Post-Launch Support",
+        "copy": "We agree what maintenance, performance optimisation and feature development will cover after release."
+      }
+    ]
+  },
+  "ios-development": {
+    "intro": "We build native iPhone and iPad apps with Swift and SwiftUI, from the first prototype through TestFlight and App Store submission.",
+    "tools": [
+      "Swift",
+      "SwiftUI",
+      "Xcode",
+      "TestFlight"
+    ],
+    "points": [
+      {
+        "title": "Native Swift development",
+        "copy": "We build iPhone and iPad interfaces in Swift and SwiftUI with layouts that adapt to screen size."
+      },
+      {
+        "title": "iOS interaction design",
+        "copy": "We prototype gestures, navigation and sheets before implementing the main customer journey."
+      },
+      {
+        "title": "Accessibility checks",
+        "copy": "We review larger text sizes and VoiceOver navigation on priority screens."
+      },
+      {
+        "title": "Sign in with Apple",
+        "copy": "We test returning accounts, sign-out and changes to account access."
+      },
+      {
+        "title": "Push notifications",
+        "copy": "We check that tapping an alert opens the correct booking or order, including after sign-in."
+      },
+      {
+        "title": "API integration",
+        "copy": "We test missing data, loading states and failed requests before connecting live customer records."
+      },
+      {
+        "title": "TestFlight and App Store release",
+        "copy": "We prepare signed builds, collect tester feedback and identify what you need for App Store submission."
+      }
+    ]
+  },
+  "android-development": {
+    "intro": "We build native Android apps for the phones, tablets and foldables your customers use, with testing and support through Google Play releases.",
+    "tools": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "Android Studio"
+    ],
+    "points": [
+      {
+        "title": "Kotlin and Jetpack Compose",
+        "copy": "We build native Android screens with reusable components and predictable back navigation."
+      },
+      {
+        "title": "Adaptive layouts",
+        "copy": "We check how content and controls rearrange on phones, tablets and foldables."
+      },
+      {
+        "title": "Material Design controls",
+        "copy": "We review touch targets, navigation and form feedback before implementation."
+      },
+      {
+        "title": "Offline synchronisation",
+        "copy": "We keep pending edits visible and define how conflicts are handled when connectivity returns."
+      },
+      {
+        "title": "Firebase messaging",
+        "copy": "We test notification delivery and the screen each order update opens."
+      },
+      {
+        "title": "Device quality checks",
+        "copy": "We combine build tests with Crashlytics reports to investigate issues by device and Android version."
+      },
+      {
+        "title": "Google Play rollout",
+        "copy": "We prepare signed app bundles, listing assets and a staged release plan for your account."
+      }
+    ]
+  },
+  "ui-ux-design": {
+    "intro": "We test core tasks with interactive prototypes and give developers the layouts, states and behaviours needed to build them.",
+    "points": [
+      {
+        "title": "Usability audit",
+        "copy": "We trace priority tasks and identify where users hesitate, repeat work or abandon a flow."
+      },
+      {
+        "title": "Information architecture",
+        "copy": "We organise pages and labels around what visitors need to find."
+      },
+      {
+        "title": "User flow mapping",
+        "copy": "We document the steps from entry to completion, including errors and recovery paths."
+      },
+      {
+        "title": "Interactive prototypes",
+        "copy": "We make key journeys clickable so you can try them before development."
+      },
+      {
+        "title": "Usability testing",
+        "copy": "We observe where participants struggle and separate recurring issues from individual preferences."
+      },
+      {
+        "title": "Design system library",
+        "copy": "We define reusable components, typography, spacing and interaction states."
+      },
+      {
+        "title": "Developer handover",
+        "copy": "We document responsive layouts, empty states and validation behaviour so implementation decisions are clear."
+      }
+    ]
+  },
+  "frontend-development": {
+    "intro": "We turn approved designs into responsive interfaces with keyboard access, fast interactions and clear feedback when something goes wrong.",
+    "points": [
+      {
+        "title": "Figma implementation",
+        "copy": "We translate approved designs into responsive screens and check them against the source layouts."
+      },
+      {
+        "title": "Reusable components",
+        "copy": "We build shared buttons, forms and navigation with consistent states across pages."
+      },
+      {
+        "title": "Keyboard accessibility",
+        "copy": "We test focus order, menu controls and error messages without relying on a mouse."
+      },
+      {
+        "title": "API-driven interfaces",
+        "copy": "We design loading, empty, success and retry states for data requests."
+      },
+      {
+        "title": "Page speed checks",
+        "copy": "We identify heavy assets and scripts that delay rendering or interaction."
+      },
+      {
+        "title": "Cross-browser testing",
+        "copy": "We agree a browser and device list and check key journeys on each."
+      },
+      {
+        "title": "Regression checks",
+        "copy": "We retest existing screens and interactions when shared components change."
+      }
+    ]
+  },
+  "backend-development": {
+    "intro": "We design APIs and databases that keep records consistent when requests overlap, payments retry or integrations go offline.",
+    "points": [
+      {
+        "title": "Database modelling",
+        "copy": "We map relationships, ownership and validation rules before storing business records."
+      },
+      {
+        "title": "API design",
+        "copy": "We specify request fields, responses and failure cases for each integration."
+      },
+      {
+        "title": "Permission checks",
+        "copy": "We define which roles can read or change each type of record."
+      },
+      {
+        "title": "Background processing",
+        "copy": "We separate long-running jobs from user requests and define what happens after a failure."
+      },
+      {
+        "title": "Integration reliability",
+        "copy": "We check how repeated callbacks and delayed responses affect orders and payments."
+      },
+      {
+        "title": "Performance tuning",
+        "copy": "We investigate slow queries and request times before recommending infrastructure changes."
+      },
+      {
+        "title": "Deployment visibility",
+        "copy": "We identify what to monitor after release and who receives failure reports."
+      }
+    ]
+  },
+  "authentication-api-development": {
+    "intro": "We map who can sign in, what each role can access and how connected systems handle expired sessions and invalid requests.",
+    "points": [
+      {
+        "title": "Sign-in journeys",
+        "copy": "We map registration, sign-in and recovery for new and returning users."
+      },
+      {
+        "title": "Multi-factor authentication",
+        "copy": "We plan when an extra check is needed and how users recover access."
+      },
+      {
+        "title": "Role-based permissions",
+        "copy": "We document which actions and records each role can access."
+      },
+      {
+        "title": "Session handling",
+        "copy": "We define what users see when a session expires or they sign out."
+      },
+      {
+        "title": "API contracts",
+        "copy": "We provide request examples, response fields and consistent error formats for developers."
+      },
+      {
+        "title": "Third-party connections",
+        "copy": "We define what data each integration needs and how failed requests are handled."
+      },
+      {
+        "title": "Integration documentation",
+        "copy": "We document setup, example calls and expected outcomes for the team connecting to your API."
+      }
+    ]
+  },
+  "threejs-development": {
+    "intro": "We build interactive product viewers that let shoppers inspect materials and finishes while keeping mobile performance in view.",
+    "points": [
+      {
+        "title": "3D experience planning",
+        "copy": "We identify which product details customers need to rotate, inspect or customise."
+      },
+      {
+        "title": "Model preparation",
+        "copy": "We review geometry and texture sizes against the loading budget for target devices."
+      },
+      {
+        "title": "Material accuracy",
+        "copy": "We compare finishes under consistent lighting using approved product references."
+      },
+      {
+        "title": "Product configuration",
+        "copy": "We connect selectable colours and parts to combinations your catalogue supports."
+      },
+      {
+        "title": "Interactive hotspots",
+        "copy": "We place explanations beside the features shoppers need help understanding."
+      },
+      {
+        "title": "Touch and mouse controls",
+        "copy": "We test rotation and zoom alongside normal page scrolling on mobile and desktop."
+      },
+      {
+        "title": "Performance fallbacks",
+        "copy": "We check rendering on target devices and provide a simpler viewing option when needed."
+      }
+    ]
+  },
+  "shopify-development": {
+    "intro": "We code custom Shopify themes, editable Liquid sections and JavaScript cart features that fit the way your team sells and manages products.",
+    "points": [
+      {
+        "title": "Custom Liquid sections",
+        "copy": "We build theme sections your team can update from the Shopify editor."
+      },
+      {
+        "title": "Collection filters",
+        "copy": "We map attributes such as size and colour to filters shoppers can use."
+      },
+      {
+        "title": "Product information",
+        "copy": "We structure product-specific details so staff can update them consistently across the catalogue."
+      },
+      {
+        "title": "Variant behaviour",
+        "copy": "We check that images, prices and availability follow each option selection."
+      },
+      {
+        "title": "Cart logic",
+        "copy": "We test quantity changes, unavailable products and the handoff to checkout."
+      },
+      {
+        "title": "Shopify app integration",
+        "copy": "We review each app’s purpose, recurring costs and impact on the storefront before adding it."
+      },
+      {
+        "title": "Theme testing and handover",
+        "copy": "We test edits in a preview theme and show your team how to publish changes."
+      }
+    ]
+  },
+  "woocommerce-development": {
+    "intro": "We tailor WooCommerce product choices, shipping and checkout rules to your business, with custom code kept separate from core files.",
+    "points": [
+      {
+        "title": "Store architecture",
+        "copy": "We map products, variations and fulfilment needs before choosing the WooCommerce setup."
+      },
+      {
+        "title": "WordPress theme development",
+        "copy": "We adapt product, category and cart layouts to the way shoppers compare items."
+      },
+      {
+        "title": "Product variation rules",
+        "copy": "We check that valid combinations show the right price and stock status."
+      },
+      {
+        "title": "Shipping zones",
+        "copy": "We test destination, weight and order value combinations against your delivery rules."
+      },
+      {
+        "title": "Checkout checks",
+        "copy": "We follow a test order through payment status, confirmation and order management."
+      },
+      {
+        "title": "Custom WooCommerce logic",
+        "copy": "We keep business rules separate from core files so updates are easier to review."
+      },
+      {
+        "title": "Maintenance planning",
+        "copy": "We agree how plugin changes will be tested and how a previous version can be restored."
+      }
+    ]
+  },
+  "wix-development": {
+    "intro": "We combine editable Wix CMS pages with custom Velo features for searchable listings, booking flows and routed enquiries.",
+    "points": [
+      {
+        "title": "Wix site structure",
+        "copy": "We plan navigation around how people find a service, compare options and enquire."
+      },
+      {
+        "title": "Responsive page design",
+        "copy": "We review headings, images and calls to action at desktop and mobile sizes."
+      },
+      {
+        "title": "Wix CMS collections",
+        "copy": "We structure repeated records so an editor can update details in one place."
+      },
+      {
+        "title": "Dynamic listings",
+        "copy": "We connect collection records to consistent listing and detail page layouts."
+      },
+      {
+        "title": "Velo custom features",
+        "copy": "We identify where built-in tools are sufficient and where custom filtering or logic is needed."
+      },
+      {
+        "title": "Booking and enquiry flows",
+        "copy": "We check the selected service and customer details reach the right team."
+      },
+      {
+        "title": "Editor handover",
+        "copy": "We walk staff through adding records, previewing changes and publishing updates."
+      }
+    ]
+  },
+  "ai-chatbot-development": {
+    "intro": "We build chatbots that use approved information, recognise when a question needs a person and pass the conversation to your support team.",
+    "points": [
+      {
+        "title": "Conversation scope",
+        "copy": "We define which questions the chatbot should answer and which require a person."
+      },
+      {
+        "title": "Approved knowledge sources",
+        "copy": "We identify the documents behind each answer and who maintains them."
+      },
+      {
+        "title": "Task design",
+        "copy": "We map the details needed to resolve a query or complete a request."
+      },
+      {
+        "title": "System integration",
+        "copy": "We specify which records the assistant can retrieve and which actions need confirmation."
+      },
+      {
+        "title": "Multilingual conversations",
+        "copy": "We test agreed languages using customer phrasing and product terminology."
+      },
+      {
+        "title": "Human handoff",
+        "copy": "We pass the relevant conversation context to support so customers can avoid repeating details."
+      },
+      {
+        "title": "Answer evaluation",
+        "copy": "We test incomplete questions, conflicting sources and missing information before handover."
+      }
+    ]
+  },
+  "ai-powered-website-development": {
+    "intro": "We connect AI search and recommendations to your product data, with source checks and editorial review for important claims.",
+    "points": [
+      {
+        "title": "Natural language search",
+        "copy": "We test everyday customer queries against the products or pages visitors expect to find."
+      },
+      {
+        "title": "Product recommendations",
+        "copy": "We define relevant matches using catalogue attributes, availability and customer selections."
+      },
+      {
+        "title": "Personalised interfaces",
+        "copy": "We agree what can change for each visitor and what appears when no preferences are available."
+      },
+      {
+        "title": "Source-backed answers",
+        "copy": "We connect key claims to approved material and define what happens when evidence is missing."
+      },
+      {
+        "title": "Editorial review",
+        "copy": "We give editors a review step before assisted content is published."
+      },
+      {
+        "title": "Workflow dashboards",
+        "copy": "We identify which tasks can be suggested automatically and which decisions stay with staff."
+      },
+      {
+        "title": "Search quality checks",
+        "copy": "We compare assisted results with existing search on the same questions before recommending rollout."
+      }
+    ]
+  },
+  "react-native-development": {
+    "intro": "We share screens and business logic across iOS and Android while keeping gestures, permissions and native integrations platform-specific.",
+    "tools": [
+      "React Native",
+      "TypeScript",
+      "iOS",
+      "Android"
+    ],
+    "points": [
+      {
+        "title": "Shared React Native screens",
+        "copy": "We reuse forms, lists and navigation across iOS and Android while preserving platform-specific controls."
+      },
+      {
+        "title": "TypeScript data models",
+        "copy": "We define common API and form types so both apps handle missing fields consistently."
+      },
+      {
+        "title": "Native iOS integrations",
+        "copy": "We check camera and photo picker permissions and provide an alternative when access is declined."
+      },
+      {
+        "title": "Android device behaviour",
+        "copy": "We test back navigation, screen sizes and background behaviour on agreed Android devices."
+      },
+      {
+        "title": "Push notification journeys",
+        "copy": "We check deep links to orders or bookings and give users control over notifications."
+      },
+      {
+        "title": "Cross-platform quality",
+        "copy": "We repeat critical journeys on both platforms to identify differences before release."
+      },
+      {
+        "title": "Release automation",
+        "copy": "We use GitHub Actions for build checks and document signing and distribution separately for each store."
+      }
+    ]
+  }
+}

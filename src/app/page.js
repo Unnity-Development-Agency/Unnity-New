@@ -1,4 +1,4 @@
-﻿import { site } from "./site";
+import { site } from "./site";
 import GatewayExperience from "./components/services/GatewayExperience";
 import Services from "./components/services/Services";
 import GrowthStories from "./components/GrowthStories";
@@ -10,13 +10,11 @@ import ClientsSay from "./components/ClientSays";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 import SeoContent from "./components/SeoContent";
-import HomeMotion from "./components/HomeMotion";
 import "./home-refresh.css";
 
 export default function Home() {
   return (
     <main id="main-content" className="home-page" tabIndex={-1}>
-      <HomeMotion />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

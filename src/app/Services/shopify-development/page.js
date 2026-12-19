@@ -7,10 +7,10 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Shopify Development Services in Delhi NCR",
-  "description": "Shopify storefronts, custom theme development and integrations that connect brand expression with product discovery and everyday store operations. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Custom Shopify development in Delhi NCR with hand-coded Liquid themes, editable sections, product filters, JavaScript cart features and app integrations.",
   "headline": "A storefront with character.",
   "accent": "A system ready to sell.",
-  "intro": "Shopify storefronts, custom theme development and integrations that connect brand expression with product discovery and everyday store operations.",
+  "intro": "Custom Shopify development in Delhi NCR with hand-coded Liquid themes, editable sections, product filters, JavaScript cart features and app integrations.",
   "cta": "Plan your build",
   "signals": [
     "Storefront and theme development",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Shopify store, catalogue, theme, required apps and operational workflows. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Storefront and theme development",
-      "Create or customise theme sections and templates around the approved brand and customer journey."
+      "Custom Shopify theme development",
+      "Build a storefront from your Figma designs with responsive Liquid templates, HTML and CSS for the homepage, collections and product pages.",
+      "shopify"
     ],
     [
-      "Product and collection experience",
-      "Organise navigation, filtering and product information around the catalogue and buying questions."
+      "Collection filters and product details",
+      "Organise products by size, colour and availability. Add metafields for fit guides, materials and care instructions that vary by product.",
+      "graphql"
     ],
     [
-      "Apps and integrations",
-      "Review the apps, payments and operational connections the store needs, including recurring costs."
+      "Shopify app integrations",
+      "Connect reviews, shipping and email tools, test how order data moves between them and flag recurring app costs before installation.",
+      "hubspot"
     ],
     [
-      "Launch and ownership",
-      "Check key purchase journeys and prepare editing guidance, account ownership and handover materials."
+      "Store testing and handover",
+      "Test discounts, shipping rates and orders on mobile and desktop, then show your team how to manage products and edit theme sections.",
+      "playwright"
+    ],
+    [
+      "Custom Liquid sections",
+      "Code reusable Shopify sections and blocks with Liquid and JSON settings so your team can edit banners, lookbooks and product highlights in the theme editor.",
+      "liquid"
+    ],
+    [
+      "Custom cart and variant logic",
+      "Build JavaScript size selectors, stock messages and cart drawers that update quantities and totals without a full page reload.",
+      "javascript"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review catalogue, brand and operational requirements."
+      "What does your Shopify store need to handle from order to fulfilment? We review your Shopify catalogue, fulfilment workflow and the way customers find products."
     ],
     [
       "Shape",
-      "Design the storefront and select the theme approach."
+      "Which features belong in the theme and which require an app? We plan collections, product templates and the theme changes needed for your storefront."
     ],
     [
       "Create",
-      "Develop templates and agreed integrations."
+      "How will your team edit product pages without changing code? We build the agreed theme sections and connect the store integrations."
     ],
     [
       "Review & deliver",
-      "Test purchase journeys and train the store team."
+      "What happens when a test order succeeds, fails or needs a refund? We test the purchase journey and show your team how to update products and pages."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How do we test Shopify checkout before accepting real orders?",
+      "Run a test order using a method supported by your payment setup. Check shipping, tax, inventory changes and confirmation email, then verify that live payment settings are restored before launch."
+    ],
+    [
+      "What does our team need ready for a Shopify migration?",
+      "Prepare product data, images, collections, URL mappings and app dependencies. Include a sample product with variants so you can verify options, pricing and stock before importing the full catalogue."
+    ],
+    [
       "Can you customise an existing Shopify theme?",
       "Yes. We review its architecture and limitations before scoping changes. Theme upgrades and third-party app compatibility are considered alongside the requested design."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate shopify development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate shopify development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

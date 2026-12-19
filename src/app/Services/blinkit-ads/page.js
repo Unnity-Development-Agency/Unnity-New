@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Blinkit Ads Services in Delhi NCR",
-  "description": "Quick-commerce campaign planning that considers local availability, product relevance and the realities of your Blinkit catalogue. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Blinkit Ads planning in Delhi NCR based on delivery areas, local stock, pack sizes and product sales.",
   "headline": "Be relevant to the moment.",
   "accent": "Be ready for the order.",
   "intro": "Quick-commerce campaign planning that considers local availability, product relevance and the realities of your Blinkit catalogue.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Blinkit Ads account, catalogue, stock priorities and commercial targets. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Catalogue and account review",
-      "Blinkit Ads planning starts with account access, product information and the eligibility of the catalogue you want to promote."
+      "Delivery area selection",
+      "Identify locations where your products are listed and available for quick delivery.",
+      "blinkit"
     ],
     [
-      "Product and budget priorities",
-      "Define the product groups, commercial objectives and budget boundaries for availability-led activity."
+      "Pack size selection",
+      "Choose which pack sizes to promote based on purchase occasion, price and margin.",
+      "pandas"
     ],
     [
-      "Campaign activation",
-      "Prepare the agreed assets and settings for available Blinkit Ads options, with checks before spend begins."
+      "Stock-aware scheduling",
+      "Plan promotions around replenishment and flag locations where low stock could waste spend.",
+      "trello"
     ],
     [
-      "Performance review",
-      "Review campaign delivery alongside operational availability. Use the findings to decide what to improve, pause or test next."
+      "Local sales review",
+      "Use available location and product reports to decide where to continue a promotion.",
+      "matplotlib"
+    ],
+    [
+      "Category discovery",
+      "Review the words shoppers use for each product category and match available ad placements to relevant shopping occasions.",
+      "jupyter"
+    ],
+    [
+      "Area budgets",
+      "Allocate test spend across eligible delivery areas using stock depth, pack margins and recent sales as planning inputs.",
+      "googlesheets"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review Blinkit Ads access, catalogue and business goals."
+      "Which products are actually available in the neighbourhoods you want to reach? We review your Blinkit assortment and check which products are available in the locations you want to reach."
     ],
     [
       "Shape",
-      "Select products and define occasion priorities."
+      "What would a shopper add to a basket for this occasion? We match in-stock products to shopping occasions and agree a budget for each priority."
     ],
     [
       "Create",
-      "Prepare assets and launch the eligible campaign scope."
+      "Can a customer in the target area order the advertised item? We prepare eligible Blinkit placements and check that each ad leads to an available product."
     ],
     [
       "Review & deliver",
-      "Review action signals, stock and budget decisions."
+      "Did a change in local availability affect campaign sales? We read campaign activity alongside local stock levels before adjusting products or spend."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Can I promote the same Blinkit assortment across Delhi NCR?",
+      "Start by checking which items customers can order in each target area. Agree the campaign geography using actual availability and the placement options in your account."
+    ],
+    [
+      "How do I judge a quick-commerce promotion when stock runs out?",
+      "Separate periods when the item was orderable from periods when it was unavailable. Compare sales and spend within comparable locations and time periods before changing the promotion."
+    ],
+    [
       "Can every brand advertise on Blinkit?",
       "Campaign access depends on the platform, account and commercial arrangements. We confirm eligibility and available options before proposing an activation."
     ],
@@ -123,7 +145,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate blinkit ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate blinkit ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

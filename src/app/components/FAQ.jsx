@@ -2,73 +2,32 @@
 
 import { useState } from "react";
 
-/* Placeholder content: edit questions and answers to match what Unnity actually offers. */
 const FAQ_DATA = [
   {
     label: "Getting started",
     items: [
-      {
-        q: "How do we get started working together?",
-        a: "Reach out through the form, phone or email. We set up a short call to understand your business and goals, then send a plan with timelines and expected outcomes within a few working days.",
-      },
-      {
-        q: "Do you work with small businesses or only large brands?",
-        a: "Both. We take on a limited number of clients at a time so every account gets proper attention, whatever its size.",
-      },
-      {
-        q: "Which services can you handle under one roof?",
-        a: "Performance marketing, social media, SEO and content, website design and development, and brand creatives. You can start with one and add more as you grow.",
-      },
-      {
-        q: "Who will I be talking to day to day?",
-        a: "A dedicated strategist leads your account and is your single point of contact, so you always know who is working on what.",
-      },
+      { q: "Should my business start with SEO, Google Ads or a website redesign?", a: "Start with the gap in your customer journey. If relevant visitors already arrive but cannot enquire, fix the website first. If the offer converts and you want to test demand, consider paid search. For recurring questions buyers research before contacting you, build a useful organic search presence." },
+      { q: "What should I bring to the first agency call?", a: "Bring your website, the offer you want to promote, the areas you serve and an example of a good customer enquiry. Recent sales or campaign figures help establish a baseline. You can discuss the brief before granting account access." },
+      { q: "Can our team in Delhi NCR work with Unnity Media remotely?", a: "Yes. Unnity Media is based in New Delhi and can coordinate briefs and reviews remotely. For work involving a shoot, share the location, available dates and permissions so production arrangements can be scoped separately." },
     ],
   },
   {
     label: "Pricing & plans",
     items: [
-      {
-        q: "How is pricing decided?",
-        a: "Pricing depends on scope, channels and effort rather than a fixed rate card. Your proposal lists exactly what is included, so there are no surprises later.",
-      },
-      {
-        q: "Do I have to sign a long contract?",
-        a: "We keep terms simple and flexible. Most work starts with an initial period long enough to gather meaningful data, then continues month to month.",
-      },
-      {
-        q: "Is the ad budget included in your fee?",
-        a: "Ad spend is separate and paid directly to the platforms, so you can always see where your money goes. Our fee covers strategy, execution and reporting.",
-      },
-      {
-        q: "Can I change or pause my plan later?",
-        a: "Yes. As your goals shift we can adjust scope, add services or pause work. Just tell your strategist and we will sort it out.",
-      },
+      { q: "How do I compare two digital marketing agency quotes?", a: "Compare the same deliverables, channels, revision rounds and reporting frequency. Ask each agency to identify media spend, production, creator fees and software subscriptions separately so the total cost is clear." },
+      { q: "Is advertising spend part of the agency fee?", a: "Budget for the media and the work to manage it separately. The proposal should identify who pays the platform, who approves budget changes and whether creative production is included." },
+      { q: "What affects the cost of a website or campaign launch?", a: "A standard page with supplied content takes different work from a catalogue migration or an original shoot. Share your required pages or assets, integrations, launch date and approval process so the estimate reflects the actual job." },
     ],
   },
   {
     label: "Work & results",
     items: [
-      {
-        q: "How soon will I see results?",
-        a: "Paid campaigns can show early signals within weeks, while SEO and brand work build over a few months. We set realistic timelines in your proposal.",
-      },
-      {
-        q: "How will you report progress?",
-        a: "On a regular schedule, with the numbers that matter to your goals and plain-language notes on what we are changing next.",
-      },
-      {
-        q: "What if a campaign isn't performing?",
-        a: "We spot it early through ongoing monitoring, explain what is happening, and adjust creative, targeting or budget instead of waiting for the month to end.",
-      },
-      {
-        q: "Do I own my accounts and assets?",
-        a: "Yes. Ad accounts, analytics, creatives and websites stay yours. We work inside them and hand everything over if you ever leave.",
-      },
+      { q: "How can I tell whether marketing is producing qualified enquiries?", a: "Define a qualified enquiry with the sales team, then record which leads meet that definition and which become customers. Compare those outcomes with campaign spend and source, alongside traffic and form submissions." },
+      { q: "Who should own the ad accounts, website domain and analytics?", a: "Keep a business-controlled administrator account and billing contact for each platform. Grant collaborators the access their work requires and agree on handover of files, documentation and any licensed assets in the proposal." },
+      { q: "What should a useful agency report tell me?", a: "It should explain what changed, what the evidence suggests and what decision comes next. For a local service campaign that might mean comparing booked appointments by area before deciding where to spend the next budget." },
     ],
   },
 ];
-
 const FONT =
   "'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
 const EASE = "ease-[cubic-bezier(0.22,1,0.36,1)]";

@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "WooCommerce Development Services in Delhi NCR",
-  "description": "WooCommerce development that brings product content, purchase journeys and operational integrations into a maintainable WordPress setup. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "WooCommerce development that brings product content, purchase journeys and operational integrations into a maintainable WordPress setup.",
   "headline": "Commerce on WordPress.",
   "accent": "Built around your store.",
   "intro": "WooCommerce development that brings product content, purchase journeys and operational integrations into a maintainable WordPress setup.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Store architecture",
-      "Plan products, categories, content and the extensions required by the buying journey."
+      "Plan products, categories, content and the extensions required by the buying journey.",
+      "woocommerce"
     ],
     [
       "Theme and interface development",
-      "Build responsive store templates that preserve the brand and make product information easy to use."
+      "Build responsive store templates that preserve the brand and make product information easy to use.",
+      "wordpress"
     ],
     [
       "Commerce functionality",
-      "Scope payments, shipping rules, account features and custom behaviour against supported integrations."
+      "Scope payments, shipping rules, account features and custom behaviour against supported integrations.",
+      "mysql"
     ],
     [
       "Maintenance readiness",
-      "Plan updates, backups, staging checks and ownership of hosting and third-party extensions."
+      "Plan updates, backups, staging checks and ownership of hosting and third-party extensions.",
+      "git"
+    ],
+    [
+      "Shipping and delivery rules",
+      "Configure shipping zones, order thresholds and delivery choices, then test rates against representative customer addresses.",
+      "postman"
+    ],
+    [
+      "Custom WooCommerce code",
+      "Use PHP hooks and a site-specific plugin to add product fields, order rules or admin actions without editing core files.",
+      "php"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review WordPress, catalogue and extension requirements."
+      "Which existing WordPress extensions does your store rely on? We review your WordPress setup, product types and WooCommerce extension requirements."
     ],
     [
       "Shape",
-      "Plan templates and the store configuration."
+      "How should shipping and payment options change by order or location? We plan store templates, payment settings and shipping rules around your catalogue."
     ],
     [
       "Create",
-      "Develop the theme and agreed custom functionality."
+      "What happens after a shopper chooses a product variation? We develop the theme and configure the agreed checkout and order workflows."
     ],
     [
       "Review & deliver",
-      "Test checkout, updates and operational handover."
+      "Can your store team trace a test purchase through fulfilment? We test purchases and order updates, then walk your team through store operations."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How should we test WooCommerce updates before a sale?",
+      "Use a staging copy and a recent backup. Test product selection, coupons, payment, shipping and order emails with your current theme and extensions before scheduling the live update."
+    ],
+    [
+      "What should we include in a WooCommerce shipping brief?",
+      "List delivery zones, product weights, free-shipping thresholds and exclusions. Supply example baskets and postcodes so the team can check what a customer will actually be charged."
+    ],
+    [
       "Can you work with our existing WordPress site?",
       "Yes, after reviewing the theme, hosting and plugin environment. We identify compatibility risks and decide whether to extend or simplify the current setup."
     ],
@@ -124,13 +146,13 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate woocommerce development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate woocommerce development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [
     "shopify-development",
     "backend-development",
-    "managed-it-services"
+    "backend-development"
   ],
   "heroVisual": {
     "initial": "W",

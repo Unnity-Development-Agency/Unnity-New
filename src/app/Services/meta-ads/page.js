@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Meta Ads Services in Delhi NCR",
-  "description": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan.",
   "headline": "Creative that connects.",
   "accent": "Campaigns that convert.",
   "intro": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Campaign strategy",
-      "Choose objectives and budget allocation around your offer, buying cycle and measurement readiness."
+      "Choose objectives and budget allocation around your offer, buying cycle and measurement readiness.",
+      "meta"
     ],
     [
       "Audience targeting",
-      "Develop prospecting and remarketing approaches using available platform controls and permitted first-party data."
+      "Develop prospecting and remarketing approaches using available platform controls and permitted first-party data.",
+      "facebook"
     ],
     [
       "Creative campaigns",
-      "Plan concepts, hooks and format variations for feed, stories and short-form placements."
+      "Plan concepts, hooks and format variations for feed, stories and short-form placements.",
+      "instagram"
     ],
     [
       "Lead generation and optimisation",
-      "Review the enquiry journey, lead quality and creative fatigue to guide the next round of testing."
+      "Review the enquiry journey, lead quality and creative fatigue to guide the next round of testing.",
+      "whatsapp"
+    ],
+    [
+      "Catalogue campaigns",
+      "Check product feed fields, group available items and match product ads to the right pages in your store.",
+      "shopify"
+    ],
+    [
+      "Creative split tests",
+      "Compare different hooks or offers against the same objective and use lead quality or sales to choose the next variation.",
+      "googleanalytics"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review the offer, audience and existing account."
+      "What counts as a qualified lead for your business? We review your Facebook and Instagram campaigns alongside the offer and the leads your sales team wants."
     ],
     [
       "Shape",
-      "Plan campaign structure and creative hypotheses."
+      "Which Facebook or Instagram audience should you test first? We pair each audience with a creative angle and define what the first test should tell us."
     ],
     [
       "Create",
-      "Launch with agreed budgets and tracking checks."
+      "How do you know a form submission is recorded correctly? We launch approved Meta ads with budget controls and verify the enquiry or purchase tracking."
     ],
     [
       "Review & deliver",
-      "Refine creative and audiences using qualified outcomes."
+      "Which ads bring enquiries your sales team can actually use? We compare qualified enquiries or purchases across creatives and use the results to plan the next test."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Should my Facebook ad use an instant form or a landing page?",
+      "An instant form suits a short enquiry. A landing page gives buyers space to compare an offer, check eligibility or see pricing. Test both against cost per qualified enquiry and eventual bookings."
+    ],
+    [
+      "What should I check if Meta leads never reach my sales team?",
+      "Submit a test enquiry and follow it from the form to your CRM or inbox. Check field mapping, the assigned owner and the time of the first follow-up before changing the audience."
+    ],
+    [
       "Do you create the ad creatives as well?",
       "Creative planning and production can be included in the scope. We agree the number of concepts, formats, review rounds and the assets your team needs to provide."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate meta ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate meta ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

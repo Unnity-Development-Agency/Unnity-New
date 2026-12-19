@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Meesho Ads Services in Delhi NCR",
-  "description": "Meesho advertising planning that puts catalogue clarity, product selection and practical budget review at the centre of the work. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Meesho Ads management in Delhi NCR for sellers testing catalogues and tracking ad costs against margins, cancellations and returns.",
   "headline": "Give your products",
   "accent": "a clearer route to shoppers.",
   "intro": "Meesho advertising planning that puts catalogue clarity, product selection and practical budget review at the centre of the work.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your Meesho Ads account, catalogue, stock priorities and commercial targets. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Catalogue and account review",
-      "Meesho Ads planning starts with account access, product information and the eligibility of the catalogue you want to promote."
+      "Catalogue selection",
+      "Choose Meesho catalogues with clear product photos, complete details and available stock.",
+      "meesho"
     ],
     [
-      "Product and budget priorities",
-      "Define the product groups, commercial objectives and budget boundaries for selection-led activity."
+      "Price and margin review",
+      "Estimate how much you can spend per order after product costs and expected returns.",
+      "googlesheets"
     ],
     [
-      "Campaign activation",
-      "Prepare the agreed assets and settings for available Meesho Ads options, with checks before spend begins."
+      "Catalogue tests",
+      "Set a test budget for each selected catalogue and compare shopper interest at similar price points.",
+      "jupyter"
     ],
     [
-      "Performance review",
-      "Use the campaign review to guide the next catalogue decision. Use the findings to decide what to improve, pause or test next."
+      "Order quality review",
+      "Compare advertised orders with cancellations and returns before increasing the daily budget.",
+      "pandas"
+    ],
+    [
+      "Product image checks",
+      "Review the first image, variant photos and size details for mismatches that could lead to avoidable returns.",
+      "photoshop"
+    ],
+    [
+      "Daily spend planning",
+      "Allocate a limited test budget across selected catalogues and agree when to pause spend or expand a successful test.",
+      "matplotlib"
     ]
   ],
   "tools": [
@@ -75,19 +89,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review Meesho Ads access, catalogue and business goals."
+      "Can a shopper tell the size, variant and price from the listing? We review your Meesho catalogue to see whether photos, pricing and variants make each offer clear."
     ],
     [
       "Shape",
-      "Select products and define clarity priorities."
+      "Which products leave enough margin to test paid promotion? We choose listings to promote and agree what a productive campaign would look like for your margins."
     ],
     [
       "Create",
-      "Prepare assets and launch the eligible campaign scope."
+      "How will you limit spend while testing a new product? We prepare product assets and activate eligible Meesho ads for the agreed listings."
     ],
     [
       "Review & deliver",
-      "Review learning signals, stock and budget decisions."
+      "Which listings attracted buyers who went on to order? We compare product interest with orders to identify listings worth scaling or improving."
     ]
   ],
   "reasons": [
@@ -106,6 +120,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How can I set a test budget for low-price products?",
+      "Calculate the amount left per delivered order after costs and expected returns. Choose a limited set of listings and a spend cap you can review against that amount."
+    ],
+    [
+      "What should I improve before promoting a Meesho catalogue?",
+      "Check the first image, measurements, material description and variant labels against the item a buyer receives. Fix repeated sources of confusion in customer feedback before buying more traffic."
+    ],
+    [
       "Can you help us decide which products to advertise?",
       "Yes. We review the available catalogue, stock, commercial priorities and campaign history to recommend a focused starting point. Final selection and spend are agreed with your team."
     ],
@@ -123,7 +145,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate meesho ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate meesho ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

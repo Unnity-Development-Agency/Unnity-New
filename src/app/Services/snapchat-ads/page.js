@@ -7,7 +7,7 @@ const service = {
   "category": "Performance Marketing",
   "parent": null,
   "seoTitle": "Snapchat Ads Services in Delhi NCR",
-  "description": "Snapchat campaign strategy and vertical creative that communicate a clear idea quickly and connect attention to a relevant next step. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Snapchat campaign strategy and vertical creative that communicate a clear idea quickly and connect attention to a relevant next step.",
   "headline": "Made for the moment.",
   "accent": "Designed for the screen.",
   "intro": "Snapchat campaign strategy and vertical creative that communicate a clear idea quickly and connect attention to a relevant next step.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Audience and objective planning",
-      "Assess whether Snapchat fits your audience, product and campaign goals before choosing the activation scope."
+      "Assess whether Snapchat fits your audience, product and campaign goals before choosing the activation scope.",
+      "googlesheets"
     ],
     [
       "Vertical creative direction",
-      "Develop hooks, pacing and product demonstrations that work within the agreed mobile formats."
+      "Develop hooks, pacing and product demonstrations that work within the agreed mobile formats.",
+      "premierepro"
     ],
     [
       "Campaign setup",
-      "Organise eligible placements, budget controls and destination checks around the selected objective."
+      "Organise eligible placements, budget controls and destination checks around the selected objective.",
+      "snapchat"
     ],
     [
       "Creative iteration",
-      "Use campaign observations to refine the message and opening rather than changing every variable at once."
+      "Use campaign observations to refine the message and opening rather than changing every variable at once.",
+      "davinciresolve"
+    ],
+    [
+      "Opening frame design",
+      "Prepare alternative first frames with a visible product, readable captions and an immediate reason to keep watching.",
+      "photoshop"
+    ],
+    [
+      "Mobile destination checks",
+      "Test the journey from a vertical ad to the mobile landing page, including load time and form completion.",
+      "chrome"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Check audience fit and campaign objectives."
+      "What should a mobile viewer do after seeing your Snap ad? We check whether your audience uses Snapchat and what action a viewer should take after watching."
     ],
     [
       "Shape",
-      "Develop vertical creative concepts and destination copy."
+      "Can someone understand the offer in the opening seconds? We storyboard vertical ads around the opening seconds and plan the destination experience."
     ],
     [
       "Create",
-      "Launch the agreed campaign and verify measurement."
+      "Does the destination work on a phone and record the intended action? We launch approved creative and check campaign tracking on mobile."
     ],
     [
       "Review & deliver",
-      "Review creative learnings and refine the next version."
+      "Which opening or call to action is worth testing again? We compare creative performance and use viewing and response patterns to brief the next edit."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "What should the first seconds of a vertical ad show?",
+      "Show the product or customer problem immediately and make the message understandable with the sound off. Preview the ad on a phone to check that interface controls leave key text readable."
+    ],
+    [
+      "How do we decide whether to film a second Snap ad?",
+      "Compare where viewers drop off with what happens after the click. An early drop suggests testing the opening, while visits without enquiries call for a closer look at the offer or destination."
+    ],
+    [
       "Can existing video be adapted for Snapchat?",
       "Often, but cropping alone may not work. We review pacing, framing, captions and the opening message, then identify whether a re-edit or new footage is needed."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate snapchat ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate snapchat ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

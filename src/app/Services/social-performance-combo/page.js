@@ -7,7 +7,7 @@ const service = {
   "category": "Social",
   "parent": null,
   "seoTitle": "Social + Performance Combo Services in Delhi NCR",
-  "description": "A coordinated programme that brings social content, paid campaigns and creative learning into the same planning and review process. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "A coordinated programme that brings social content, paid campaigns and creative learning into the same planning and review process.",
   "headline": "One creative direction.",
   "accent": "Organic and paid, connected.",
   "intro": "A coordinated programme that brings social content, paid campaigns and creative learning into the same planning and review process.",
@@ -24,19 +24,33 @@ const service = {
   "capabilities": [
     [
       "Integrated planning",
-      "Define the role of organic content and paid media against the same business priorities."
+      "Define the role of organic content and paid media against the same business priorities.",
+      "trello"
     ],
     [
       "Shared creative development",
-      "Develop core ideas with distinct adaptations for social publishing and paid placements."
+      "Develop core ideas with distinct adaptations for social publishing and paid placements.",
+      "canva"
     ],
     [
       "Campaign and publishing coordination",
-      "Align calendars, approvals and offer changes so each channel reflects the current plan."
+      "Align calendars, approvals and offer changes so each channel reflects the current plan.",
+      "meta"
     ],
     [
       "Combined learning",
-      "Review community response, campaign signals and lead quality without merging incompatible metrics."
+      "Review community response, campaign signals and lead quality without merging incompatible metrics.",
+      "googleanalytics"
+    ],
+    [
+      "Organic creative testing",
+      "Identify posts that prompt useful comments or saves and adapt the strongest ideas into paid creative variations.",
+      "instagram"
+    ],
+    [
+      "Lead quality feedback",
+      "Compare campaign enquiries with sales feedback and use common objections to plan the next posts and ads.",
+      "hubspot"
     ]
   ],
   "tools": [
@@ -80,19 +94,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Audit both workstreams and business priorities."
+      "Which organic posts already attract the audience you want to reach with ads? We review organic content and paid campaigns together to see which messages already draw a response."
     ],
     [
       "Shape",
-      "Create a shared brief with distinct channel objectives."
+      "What should paid promotion achieve beyond organic distribution? We build a shared creative brief with separate objectives for social publishing and paid acquisition."
     ],
     [
       "Create",
-      "Coordinate production, publishing and campaign launch."
+      "How will post approvals fit the paid campaign launch date? We coordinate the publishing calendar, ad variants and campaign launch dates."
     ],
     [
       "Review & deliver",
-      "Review the evidence and plan the next cycle."
+      "Which messages earned both engagement and qualified responses? We compare organic engagement with paid results before deciding which ideas to repeat."
     ]
   ],
   "reasons": [
@@ -111,6 +125,14 @@ const service = {
   ],
   "faqs": [
     [
+      "Which organic posts are worth adapting into ads?",
+      "Look for posts that prompted product questions, saves or enquiries from likely buyers. Give the paid version a specific offer, destination and action so you can evaluate its commercial result."
+    ],
+    [
+      "How do we avoid counting the same sale twice?",
+      "Use consistent campaign tags and reconcile reported purchases against order records. Keep platform-attributed conversions separate from the total number of completed orders."
+    ],
+    [
       "Is the same content used for organic posts and advertisements?",
       "Sometimes a shared idea works, but the opening, format, offer and call to action often need different treatments. We plan those adaptations rather than simply boosting every post."
     ],
@@ -124,7 +146,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate social + performance combo projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate social + performance combo projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [

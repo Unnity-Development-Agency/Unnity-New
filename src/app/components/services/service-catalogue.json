@@ -73,7 +73,7 @@
   },
   {
     "slug": "linkedin-ads",
-    "name": "Linkedin Ads",
+    "name": "LinkedIn Ads",
     "href": "/Services/linkedin-ads",
     "category": "Performance Marketing",
     "parent": null,
@@ -225,24 +225,6 @@
     "keywords": "Next.js React Node.js Shopify WordPress Figma Experience and frontend Backend and integrations Commerce and content platforms Launch, migration and care"
   },
   {
-    "slug": "web-application-development",
-    "name": "Web Application Development",
-    "href": "/Services/web-application-development",
-    "category": "Web & Apps",
-    "parent": null,
-    "summary": "Custom web applications, dashboards and customer portals designed around the roles, data and decisions that make your business work.",
-    "keywords": "Next.js TypeScript Node.js PostgreSQL Docker Product and workflow mapping Application interfaces Data and business logic Integrations and release planning"
-  },
-  {
-    "slug": "managed-it-services",
-    "name": "Managed IT Services",
-    "href": "/Services/managed-it-services",
-    "category": "Web & Apps",
-    "parent": null,
-    "summary": "Scoped maintenance, monitoring and operational support for the websites and application infrastructure your business depends on.",
-    "keywords": "Docker Git Node.js PostgreSQL Environment assessment Maintenance planning Monitoring and backups Support and handover"
-  },
-  {
     "slug": "app-development",
     "name": "App Development",
     "href": "/Services/app-development",
@@ -250,6 +232,33 @@
     "parent": null,
     "summary": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them.",
     "keywords": "React TypeScript Firebase Node.js Figma Mobile product definition Interface and interaction design Application development Backend and release integration"
+  },
+  {
+    "slug": "react-native-development",
+    "name": "React Native Development",
+    "href": "/Services/react-native-development",
+    "category": "Web & Apps",
+    "parent": "App Development",
+    "summary": "Build one React Native app for iOS and Android with shared TypeScript components, native integrations and separate store releases.",
+    "keywords": "Build one React Native app for iOS and Android with shared TypeScript components, native integrations and separate store releases."
+  },
+  {
+    "slug": "ios-development",
+    "name": "iOS Development",
+    "href": "/Services/ios-development",
+    "category": "Web & Apps",
+    "parent": "App Development",
+    "summary": "Build native iPhone and iPad apps with Swift, SwiftUI, Apple sign-in, TestFlight testing and App Store submission support.",
+    "keywords": "Build native iPhone and iPad apps with Swift, SwiftUI, Apple sign-in, TestFlight testing and App Store submission support."
+  },
+  {
+    "slug": "android-development",
+    "name": "Android Development",
+    "href": "/Services/android-development",
+    "category": "Web & Apps",
+    "parent": "App Development",
+    "summary": "Build native Android apps with Kotlin and Jetpack Compose, offline storage, device testing and Google Play release support.",
+    "keywords": "Build native Android apps with Kotlin and Jetpack Compose, offline storage, device testing and Google Play release support."
   },
   {
     "slug": "ui-ux-design",

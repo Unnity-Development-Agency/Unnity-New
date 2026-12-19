@@ -8,7 +8,7 @@ import "./solution-previews.css";
 const interval = 3000;
 const number = value => String(value).padStart(2, "0");
 
-export default function SolutionShowcase({ items, intro }) {
+export default function SolutionShowcase({ name, items, intro }) {
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -42,12 +42,7 @@ export default function SolutionShowcase({ items, intro }) {
   useEffect(() => {
     if (!running) return;
     const timer = setTimeout(() => setActive((active + 1) % items.length), interval);
-    const reel = stage.current.querySelector(".is-current video");
-    reel?.play().catch(() => {});
-    return () => {
-      clearTimeout(timer);
-      reel?.pause();
-    };
+    return () => clearTimeout(timer);
   }, [active, running, items.length]);
 
   useEffect(() => {
@@ -98,7 +93,7 @@ export default function SolutionShowcase({ items, intro }) {
     <div className="svc-container">
       <header className="svc-section-top">
         <p className="svc-eyebrow">Our solutions</p>
-        <h2 id="solutions-heading">What We Can Create</h2>
+        <h2 id="solutions-heading">{name} project examples</h2>
         <p>{intro}</p>
       </header>
       <div ref={stage} className="solution-stage" style={{ "--duration": interval + "ms" }}>

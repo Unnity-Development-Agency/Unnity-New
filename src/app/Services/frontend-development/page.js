@@ -7,7 +7,7 @@ const service = {
   "category": "Web & Apps",
   "parent": "Website Development",
   "seoTitle": "Frontend Development Services in Delhi NCR",
-  "description": "Responsive frontend development that turns approved designs into fast, accessible and maintainable website experiences. Serving Delhi NCR with a clearly scoped project approach.",
+  "description": "Frontend development in Delhi NCR for responsive React and Next.js pages, accessible forms, reusable components and faster loading.",
   "headline": "Interfaces that feel right.",
   "accent": "On every screen.",
   "intro": "Responsive frontend development that turns approved designs into fast, accessible and maintainable website experiences.",
@@ -23,20 +23,34 @@ const service = {
   "scopeIntro": "We define the deliverables around your designs, existing codebase, content and required API connections. The proposal makes responsibilities, review stages and dependencies clear.",
   "capabilities": [
     [
-      "Responsive interfaces",
-      "Translate layouts into fluid components that preserve hierarchy and usability across screen sizes."
+      "Figma to responsive pages",
+      "Turn approved designs into React or Next.js pages that adapt to phones, tablets and desktops.",
+      "figma"
     ],
     [
-      "Component systems",
-      "Build reusable patterns with clear states so new pages can grow without visual drift."
+      "Reusable UI components",
+      "Build navigation, product cards, buttons and forms your team can reuse across pages.",
+      "react"
     ],
     [
-      "Interaction and accessibility",
-      "Implement keyboard navigation, focus states, form feedback and motion that respects user preferences."
+      "Accessible forms and menus",
+      "Make forms and menus usable by keyboard, with visible focus and clear validation messages.",
+      "html5"
     ],
     [
-      "Performance and integration",
-      "Connect APIs and content while managing loading, errors and the weight of the page."
+      "Page speed and API integration",
+      "Optimise images and scripts, connect existing APIs and show helpful loading, empty and error states.",
+      "nextjs"
+    ],
+    [
+      "Cross-browser testing",
+      "Check menus, forms and layouts across agreed browsers and devices, then fix issues with touch targets, scrolling and text wrapping.",
+      "chrome"
+    ],
+    [
+      "Interface regression tests",
+      "Add repeatable checks for important interactions such as filtering products, submitting forms and displaying validation errors.",
+      "playwright"
     ]
   ],
   "tools": [
@@ -90,19 +104,19 @@ const service = {
   "process": [
     [
       "Understand",
-      "Review designs, content and integration requirements."
+      "Which screens change when a visitor signs in or submits a form? We inspect the designs, content states and APIs your frontend needs to support."
     ],
     [
       "Shape",
-      "Define component boundaries and responsive behaviour."
+      "How should navigation and forms adapt on smaller screens? We define reusable components and how each layout adapts across screen sizes."
     ],
     [
       "Create",
-      "Implement interfaces and connected states."
+      "How does the interface recover when a request fails? We build responsive interfaces with loading, validation and recovery states."
     ],
     [
       "Review & deliver",
-      "Validate devices, accessibility and page performance."
+      "Can a keyboard user complete the same journey as a touch user? We check keyboard navigation, device layouts and page performance before handover."
     ]
   ],
   "reasons": [
@@ -121,6 +135,14 @@ const service = {
   ],
   "faqs": [
     [
+      "How do you keep image-heavy pages usable on phones?",
+      "Size images for their display area, supply responsive variants and reserve space before they load. Test on a slower connection and check when the main content becomes usable."
+    ],
+    [
+      "What should we look for when reviewing a frontend build?",
+      "Try the main task with a keyboard, on a narrow phone and after a failed form submission. Compare the experience with the approved design, including validation messages and focus order."
+    ],
+    [
       "Can you develop from our Figma designs?",
       "Yes. We review the files, responsive requirements and missing interaction states before implementation. Any gaps are resolved with your team rather than guessed in code."
     ],
@@ -134,7 +156,7 @@ const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate frontend development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Review arrangements are agreed around the project; we do not imply offices in every city."
+      "Yes. Unnity Media is based in New Delhi and can coordinate frontend development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
     ]
   ],
   "related": [
