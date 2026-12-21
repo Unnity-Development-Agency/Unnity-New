@@ -42,6 +42,7 @@ export const navigation = [
   // `mega: true` opens the services panel instead of navigating. href is used by "View all services".
   { label: "Services", href: SERVICES_BASE, mega: true },
   {
+    id: "work",
     label: "See our work",
     children: [
       {
@@ -59,6 +60,17 @@ export const navigation = [
         href: "/work/creative",
         description: "Work that makes an impression.",
       },
+    ],
+  },
+  {
+    id: "countries",
+    label: "Served Country",
+    children: [
+      { label: "United States", href: "/countries/united-states", flag: "us" },
+      { label: "Australia", href: "/countries/australia", flag: "au" },
+      { label: "Singapore", href: "/countries/singapore", flag: "sg" },
+      { label: "UAE (Dubai)", href: "/countries/united-arab-emirates", flag: "ae" },
+      { label: "United Kingdom", href: "/countries/united-kingdom", flag: "gb" },
     ],
   },
   { label: "Blog", href: "/blog" },

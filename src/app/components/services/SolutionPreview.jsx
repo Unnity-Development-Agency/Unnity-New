@@ -1,6 +1,6 @@
 import "./social-preview.css";
 import Image from "next/image";
-import { AudioLines, CalendarDays, Check, ChevronRight, LockKeyhole, Mail, Plus, Search } from "lucide-react";
+import { AudioLines, CalendarDays, Check, ChevronRight, FileText, LockKeyhole, Mail, Plus, Search, ShieldCheck, Smartphone } from "lucide-react";
 import CardLogo from "../CardLogo";
 
 function Browser({ address, children }) {
@@ -15,10 +15,22 @@ function Browser({ address, children }) {
 function Site({ shop }) {
   const project = shop ? "donmiller" : "kurjalaw";
   return (
-    <Browser address={shop ? "Donmiller" : "Kurja Law"}>
+    <Browser address={shop ? "donmiller.com" : "kurjalaw.com"}>
+      <div className="site-screen">
       <Image src={`/images/services/${project}-preview.webp`} width={1560} height={872} alt="" unoptimized />
+      </div>
     </Browser>
   );
+}
+
+function MobileApp() {
+  return <div className="mobile-app-preview">
+    <div className="app-screen app-screen-catalogue"><Image src="/images/services/app-catalogue.webp" width={324} height={720} alt="" unoptimized /></div>
+    <div className="app-screen app-screen-home"><Image src="/images/services/app-home.webp" width={324} height={720} alt="" unoptimized /></div>
+    <div className="app-screen app-screen-product"><Image src="/images/services/app-product.webp" width={325} height={721} alt="" unoptimized /></div>
+    <div className="app-preview-label"><Smartphone /><span>Discover. Choose. Checkout.</span></div>
+    <small className="app-preview-credit">App UI reference · MarketKy</small>
+  </div>;
 }
 
 function Portal() {
@@ -33,6 +45,7 @@ function Portal() {
           {["Business registration", "Address update", "Document request"].map((title, i) => (
             <div className="preview-record" key={title}>{title}<small>REF–42{8 - i}</small><i>{i ? "In review" : "Approved"}</i><ChevronRight /></div>
           ))}
+          <div className="portal-progress"><ShieldCheck /><span><b>Business registration</b><small>Submitted <ChevronRight /> Verified <ChevronRight /> Approved</small></span><Check /></div>
         </div>
       </div>
     </Browser>
@@ -41,6 +54,7 @@ function Portal() {
 
 function Assistant() {
   return (
+    <Browser address="Personal assistant / Workspace">
     <div className="demo-chat">
       <div className="assistant-head"><div className="demo-orb" /><b>Personal assistant<small>Calendar connected</small></b><AudioLines /></div>
       <span>When is my next meeting?</span>
@@ -48,8 +62,10 @@ function Assistant() {
         <CalendarDays /><div><b>Design review</b><small>Today · 3:00 – 3:30 PM</small><small>Project team · Video call</small></div>
       </div>
       <div className="assistant-actions"><span>Show agenda</span><span>Remind me in 10 min</span></div>
+      <div className="assistant-source"><FileText /><span><b>Ready for your meeting</b><small>Project brief · Notes · Shared files</small></span><Check /></div>
       <div className="demo-input">Ask a follow-up <AudioLines /></div>
     </div>
+    </Browser>
   );
 }
 
@@ -151,6 +167,7 @@ export default function SolutionPreview({ type, ...props }) {
     case "portal": return <Portal />;
     case "ai": return <Assistant />;
     case "flow": return <Workflow />;
+    case "mobile": return <MobileApp />;
     case "project": return <ProjectPreview {...props} />;
     default: return <SocialPreview type={type} />;
   }

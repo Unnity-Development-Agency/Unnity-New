@@ -859,12 +859,7 @@
   },
   "ios-development": {
     "intro": "We build native iPhone and iPad apps with Swift and SwiftUI, from the first prototype through TestFlight and App Store submission.",
-    "tools": [
-      "Swift",
-      "SwiftUI",
-      "Xcode",
-      "TestFlight"
-    ],
+    "tools": ["Swift", "SwiftUI", "Xcode", "TestFlight"],
     "points": [
       {
         "title": "Native Swift development",
@@ -898,12 +893,7 @@
   },
   "android-development": {
     "intro": "We build native Android apps for the phones, tablets and foldables your customers use, with testing and support through Google Play releases.",
-    "tools": [
-      "Kotlin",
-      "Jetpack Compose",
-      "Android SDK",
-      "Android Studio"
-    ],
+    "tools": ["Kotlin", "Jetpack Compose", "Android SDK", "Android Studio"],
     "points": [
       {
         "title": "Kotlin and Jetpack Compose",
@@ -1267,12 +1257,7 @@
   },
   "react-native-development": {
     "intro": "We share screens and business logic across iOS and Android while keeping gestures, permissions and native integrations platform-specific.",
-    "tools": [
-      "React Native",
-      "TypeScript",
-      "iOS",
-      "Android"
-    ],
+    "tools": ["React Native", "TypeScript", "iOS", "Android"],
     "points": [
       {
         "title": "Shared React Native screens",

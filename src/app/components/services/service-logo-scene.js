@@ -16,6 +16,10 @@ export async function createServiceLogos(scene, names, signal) {
         // Solid brand-color faces and darker sides keep the SVG legible
         // without transparent-face sorting or blown-out studio reflections.
         const color = path.color.clone();
+        const opacity = Number(path.userData.style.opacity ?? 1) * Number(path.userData.style.fillOpacity ?? 1);
+        // Decorative SVG highlights must not become opaque extruded shells.
+        // The underlying solid paths already form the complete brand mark.
+        if (opacity < 1) continue;
         const face = new THREE.MeshBasicMaterial({ color, toneMapped: false });
         const side = new THREE.MeshBasicMaterial({ color: color.clone().multiplyScalar(0.55), toneMapped: false });
         resources.push(face, side);

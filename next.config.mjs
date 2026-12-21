@@ -4,6 +4,7 @@ const nextConfig = {
   devIndicators: false,
   async redirects() {
     return [
+      { source: "/Services/delhi/:path*", destination: "/Services/:path*", permanent: true },
       { source: "/Services/web-application-development", destination: "/Services/website-development", permanent: true },
       { source: "/Services/managed-it-services", destination: "/Services", permanent: true },
     ];

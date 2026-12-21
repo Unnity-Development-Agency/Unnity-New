@@ -15,7 +15,7 @@ export default function Header() {
   const pathname = usePathname();
   const root = useRef(null);
   const menuButton = useRef(null);
-  const triggers = useRef({}); // "services" | "work" -> trigger button (to return focus on Escape)
+  const triggers = useRef({}); // Dropdown id -> trigger button (return focus on Escape).
   const menuIsOpen = useRef(false);
   const mobileOpenRef = useRef(false);
   const openName = useRef(null);
@@ -23,9 +23,10 @@ export default function Header() {
   const lastPointer = useRef("mouse");
   const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [menu, setMenu] = useState(null); // null | "services" | "work"
+  const [menu, setMenu] = useState(null);
 
   function closeMenus() {
+    clearTimeout(hoverTimer.current);
     menuIsOpen.current = false;
     mobileOpenRef.current = false;
     openName.current = null;
@@ -300,41 +301,43 @@ export default function Header() {
                   );
                 }
 
-                /* ---------- Small dropdown (See our work) ---------- */
+                /* ---------- Shared work and country dropdowns ---------- */
                 if (item.children) {
-                  const open = menu === "work";
+                  const menuId = item.id;
+                  const open = menu === menuId;
                   return (
                     <li
                       key={item.label}
                       className="relative"
-                      onPointerEnter={hoverIn("work")}
+                      onPointerEnter={hoverIn(menuId)}
                       onPointerLeave={hoverOut}
                     >
                       <button
                         ref={(el) => {
-                          triggers.current.work = el;
+                          triggers.current[menuId] = el;
                         }}
                         type="button"
                         aria-expanded={open}
-                        aria-controls="work-navigation"
+                        aria-controls={`${menuId}-navigation`}
                         onPointerDown={(e) => {
                           lastPointer.current = e.pointerType;
                         }}
-                        onClick={onTrigger("work")}
-                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${pathname.startsWith("/work/") ? "text-[#0f032b]" : "text-[#62586f]"}`}
+                        onClick={onTrigger(menuId)}
+                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${item.children.some(child => pathname === child.href) ? "text-[#0f032b]" : "text-[#62586f]"}`}
                       >
                         {item.label}
                         {chevron(open)}
                       </button>
                       {open && (
                         <ul
-                          id="work-navigation"
+                          id={`${menuId}-navigation`}
                           className="wind-dropdown mt-1 rounded-lg border border-[#0f032b]/[0.07] bg-[#fdfcfe] p-2 min-[1100px]:absolute min-[1100px]:left-0 min-[1100px]:top-[calc(100%+12px)] min-[1100px]:w-[262px] min-[1100px]:shadow-[0_12px_32px_rgba(15,3,43,0.07)]"
                         >
                           {item.children.map((child) => (
                             <li key={child.href}>
                               <Link
                                 href={child.href}
+                                prefetch={item.id === "countries" ? false : undefined}
                                 onClick={closeMenus}
                                 aria-current={
                                   pathname === child.href ? "page" : undefined
@@ -342,7 +345,10 @@ export default function Header() {
                                 className="group block rounded-md px-3 py-3 transition-colors hover:bg-[#0f032b]/5 focus-visible:outline-2 focus-visible:outline-[#8f74b3]"
                               >
                                 <span className="flex items-center justify-between text-[13px] font-medium text-[#0f032b]">
-                                  {child.label}
+                                  <span className="flex items-center gap-3">
+                                    {child.flag && <Image src={`/flags/${child.flag}.svg`} width={24} height={18} alt="" unoptimized className="rounded-[2px] object-cover" />}
+                                    {child.label}
+                                  </span>
                                   <span
                                     aria-hidden="true"
                                     className="text-[#91849f]"
@@ -350,9 +356,9 @@ export default function Header() {
                                     ↗
                                   </span>
                                 </span>
-                                <span className="mt-1 block text-[11px] leading-relaxed text-[#80758c]">
+                                {child.description && <span className="mt-1 block text-[11px] leading-relaxed text-[#80758c]">
                                   {child.description}
-                                </span>
+                                </span>}
                               </Link>
                             </li>
                           ))}

@@ -5,6 +5,7 @@ import CardLogo from "../CardLogo";
 import { logoTheme } from "../cardTheme";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { cityPath } from "./cities";
 import catalogue from "./service-catalogue.json";
 
 const directoryGroups = [
@@ -14,7 +15,7 @@ const directoryGroups = [
   { title: "Web & Apps", id: "web-apps", description: "Websites, applications and connected systems built around the way your business works." },
 ];
 
-export default function ServiceDirectory() {
+export default function ServiceDirectory({ city }) {
   const [category, setCategory] = useState("All services");
   const [query, setQuery] = useState("");
   const term = query.trim().toLocaleLowerCase();
@@ -28,7 +29,7 @@ export default function ServiceDirectory() {
     {directoryGroups.map(group => {
       const items = visible.filter(item => item.category === group.title);
       if (!items.length) return null;
-      return <section className="svc-directory-group" key={group.id} id={group.id} aria-labelledby={`${group.id}-heading`}><header className="svc-group-header"><h2 id={`${group.id}-heading`}>{group.title === "Web & Apps" ? "Web & App Development" : group.title}</h2><p>{group.description}</p></header><div className="svc-directory-list">{items.map(item => <Link className="svc-service-row" style={logoTheme({ service: item.slug })} key={item.slug} href={item.href}><CardLogo service={item.slug} size={28} /><span>{item.parent && <small>{item.parent} / Specialist service</small>}<h3>{item.name}</h3><p>{item.summary}</p></span><ArrowUpRight size={21} aria-hidden="true" /></Link>)}</div></section>;
+      return <section className="svc-directory-group" key={group.id} id={group.id} aria-labelledby={`${group.id}-heading`}><header className="svc-group-header"><h2 id={`${group.id}-heading`}>{group.title === "Web & Apps" ? "Web & App Development" : group.title}</h2><p>{group.description}</p></header><div className="svc-directory-list">{items.map(item => <Link className="svc-service-row" style={logoTheme({ service: item.slug })} key={item.slug} href={cityPath(city, item.slug)}><CardLogo service={item.slug} size={28} /><span>{item.parent && <small>{item.parent} / Specialist service</small>}<h3>{item.name}</h3><p>{item.summary}</p></span><ArrowUpRight size={21} aria-hidden="true" /></Link>)}</div></section>;
     })}
   </div></section>;
 }

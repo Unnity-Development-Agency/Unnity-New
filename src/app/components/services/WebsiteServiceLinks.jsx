@@ -7,12 +7,12 @@ export default function ServiceLinks({ service }) {
     <section id="capabilities" className="svc-section svc-specialisms" aria-labelledby="specialisms-title">
       <div className="svc-container">
         <header className="svc-section-top">
-          <p className="svc-eyebrow">{service.name} · Delhi NCR</p>
+          <p className="svc-eyebrow">{service.name} · {service.city || "Delhi NCR"}</p>
           <h2 id="specialisms-title">What’s included in {service.name}</h2>
         </header>
         <div className="svc-scope-grid">
           {service.capabilities.map(([name, summary, brand], index) => {
-            const subject = encodeURIComponent(`${service.name} enquiry: ${name}`);
+            const subject = encodeURIComponent(`${service.name} in ${service.city || "Delhi"} enquiry: ${name}`);
             return (
               <HoverCard key={name} brand={brand} index={index}
                 href={`mailto:sayam@unnity.in?subject=${subject}`}

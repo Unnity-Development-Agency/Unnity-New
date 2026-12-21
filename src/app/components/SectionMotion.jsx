@@ -43,6 +43,9 @@ export default function SectionMotion() {
     let mutations;
     const selector = [CARDS, CONTENT, "main h1", "main h2", "main footer h3", ".svc-faq details", ".svc-process-copy", ".svc-process-story figure", "main section"].join(", ");
     const animations = new Map();
+    // Keep animation bookkeeping out of React-owned server-rendered markup.
+    // Streamed headings can become visible before their boundary hydrates.
+    const entered = new WeakSet();
 
     function stop() {
       observer?.disconnect();
@@ -61,8 +64,8 @@ export default function SectionMotion() {
           if (!isIntersecting || !target.isConnected) return;
           observer.unobserve(target);
           // Re-entering the viewport never replays an entrance.
-          if (target.dataset.sectionEntered) return;
-          target.dataset.sectionEntered = "true";
+          if (entered.has(target)) return;
+          entered.add(target);
           const index = Array.prototype.indexOf.call(target.parentElement.children, target);
           const card = target.matches(CARDS);
           const sign = index % 2 ? 1 : -1;
@@ -88,7 +91,7 @@ export default function SectionMotion() {
       }, { threshold: 0 });
 
       function observe(element) {
-        if (registered.has(element) || element.dataset.sectionEntered) return;
+        if (registered.has(element) || entered.has(element)) return;
         if (element.matches("section") && element.querySelector("section,h1,h2")) return;
         if (element.closest("[aria-hidden=true], [hidden]")) return;
         registered.add(element);

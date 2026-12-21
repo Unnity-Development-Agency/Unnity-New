@@ -34,7 +34,7 @@ export default function TechnologyStack({ slug }) {
         <h2 id="stack-title">Technology Stack Showcase</h2>
         <p>A curated ecosystem of mobile, web, backend, cloud, design, and AI tools we use to build scalable digital products</p>
       </header>
-      <div className="stack-ribbons">
+      <div className="svc-container stack-ribbons">
         <Ribbon logos={logos.filter((_, i) => i % 2 === 0)} />
         <Ribbon logos={logos.filter((_, i) => i % 2 === 1)} />
       </div>

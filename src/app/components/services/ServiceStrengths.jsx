@@ -15,7 +15,7 @@ function subscribePhone(update) {
 const isPhone = () => matchMedia(phoneQuery).matches;
 const serverPhone = () => false;
 
-export default function ServiceStrengths({ name, slug, content }) {
+export default function ServiceStrengths({ name, slug, city, content }) {
   const { intro, points, tools } = content;
   const phone = useSyncExternalStore(subscribePhone, isPhone, serverPhone);
   const steps = useRef(null);
@@ -249,7 +249,7 @@ export default function ServiceStrengths({ name, slug, content }) {
       <div className="svc-container">
         <div className="expertise-stage">
           <header className="expertise-overview">
-            <p className="svc-eyebrow">Unnity Media · Delhi NCR</p>
+            <p className="svc-eyebrow">Unnity Media · {city || "Delhi NCR"}</p>
             <h2 id="strength-why">Why choose Unnity for <span>{name}?</span></h2>
             {!phone && <p className="expertise-summary">{intro}</p>}
             {tools && <ul className="expertise-tools" aria-label="Development tools">

@@ -1,5 +1,6 @@
 "use client";
 
+import { cityPath } from "./services/cities";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 /* ---------- Content ---------- */
@@ -337,7 +338,7 @@ function ContactItem({ icon, children }) {
 }
 
 /* ---------- Footer ---------- */
-export default function Footer() {
+export default function Footer({ city }) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
   const [time, setTime] = useState("");
@@ -430,7 +431,7 @@ export default function Footer() {
             <ul>
               {SERVICES.map((s) => (
                 <li key={s.label}>
-                  <FooterLink href={s.href}>{s.label}</FooterLink>
+                  <FooterLink href={cityPath(city, s.href.split("/").pop())}>{s.label}</FooterLink>
                 </li>
               ))}
             </ul>

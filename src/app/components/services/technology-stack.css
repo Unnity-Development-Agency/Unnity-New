@@ -32,10 +32,8 @@
 }
 .tech-stack header { padding-inline: 20px; }
 .stack-ribbons {
-  --pitch: clamp(164px, 15vw, 222px);
-  width: min(100%, 2400px);
-  margin: auto;
-  mask-image: linear-gradient(90deg, transparent, black 9% 91%, transparent);
+  --pitch: clamp(148px, 13vw, 188px);
+  mask-image: linear-gradient(90deg, transparent, black 10px, black calc(100% - 10px), transparent);
 }
 .stack-window { display: flex; overflow: clip; padding-block: 9px; }
 .stack-track, .stack-track ul {
@@ -57,15 +55,12 @@
 .stack-track li {
   width: calc(var(--pitch) - 14px);
   margin-inline: 7px;
-  background: rgb(255 255 255 / 24%);
-  border-radius: var(--svc-card-radius);
-  box-shadow: inset 0 0 0 1px rgb(100 69 136 / 5%);
   min-height: clamp(52px, 5vw, 72px);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding-inline: 12px;
+  padding-inline: 4px;
   color: #574b65;
   font-size: clamp(14px, 1.12vw, 18px);
   font-weight: 500;
