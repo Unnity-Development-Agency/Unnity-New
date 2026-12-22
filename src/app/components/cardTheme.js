@@ -1,4 +1,7 @@
 export const serviceLogos = {
+  "google-my-business-audit": "google",
+  "website-audit": "googlesearchconsole",
+  "website-maintenance": "wordpress",
   "creative-communication": "canva",
   "content-marketing": "wordpress",
   "reputation-management": "google",

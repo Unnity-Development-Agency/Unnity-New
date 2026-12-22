@@ -81,7 +81,7 @@ export default function ServiceTechnology({ service, website, logos }) {
           </div>
         ))}
       </div>
-      {website && !main && <Link className="svc-stack-link" href="/Services/website-development#service-tools">View the full web development stack <ArrowUpRight size={15} aria-hidden="true" /></Link>}
+      {website && !main && <Link className="svc-stack-link" href="/services/website-development#service-tools">View the full web development stack <ArrowUpRight size={15} aria-hidden="true" /></Link>}
     </section>
   );
 }

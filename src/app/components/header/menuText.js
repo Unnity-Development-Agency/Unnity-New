@@ -1,0 +1,42 @@
+﻿const hindi = {
+  Home: "होम", Services: "सेवाएँ", "View all": "सभी देखें", "See our work": "हमारा काम",
+  "Countries we serve": "हम कहाँ सेवाएँ देते हैं", "Served Country": "देश", Blog: "ब्लॉग",
+  Brands: "ब्रांड्स", "Contact us": "संपर्क करें", Overview: "परिचय",
+  "Performance Marketing": "परफ़ॉर्मेंस मार्केटिंग", "Web & App Development": "वेब और ऐप डेवलपमेंट",
+  Social: "सोशल मीडिया", "Strategy & Brand": "रणनीति और ब्रांड",
+  "Website Development": "वेबसाइट डेवलपमेंट", "App Development": "ऐप डेवलपमेंट",
+  "Website Audit": "वेबसाइट ऑडिट", "Website Maintenance": "वेबसाइट रखरखाव",
+  "Google My Business Audit": "Google बिज़नेस प्रोफ़ाइल ऑडिट",
+  "Brand strategy": "ब्रांड रणनीति", "Paid media": "पेड मीडिया", "Content & creative": "कंटेंट और क्रिएटिव",
+  "Creative & Communication": "क्रिएटिव और संचार", "Content Marketing": "कंटेंट मार्केटिंग",
+  "Reputation Management": "प्रतिष्ठा प्रबंधन", "Brand Consultation": "ब्रांड परामर्श",
+  "Brand Identity & Design": "ब्रांड पहचान और डिज़ाइन", "AI Generated Videos": "AI से बने वीडियो",
+  "Social Media Marketing": "सोशल मीडिया मार्केटिंग", "Influencer Marketing": "इन्फ्लुएंसर मार्केटिंग",
+  "Video Production": "वीडियो प्रोडक्शन", "Social + Performance Combo": "सोशल और परफ़ॉर्मेंस पैकेज",
+  "Website Speed & Core Web Vitals Audit": "वेबसाइट स्पीड और कोर वेब वाइटल्स की जाँच",
+  "Mobile & Responsive Website Audit": "मोबाइल और रिस्पॉन्सिव वेबसाइट की जाँच",
+  "Technical SEO & Indexing Audit": "तकनीकी SEO और इंडेक्सिंग की जाँच",
+  "Broken Links & Redirect Audit": "टूटे लिंक और रीडायरेक्ट की जाँच",
+  "Website Security & SSL Audit": "वेबसाइट सुरक्षा और SSL की जाँच",
+  "Website Forms & Conversion Audit": "फ़ॉर्म और कन्वर्ज़न की जाँच",
+  "Analytics & Conversion Tracking Audit": "एनालिटिक्स और कन्वर्ज़न ट्रैकिंग की जाँच",
+  "Website Accessibility Audit": "वेबसाइट की सुगमता की जाँच",
+  "Local SEO & Location Pages Audit": "लोकल SEO और लोकेशन पेज की जाँच",
+  "GEO & AI Search Visibility Audit": "GEO और AI सर्च में मौजूदगी की जाँच",
+  "Content & Structured Data Audit": "कंटेंट और स्ट्रक्चर्ड डेटा की जाँच",
+  "Ecommerce & Checkout Audit": "ई-कॉमर्स और चेकआउट की जाँच",
+  "Website Updates & Plugin Maintenance": "वेबसाइट अपडेट और प्लगइन रखरखाव",
+  "Website Backup & Restore Support": "वेबसाइट बैकअप और रिस्टोर",
+  "Website Bug Fixes & Technical Support": "बग सुधार और तकनीकी सहायता",
+  "Website Uptime & Error Monitoring": "अपटाइम और त्रुटियों की निगरानी",
+  "Website Security Maintenance": "वेबसाइट सुरक्षा का रखरखाव",
+  "Website Content & Product Updates": "कंटेंट और प्रोडक्ट अपडेट",
+  "Website Performance Maintenance": "वेबसाइट परफ़ॉर्मेंस का रखरखाव",
+  "Ongoing SEO & GEO Maintenance": "नियमित SEO और GEO रखरखाव",
+  "Hosting Domain & SSL Support": "होस्टिंग, डोमेन और SSL सहायता",
+};
+
+export function menuText(label, language) {
+  if (language !== "hi") return label;
+  return hindi[label] || label.replace(/ Development$/, " डेवलपमेंट").replace(/ Ads$/, " विज्ञापन");
+}

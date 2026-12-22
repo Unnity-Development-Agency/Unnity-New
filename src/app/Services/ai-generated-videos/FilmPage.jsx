@@ -14,8 +14,8 @@ import Footer from "../../components/Footer";
 import "./ai-video-hero.css";
 import "../../components/services/service-glass.css";
 
-export default function FilmPage({ city, description }) {
-  const schema = { "@context": "https://schema.org", "@type": "Service", name: "AI Video Production", description, areaServed: (city ? [city] : serviceAreas).map(name => ({ "@type": "City", name })), serviceType: ["AI ad films", "AI product videos", "Multilingual AI video production"], provider: { "@type": "Organization", name: site.name, ...(site.url ? { url: site.url } : {}) }, ...(site.url ? { url: site.url + cityPath(city, "ai-generated-videos") } : {}) };
+export default function FilmPage({ city, country, description }) {
+  const schema = { "@context": "https://schema.org", "@type": "Service", name: "AI Video Production", description, areaServed: (city ? [city] : serviceAreas).map(name => ({ "@type": "City", name })), serviceType: ["AI ad films", "AI product videos", "Multilingual AI video production"], provider: { "@type": "Organization", name: site.name, ...(site.url ? { url: site.url } : {}) }, ...(site.url ? { url: site.url + cityPath(city, "ai-generated-videos", country) } : {}) };
   return (
     <><main id="main-content" className="ai-video-page" tabIndex={-1}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
@@ -39,9 +39,9 @@ export default function FilmPage({ city, description }) {
       <AiFilmApproach />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FILM_FAQS.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }).replace(/</g, "\\u003c") }} />
       <AiFilmProcess />
-      <LocalBrief city={city} service={{ slug: "ai-generated-videos", name: "AI video production" }} />
+      <LocalBrief city={city} service={{ country, slug: "ai-generated-videos", name: "AI video production" }} />
       <AiFilmGuide />
       <AiFilmFaq />
-    </main><Footer city={city} /></>
+    </main><Footer country={country} city={city} /></>
   );
 }

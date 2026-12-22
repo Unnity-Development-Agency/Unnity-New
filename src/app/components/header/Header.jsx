@@ -5,14 +5,22 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { navigation, SERVICES_BASE } from "./navigation";
+import { navigation } from "./navigation";
 import "./header-motion.css";
+import { preferredPath } from "../services/preferences";
+import SiteTranslation from "./SiteTranslation";
+import LocationPicker, { useMarket } from "./LocationPicker";
+import { menuText } from "./menuText";
 import ServicesMenu from "./ServicesMenu";
 
 const isDesktop = () => window.matchMedia("(min-width: 1100px)").matches;
 
 export default function Header() {
   const pathname = usePathname();
+  const [directory, setDirectory] = useState(null);
+  const current = useMarket(pathname);
+  const t = label => menuText(label, current.language);
+  const directoryHref = directory?.path === pathname ? directory.href : preferredPath(current);
   const root = useRef(null);
   const menuButton = useRef(null);
   const triggers = useRef({}); // Dropdown id -> trigger button (return focus on Escape).
@@ -22,6 +30,7 @@ export default function Header() {
   const hoverTimer = useRef(0);
   const lastPointer = useRef("mouse");
   const [hidden, setHidden] = useState(false);
+  const hideHeader = hidden && !current.saved;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [menu, setMenu] = useState(null);
 
@@ -85,6 +94,7 @@ export default function Header() {
     };
     const outside = (event) => {
       if (!root.current?.contains(event.target)) {
+        clearTimeout(hoverTimer.current);
         menuIsOpen.current = false;
         mobileOpenRef.current = false;
         openName.current = null;
@@ -136,7 +146,10 @@ export default function Header() {
   const hoverOut = (event) => {
     if (event.pointerType !== "mouse" || !isDesktop()) return;
     clearTimeout(hoverTimer.current);
-    hoverTimer.current = setTimeout(() => showMenu(null), 170);
+    hoverTimer.current = setTimeout(() => {
+      if (openName.current === "services" && document.activeElement?.closest(".service-country-label")) return;
+      showMenu(null);
+    }, 320);
   };
   /* Click: a mouse click on desktop keeps the (already hover-opened) panel open;
      touch, keyboard and the mobile menu toggle it. */
@@ -181,12 +194,14 @@ export default function Header() {
       >
         Skip to content
       </a>
+      <SiteTranslation language={current.language} />
       <header
         ref={root}
         data-particle-theme={true}
-        data-hidden={hidden}
-        aria-hidden={hidden || undefined}
-        inert={hidden || undefined}
+        dir="ltr"
+        data-hidden={hideHeader}
+        aria-hidden={hideHeader || undefined}
+        inert={hideHeader || undefined}
         className="wind-header fixed inset-x-4 top-4 z-50 mx-auto max-w-[1200px] min-[1100px]:inset-x-8"
       >
         <div
@@ -218,6 +233,7 @@ export default function Header() {
               className="unnity-header-logo h-auto w-[100px]"
             />
           </Link>
+          <LocationPicker current={current} onOpen={closeMenus} />
           <button
             ref={menuButton}
             type="button"
@@ -226,29 +242,21 @@ export default function Header() {
             aria-controls="primary-navigation"
             onClick={() => {
               const next = !mobileOpen;
+              if (next) document.getElementById("primary-navigation").scrollTop = 0;
               mobileOpenRef.current = next;
               setMobileOpen(next);
               showMenu(null);
             }}
-            className="grid size-10 place-items-center rounded-md border border-[#0f032b]/10 text-[#0f032b] min-[1100px]:hidden"
+            className="menu-trigger min-[1100px]:hidden"
           >
-            <svg
-              width="19"
-              height="19"
-              viewBox="0 0 20 20"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d={mobileOpen ? "M5 5L15 15M15 5L5 15" : "M3 6H17M3 13H17"}
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-              />
-            </svg>
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
           </button>
           <nav
             id="primary-navigation"
+            dir={current.language === "ar" ? "rtl" : "ltr"}
+            data-lenis-prevent
             aria-label="Main navigation"
             className={`${mobileOpen ? "block" : "hidden"} absolute inset-x-0 top-[calc(100%+10px)] max-h-[calc(100svh-120px)] overflow-y-auto rounded-xl border border-[#0f032b]/10 bg-[#faf8fd]/95 p-3 shadow-[0_12px_32px_rgba(15,3,43,0.06)] backdrop-blur-xl min-[1100px]:static min-[1100px]:block min-[1100px]:overflow-visible min-[1100px]:border-0 min-[1100px]:bg-transparent min-[1100px]:p-0 min-[1100px]:shadow-none min-[1100px]:backdrop-blur-none`}
           >
@@ -256,30 +264,26 @@ export default function Header() {
               {navigation.map((item) => {
                 /* ---------- Services: full-width mega menu ---------- */
                 if (item.mega) {
-                  const open = menu === "services";
+                  const open = mobileOpen || menu === "services";
                   return (
                     // No `relative` here on purpose: the panel anchors to the whole header bar.
                     <li
-                      key={item.label}
+                      key={t(item.label)}
                       onPointerEnter={hoverIn("services")}
                       onPointerLeave={hoverOut}
                     >
-                      <button
-                        ref={(el) => {
-                          triggers.current.services = el;
-                        }}
-                        type="button"
-                        aria-expanded={open}
-                        aria-controls="services-mega"
-                        onPointerDown={(e) => {
-                          lastPointer.current = e.pointerType;
-                        }}
-                        onClick={onTrigger("services")}
-                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${pathname.startsWith(SERVICES_BASE) ? "text-[#0f032b]" : "text-[#62586f]"}`}
-                      >
-                        {item.label}
-                        {chevron(open)}
-                      </button>
+                      <div className="services-nav-entry">
+                        <Link href={mobileOpen ? preferredPath(current) : directoryHref} onClick={closeMenus}
+                          className={linkClass + " text-[#62586f]"}>
+                          {t(item.label)}
+                          <span className="mobile-directory-link">{t("View all")} <ArrowUpRight size={15} /></span>
+                        </Link>
+                        <button type="button" ref={el => { triggers.current.services = el; }}
+                          aria-label="Toggle services menu" aria-expanded={open} aria-controls="services-mega"
+                          onClick={() => { clearTimeout(hoverTimer.current); showMenu(open ? null : "services"); }}>
+                          {chevron(open)}
+                        </button>
+                      </div>
 
                       <div
                         id="services-mega"
@@ -293,7 +297,7 @@ export default function Header() {
                             role="group"
                             aria-label="Services"
                           >
-                            <ServicesMenu pathname={pathname} onNavigate={closeMenus} />
+                            <ServicesMenu currentMarket={current} mobile={mobileOpen} pathname={pathname} onNavigate={closeMenus} onDirectoryChange={href => setDirectory({ path: pathname, href })} />
                           </div>
                         </div>
                       </div>
@@ -307,7 +311,7 @@ export default function Header() {
                   const open = menu === menuId;
                   return (
                     <li
-                      key={item.label}
+                      key={t(item.label)}
                       className="relative"
                       onPointerEnter={hoverIn(menuId)}
                       onPointerLeave={hoverOut}
@@ -325,7 +329,7 @@ export default function Header() {
                         onClick={onTrigger(menuId)}
                         className={`${linkClass} flex w-full items-center justify-between gap-2 ${item.children.some(child => pathname === child.href) ? "text-[#0f032b]" : "text-[#62586f]"}`}
                       >
-                        {item.label}
+                        {t(mobileOpen && menuId === "countries" ? "Countries we serve" : item.label)}
                         {chevron(open)}
                       </button>
                       {open && (
@@ -347,7 +351,7 @@ export default function Header() {
                                 <span className="flex items-center justify-between text-[13px] font-medium text-[#0f032b]">
                                   <span className="flex items-center gap-3">
                                     {child.flag && <Image src={`/flags/${child.flag}.svg`} width={24} height={18} alt="" unoptimized className="rounded-[2px] object-cover" />}
-                                    {child.label}
+                                    {t(child.label)}
                                   </span>
                                   <span
                                     aria-hidden="true"
@@ -370,14 +374,14 @@ export default function Header() {
 
                 /* ---------- Plain link ---------- */
                 return (
-                  <li key={item.label} className="relative">
+                  <li key={t(item.label)} className="relative">
                     <Link
                       href={item.href}
                       onClick={closeMenus}
                       aria-current={pathname === item.href ? "page" : undefined}
                       className={`${linkClass} ${pathname === item.href ? "text-[#0f032b]" : "text-[#62586f]"}`}
                     >
-                      {item.label}
+                      {t(item.label)}
                     </Link>
                   </li>
                 );
@@ -389,7 +393,7 @@ export default function Header() {
                   aria-current={pathname === "/contact" ? "page" : undefined}
                   className="wind-item flex min-h-10 items-center justify-center gap-2 rounded-full bg-[#2a1650] px-5 py-2.5 text-[12px] font-medium text-white transition-colors duration-200 hover:bg-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]"
                 >
-                  Contact us <ArrowUpRight size={16} />
+                  {t("Contact us")} <ArrowUpRight size={16} />
                 </Link>
               </li>
             </ul>

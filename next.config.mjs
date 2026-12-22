@@ -4,9 +4,9 @@ const nextConfig = {
   devIndicators: false,
   async redirects() {
     return [
-      { source: "/Services/delhi/:path*", destination: "/Services/:path*", permanent: true },
-      { source: "/Services/web-application-development", destination: "/Services/website-development", permanent: true },
-      { source: "/Services/managed-it-services", destination: "/Services", permanent: true },
+      { source: "/services/delhi/:path*", destination: "/services/:path*", permanent: true },
+      { source: "/services/web-application-development", destination: "/services/website-development", permanent: true },
+      { source: "/services/managed-it-services", destination: "/services", permanent: true },
     ];
   },
   /* config options here */

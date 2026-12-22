@@ -1,0 +1,37 @@
+.service-presentation { --presentation-accent: #63508f; position: absolute; inset: 4% 0; border: 1px solid #d9d6df; border-radius: 2px; background: #fff; box-shadow: 0 24px 65px -25px #291b4940, 0 2px 8px #291b4910; overflow: hidden; color: #292733; }
+.presentation-chrome { height: 5.5cqw; padding: 0 2.8cqw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e6e4ea; background: #faf9fb; color: #77717f; font-size: 1.6cqw; letter-spacing: .07em; }
+.presentation-chrome > span:first-child { display: flex; gap: .7cqw; }
+.presentation-chrome i { width: .9cqw; height: .9cqw; border-radius: 50%; background: #cbc7d0; }
+.presentation-sheet { padding: 3.2cqw 4cqw; }
+.presentation-sheet header { display: flex; gap: 3cqw; align-items: center; justify-content: space-between; padding-bottom: 2.6cqw; border-bottom: 1px solid #e9e6ec; }
+.presentation-sheet header img { width: 5cqw; height: 5cqw; object-fit: contain; }
+.presentation-kicker { display: block; font-size: 1.65cqw; color: var(--presentation-accent); letter-spacing: .06em; font-weight: 500; }
+.presentation-sheet h4 { font-size: 3.1cqw; line-height: 1.2; letter-spacing: -.035em; margin: 1cqw 0 0; max-width: 70cqw; }
+.presentation-sheet p { margin: 0; font-size: 1.9cqw; line-height: 1.55; color: #716b79; }
+.presentation-focus { display: flex; align-items: flex-start; gap: 3cqw; padding: 3cqw 0; }
+.presentation-focus p { margin-top: .8cqw; }
+.presentation-index { color: var(--presentation-accent); font-size: 7cqw; line-height: 1; font-weight: 300; letter-spacing: -.06em; }
+.presentation-details > div { display: flex; align-items: flex-start; gap: 2cqw; padding: 2cqw 0; border-top: 1px solid #e9e6ec; }
+.presentation-details > div > span { color: var(--presentation-accent); font-size: 1.7cqw; padding-top: .3cqw; }
+.presentation-details > div > div { flex: 1; }
+.presentation-details b { display: block; font-size: 2cqw; font-weight: 500; margin-bottom: .6cqw; }
+.presentation-details svg { flex: none; color: var(--presentation-accent); }
+.presentation-sheet footer { display: flex; justify-content: space-between; gap: 2cqw; padding-top: 2cqw; border-top: 1px solid #e9e6ec; font-size: 1.5cqw; color: #857c8e; }
+.presentation-editorial, .presentation-profile { display: grid; grid-template-columns: 1fr 1fr; gap: 3cqw; padding: 2.5cqw 0; }
+.presentation-photo { position: relative; height: 17cqw; overflow: hidden; background: #eee; }
+.presentation-photo img { object-fit: cover; }
+.presentation-photo > span { position: absolute; bottom: 1cqw; left: 1cqw; background: #ffffffed; padding: .6cqw 1cqw; font-size: 1.5cqw; }
+.presentation-editorial p, .presentation-profile p { margin-top: .8cqw; font-size: 1.7cqw; }
+.presentation-swatches { display: flex; gap: .6cqw; margin-top: 1.5cqw; }
+.presentation-swatches i { width: 5cqw; height: 1.7cqw; background: var(--presentation-accent); }
+.presentation-swatches i:nth-child(2) { background: #d7c5bd; }
+.presentation-swatches i:nth-child(3) { background: #27252c; }
+.presentation-map { position: relative; min-height: 17cqw; background: repeating-linear-gradient(30deg, transparent 0 4cqw, #fff 4cqw 4.8cqw), repeating-linear-gradient(110deg,#e5eee9 0 5cqw,#fff 5cqw 5.8cqw); overflow: hidden; }
+.solution-art .presentation-map > svg { position: absolute; width: 5cqw; height: 5cqw; top: 4cqw; left: 40%; color: var(--presentation-accent); }
+.presentation-map > span { position: absolute; bottom: 0; padding: 1cqw; background: #ffffffed; font-size: 1.4cqw; width: 100%; }
+.presentation-care .presentation-details { border-left: 2px solid var(--presentation-accent); padding-left: 2cqw; }
+.presentation-campaign .presentation-focus { background: #f1f5fa; margin: 2cqw 0; padding: 2cqw; }
+.presentation-system .presentation-details { display: grid; grid-template-columns: repeat(3,1fr); gap: 2cqw; }
+.presentation-system .presentation-details > div { display: block; }
+.presentation-system .presentation-details b { margin-top: 1cqw; }
+.presentation-system .presentation-details svg { margin-top: 1cqw; }

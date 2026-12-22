@@ -42,6 +42,7 @@ export function localIntro(city) {
 }
 
 export default function LocalBrief({ city = "Delhi", service }) {
+  if (service.country) return <section className="local-brief"><div><p>{city} / Project planning</p><h2>{service.name} for your market</h2><Link href={cityPath(city, "", service.country)}>Explore services in {city}</Link></div><div><h3>Remote collaboration</h3><p>Our New Delhi team coordinates research, delivery and reviews remotely. We agree your target audience, service area, time-zone overlap and local requirements before starting.</p><h3>Scope and delivery</h3><p>Share your current setup, business goals and relevant account or website information. We define responsibilities, milestones and measurement around the agreed work.</p></div></section>;
   const isRetail = /^(amazon|blinkit|flipkart|meesho|myntra)-ads$|^(shopify|woocommerce)-development$/.test(service.slug);
   const brief = isRetail ? retail[city] : briefs[city];
   const film = ["ai-generated-videos", "video-production", "ugc-video", "brand-generated-content"].includes(service.slug);

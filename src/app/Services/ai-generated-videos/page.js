@@ -4,8 +4,8 @@ const description = "AI video production in Delhi NCR for brand commercials, pro
 export const metadata = {
   title: "AI Video Production & Ad Films in Delhi NCR",
   description,
-  ...(site.url ? { alternates: { canonical: "/Services/ai-generated-videos" } } : {}),
-  openGraph: { title: "AI Video Production & AI Ad Films | Unnity Media", description, type: "website", ...(site.url ? { url: site.url + "/Services/ai-generated-videos" } : {}) },
+  ...(site.url ? { alternates: { canonical: "/services/ai-generated-videos" } } : {}),
+  openGraph: { title: "AI Video Production & AI Ad Films | Unnity Media", description, type: "website", ...(site.url ? { url: site.url + "/services/ai-generated-videos" } : {}) },
   twitter: { card: "summary_large_image", title: "AI Video Production & AI Ad Films", description },
 };
 

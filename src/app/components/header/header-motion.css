@@ -33,9 +33,11 @@
   color: #f7f4fb;
   border-color: #ffffff30;
 }
+.wind-header[data-particle-theme="true"] .services-nav-entry > :is(a, button),
 .wind-header[data-particle-theme="true"] nav > ul > li > :is(a, button) {
   color: #e4ddec;
 }
+.wind-header[data-particle-theme="true"] .services-nav-entry > :is(a, button):hover,
 .wind-header[data-particle-theme="true"] nav > ul > li > :is(a, button):hover,
 .wind-header[data-particle-theme="true"] nav > ul > li > [aria-current="page"] {
   color: #fff;
@@ -66,7 +68,7 @@
   .wind-header[data-particle-theme="true"] {
     top: 16px;
   }
-  .wind-header[data-particle-theme="true"] nav {
+  .wind-header[data-particle-theme="true"] #primary-navigation {
     background: #170c37;
     border-color: #ffffff26;
     box-shadow: 0 12px 28px #170c3726;
@@ -438,5 +440,44 @@
   .mega-col {
     opacity: 1;
     transform: none;
+  }
+}
+
+.wind-header .wind-surface > :is(.market-trigger,.menu-trigger) {
+  border:0;
+  border-radius:0;
+  background:none;
+  box-shadow:none;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+@media (max-width:1099px) {
+  .wind-header .menu-trigger {
+    display:grid;
+    place-content:center;
+    gap:4px;
+    width:44px;
+    height:44px;
+    flex:none;
+  }
+  .menu-trigger span {
+    width:22px;
+    height:2px;
+    background:currentColor;
+    transform-origin:center;
+  }
+  .menu-trigger[aria-expanded=true] span:first-child { transform:translateY(6px) rotate(45deg); }
+  .menu-trigger[aria-expanded=true] span:nth-child(2) { opacity:0; transform:scaleX(0); }
+  .menu-trigger[aria-expanded=true] span:last-child { transform:translateY(-6px) rotate(-45deg); }
+}
+@media (max-width:1099px) and (prefers-reduced-motion:no-preference) {
+  .menu-trigger span { transition:transform 260ms cubic-bezier(.2,.8,.25,1), opacity 160ms; }
+  #primary-navigation {
+    transition:opacity 180ms ease, transform 220ms ease, display 220ms allow-discrete;
+    transform-origin:top;
+  }
+  #primary-navigation.hidden { opacity:0; transform:translateY(-7px); pointer-events:none; }
+  @starting-style {
+    #primary-navigation.block { opacity:0; transform:translateY(-7px); }
   }
 }

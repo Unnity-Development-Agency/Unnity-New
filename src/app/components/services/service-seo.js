@@ -11,7 +11,7 @@ export const serviceAreas = [
 ];
 
 export function parentHref(service) {
-  return cityPath(service.city, service.parent === "App Development" ? "app-development" : "website-development");
+  return cityPath(service.city, service.parent.toLowerCase().replace(/[^a-z0-9]+/g, "-"), service.country);
 }
 
 export function serviceMetadata(service) {
@@ -19,13 +19,13 @@ export function serviceMetadata(service) {
     title: service.seoTitle,
     description: service.description,
     ...(site.url
-      ? { alternates: { canonical: cityPath(service.city, service.slug) } }
+      ? { alternates: { canonical: cityPath(service.city, service.slug, service.country) } }
       : {}),
     openGraph: {
       title: `${service.seoTitle} | ${site.name}`,
       description: service.description,
       type: "website",
-      ...(site.url ? { url: `${site.url}${cityPath(service.city, service.slug)}` } : {}),
+      ...(site.url ? { url: `${site.url}${cityPath(service.city, service.slug, service.country)}` } : {}),
     },
     twitter: {
       card: "summary_large_image",
@@ -52,13 +52,13 @@ export function serviceSchema(service) {
             itemOffered: { "@type": "Service", name, description },
           })),
         },
-        areaServed: (service.city ? [service.city] : serviceAreas).map((name) => ({ "@type": "City", name })),
+        areaServed: (service.city ? [service.city] : serviceAreas).map((name) => ({ "@type": service.country ? "AdministrativeArea" : "City", name, ...(service.countryName ? { containedInPlace: { "@type": "Country", name: service.countryName } } : {}) })),
         provider: {
           "@type": "Organization",
           name: site.name,
           ...(site.url ? { url: site.url } : {}),
         },
-        ...(site.url ? { url: `${site.url}${cityPath(service.city, service.slug)}` } : {}),
+        ...(site.url ? { url: `${site.url}${cityPath(service.city, service.slug, service.country)}` } : {}),
       },
       ...(site.url
         ? [
@@ -75,7 +75,7 @@ export function serviceSchema(service) {
                   "@type": "ListItem",
                   position: 2,
                   name: "Services in " + (service.city || "Delhi"),
-                  item: `${site.url}${cityPath(service.city)}`,
+                  item: `${site.url}${cityPath(service.city, "", service.country)}`,
                 },
                 ...(service.parent
                   ? [
@@ -91,7 +91,7 @@ export function serviceSchema(service) {
                   "@type": "ListItem",
                   position: service.parent ? 4 : 3,
                   name: service.name,
-                  item: `${site.url}${cityPath(service.city, service.slug)}`,
+                  item: `${site.url}${cityPath(service.city, service.slug, service.country)}`,
                 },
               ],
             },

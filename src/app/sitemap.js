@@ -1,4 +1,5 @@
 ﻿import { site } from "./site";
+import countries from "./components/services/countries.json";
 import { cities, cityPath } from "./components/services/cities";
 import catalogue from "./components/services/service-catalogue.json";
 
@@ -7,5 +8,6 @@ export default function sitemap() {
   const paths = cities.flatMap(city => [
     cityPath(city), ...catalogue.map(({ slug }) => cityPath(city, slug)),
   ]);
-  return ["/", ...paths].map(path => ({ url: site.url + path }));
+  const international = countries.flatMap(country => country.cities.flatMap(city => [cityPath(city, "", country.slug), ...catalogue.map(({ slug }) => cityPath(city, slug, country.slug))]));
+  return ["/", ...paths, ...international].map(path => ({ url: site.url + path }));
 }

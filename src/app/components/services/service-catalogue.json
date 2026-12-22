@@ -2,7 +2,7 @@
   {
     "slug": "creative-communication",
     "name": "Creative & Communication",
-    "href": "/Services/creative-communication",
+    "href": "/services/creative-communication",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "Campaign ideas, graphic design and brand communication that make one clear thought work across every customer touchpoint.",
@@ -11,7 +11,7 @@
   {
     "slug": "content-marketing",
     "name": "Content Marketing",
-    "href": "/Services/content-marketing",
+    "href": "/services/content-marketing",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "Editorial strategy, useful articles and channel-ready content that answer customer questions and support the journey from discovery to enquiry.",
@@ -20,7 +20,7 @@
   {
     "slug": "reputation-management",
     "name": "Reputation Management",
-    "href": "/Services/reputation-management",
+    "href": "/services/reputation-management",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "A structured approach to reviews, public feedback and brand conversations, with response guidance and escalation routes your team can use.",
@@ -29,7 +29,7 @@
   {
     "slug": "brand-consultation",
     "name": "Brand Consultation",
-    "href": "/Services/brand-consultation",
+    "href": "/services/brand-consultation",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "Brand strategy workshops and practical recommendations that clarify who you serve, what makes your offer relevant and how to communicate it.",
@@ -38,7 +38,7 @@
   {
     "slug": "brand-identity-design",
     "name": "Brand Identity & Design",
-    "href": "/Services/brand-identity-design",
+    "href": "/services/brand-identity-design",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "Logo design, visual language and brand guidelines that turn a clear positioning into an identity people can recognise across channels.",
@@ -47,7 +47,7 @@
   {
     "slug": "ai-generated-videos",
     "name": "AI Generated Videos",
-    "href": "/Services/ai-generated-videos",
+    "href": "/services/ai-generated-videos",
     "category": "Strategy & Brand",
     "parent": null,
     "summary": "AI ad films, product videos and brand stories, written and directed through script, edit, sound and colour.",
@@ -56,7 +56,7 @@
   {
     "slug": "google-ads",
     "name": "Google Ads",
-    "href": "/Services/google-ads",
+    "href": "/services/google-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business.",
@@ -65,7 +65,7 @@
   {
     "slug": "meta-ads",
     "name": "Meta Ads",
-    "href": "/Services/meta-ads",
+    "href": "/services/meta-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan.",
@@ -74,7 +74,7 @@
   {
     "slug": "linkedin-ads",
     "name": "LinkedIn Ads",
-    "href": "/Services/linkedin-ads",
+    "href": "/services/linkedin-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "B2B campaign strategy and professional audience planning that connect your expertise to the decision makers most relevant to your offer.",
@@ -83,7 +83,7 @@
   {
     "slug": "amazon-ads",
     "name": "Amazon Ads",
-    "href": "/Services/amazon-ads",
+    "href": "/services/amazon-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Amazon advertising strategy that connects product readiness, search intent and campaign organisation around your catalogue.",
@@ -92,7 +92,7 @@
   {
     "slug": "flipkart-ads",
     "name": "Flipkart Ads",
-    "href": "/Services/flipkart-ads",
+    "href": "/services/flipkart-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Flipkart campaign planning and catalogue-led advertising that connect product selection, retail moments and spend review.",
@@ -101,7 +101,7 @@
   {
     "slug": "blinkit-ads",
     "name": "Blinkit Ads",
-    "href": "/Services/blinkit-ads",
+    "href": "/services/blinkit-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Quick-commerce campaign planning that considers local availability, product relevance and the realities of your Blinkit catalogue.",
@@ -110,7 +110,7 @@
   {
     "slug": "myntra-ads",
     "name": "Myntra Ads",
-    "href": "/Services/myntra-ads",
+    "href": "/services/myntra-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Fashion marketplace advertising that connects collection priorities, product presentation and seasonal discovery on Myntra.",
@@ -119,7 +119,7 @@
   {
     "slug": "meesho-ads",
     "name": "Meesho Ads",
-    "href": "/Services/meesho-ads",
+    "href": "/services/meesho-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Meesho advertising planning that puts catalogue clarity, product selection and practical budget review at the centre of the work.",
@@ -128,7 +128,7 @@
   {
     "slug": "chatgpt-ads",
     "name": "ChatGPT Ads",
-    "href": "/Services/chatgpt-ads",
+    "href": "/services/chatgpt-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "ChatGPT advertising readiness, campaign planning and measurement support for eligible accounts, grounded in your offer and the platform options available to you.",
@@ -137,7 +137,7 @@
   {
     "slug": "snapchat-ads",
     "name": "Snapchat Ads",
-    "href": "/Services/snapchat-ads",
+    "href": "/services/snapchat-ads",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Snapchat campaign strategy and vertical creative that communicate a clear idea quickly and connect attention to a relevant next step.",
@@ -146,7 +146,7 @@
   {
     "slug": "seo-optimization",
     "name": "SEO Optimization",
-    "href": "/Services/seo-optimization",
+    "href": "/services/seo-optimization",
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Technical SEO, content structure and search-focused improvements that help the right people discover and understand your business.",
@@ -155,7 +155,7 @@
   {
     "slug": "social-media-marketing",
     "name": "Social Media Marketing",
-    "href": "/Services/social-media-marketing",
+    "href": "/services/social-media-marketing",
     "category": "Social",
     "parent": null,
     "summary": "Social strategy, content creation and community planning that make your brand’s presence useful, recognisable and connected to business goals.",
@@ -164,7 +164,7 @@
   {
     "slug": "influencer-marketing",
     "name": "Influencer Marketing",
-    "href": "/Services/influencer-marketing",
+    "href": "/services/influencer-marketing",
     "category": "Social",
     "parent": null,
     "summary": "Creator research, campaign briefs and collaboration management that connect your brand with relevant voices and clearly defined deliverables.",
@@ -173,7 +173,7 @@
   {
     "slug": "ugc-video",
     "name": "UGC Video",
-    "href": "/Services/ugc-video",
+    "href": "/services/ugc-video",
     "category": "Social",
     "parent": null,
     "summary": "Creator-style product videos with considered scripts, real demonstrations and edits designed for the channels where your audience watches.",
@@ -182,7 +182,7 @@
   {
     "slug": "vox-pop-videos",
     "name": "Vox Pop Videos",
-    "href": "/Services/vox-pop-videos",
+    "href": "/services/vox-pop-videos",
     "category": "Social",
     "parent": null,
     "summary": "Interview-led street and event videos that capture relevant public perspectives with a clear editorial direction, consent and thoughtful editing.",
@@ -191,7 +191,7 @@
   {
     "slug": "brand-generated-content",
     "name": "BGC (Brand Generated Content)",
-    "href": "/Services/brand-generated-content",
+    "href": "/services/brand-generated-content",
     "category": "Social",
     "parent": null,
     "summary": "Brand-owned content that brings your products, expertise and people into a coherent visual and editorial system.",
@@ -200,7 +200,7 @@
   {
     "slug": "social-performance-combo",
     "name": "Social + Performance Combo",
-    "href": "/Services/social-performance-combo",
+    "href": "/services/social-performance-combo",
     "category": "Social",
     "parent": null,
     "summary": "A coordinated programme that brings social content, paid campaigns and creative learning into the same planning and review process.",
@@ -209,7 +209,7 @@
   {
     "slug": "video-production",
     "name": "Video Production",
-    "href": "/Services/video-production",
+    "href": "/services/video-production",
     "category": "Social",
     "parent": null,
     "summary": "Brand films, product explainers and social videos shaped through scripting, production planning, editing, sound and delivery.",
@@ -218,7 +218,7 @@
   {
     "slug": "website-development",
     "name": "Website Development",
-    "href": "/Services/website-development",
+    "href": "/services/website-development",
     "category": "Web & Apps",
     "parent": null,
     "summary": "Website design and development that connect a clear customer journey with the content, commerce and systems your team needs behind it.",
@@ -227,7 +227,7 @@
   {
     "slug": "app-development",
     "name": "App Development",
-    "href": "/Services/app-development",
+    "href": "/services/app-development",
     "category": "Web & Apps",
     "parent": null,
     "summary": "iOS and Android application planning and development that connect useful features, intuitive journeys and the systems behind them.",
@@ -236,7 +236,7 @@
   {
     "slug": "react-native-development",
     "name": "React Native Development",
-    "href": "/Services/react-native-development",
+    "href": "/services/react-native-development",
     "category": "Web & Apps",
     "parent": "App Development",
     "summary": "Build one React Native app for iOS and Android with shared TypeScript components, native integrations and separate store releases.",
@@ -245,7 +245,7 @@
   {
     "slug": "ios-development",
     "name": "iOS Development",
-    "href": "/Services/ios-development",
+    "href": "/services/ios-development",
     "category": "Web & Apps",
     "parent": "App Development",
     "summary": "Build native iPhone and iPad apps with Swift, SwiftUI, Apple sign-in, TestFlight testing and App Store submission support.",
@@ -254,7 +254,7 @@
   {
     "slug": "android-development",
     "name": "Android Development",
-    "href": "/Services/android-development",
+    "href": "/services/android-development",
     "category": "Web & Apps",
     "parent": "App Development",
     "summary": "Build native Android apps with Kotlin and Jetpack Compose, offline storage, device testing and Google Play release support.",
@@ -263,16 +263,16 @@
   {
     "slug": "ui-ux-design",
     "name": "UI/UX Design",
-    "href": "/Services/ui-ux-design",
+    "href": "/services/ui-ux-design",
     "category": "Web & Apps",
-    "parent": null,
+    "parent": "Website Development",
     "summary": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language.",
     "keywords": "Figma React TypeScript Experience audit Information architecture Interface design Prototypes and handover"
   },
   {
     "slug": "frontend-development",
     "name": "Frontend Development",
-    "href": "/Services/frontend-development",
+    "href": "/services/frontend-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Responsive frontend development that turns approved designs into fast, accessible and maintainable website experiences.",
@@ -281,7 +281,7 @@
   {
     "slug": "backend-development",
     "name": "Backend Development",
-    "href": "/Services/backend-development",
+    "href": "/services/backend-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Backend services, databases and business logic that connect your interface to the information and workflows it needs.",
@@ -290,7 +290,7 @@
   {
     "slug": "authentication-api-development",
     "name": "Authentication & API Development",
-    "href": "/Services/authentication-api-development",
+    "href": "/services/authentication-api-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Authentication, authorisation and API integrations designed around your users, data boundaries and connected business systems.",
@@ -299,7 +299,7 @@
   {
     "slug": "threejs-development",
     "name": "Three.js 3D Development",
-    "href": "/Services/threejs-development",
+    "href": "/services/threejs-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Interactive 3D websites and product demonstrations built with Three.js, with purposeful motion, usable controls and practical performance limits.",
@@ -308,7 +308,7 @@
   {
     "slug": "shopify-development",
     "name": "Shopify Development",
-    "href": "/Services/shopify-development",
+    "href": "/services/shopify-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Shopify storefronts, custom theme development and integrations that connect brand expression with product discovery and everyday store operations.",
@@ -317,7 +317,7 @@
   {
     "slug": "woocommerce-development",
     "name": "WooCommerce Development",
-    "href": "/Services/woocommerce-development",
+    "href": "/services/woocommerce-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "WooCommerce development that brings product content, purchase journeys and operational integrations into a maintainable WordPress setup.",
@@ -326,7 +326,7 @@
   {
     "slug": "wix-development",
     "name": "Wix Development",
-    "href": "/Services/wix-development",
+    "href": "/services/wix-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Wix website design and development that connect clear page structure, responsive layouts and the business features your team needs to maintain.",
@@ -335,7 +335,7 @@
   {
     "slug": "ai-chatbot-development",
     "name": "AI Chatbot Development",
-    "href": "/Services/ai-chatbot-development",
+    "href": "/services/ai-chatbot-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "AI-assisted website conversations built around approved knowledge, defined tasks and responsible handover to your team.",
@@ -344,10 +344,280 @@
   {
     "slug": "ai-powered-website-development",
     "name": "AI-Powered Website Development",
-    "href": "/Services/ai-powered-website-development",
+    "href": "/services/ai-powered-website-development",
     "category": "Web & Apps",
     "parent": "Website Development",
     "summary": "Websites with intelligent search, recommendations, personalisation and connected AI workflows, designed around specific user needs and measurable utility.",
     "keywords": "OpenAI API Next.js Python PostgreSQL Node.js Intelligent search and recommendations Personalised interfaces Assisted content and interactions Smart dashboards and workflows"
+  },
+  {
+    "slug": "google-my-business-audit",
+    "name": "Google My Business Audit",
+    "href": "/services/google-my-business-audit",
+    "category": "Performance Marketing",
+    "parent": null,
+    "summary": "Explore google my business audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "keywords": "Google My Business Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "gmb-suspension-recovery",
+    "name": "GMB Suspension Recovery",
+    "href": "/services/gmb-suspension-recovery",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Review suspension notices, business evidence and profile details to prepare a reinstatement request.",
+    "keywords": "GMB Suspension Recovery Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "gmb-account-restriction-fix",
+    "name": "GMB Account Restriction Fix",
+    "href": "/services/gmb-account-restriction-fix",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Review account access, affected profiles and restriction notices to plan the appropriate support request.",
+    "keywords": "GMB Account Restriction Fix Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "gmb-verification-fix",
+    "name": "GMB Verification Fix",
+    "href": "/services/gmb-verification-fix",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Review verification status, business details and evidence requirements for the verification options offered to your profile.",
+    "keywords": "GMB Verification Fix Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "gmb-listing-not-showing",
+    "name": "GMB Listing Not Showing",
+    "href": "/services/gmb-listing-not-showing",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Check profile status, business information and search visibility to identify discoverability issues.",
+    "keywords": "GMB Listing Not Showing Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "duplicate-listing-ownership-fix",
+    "name": "Duplicate Listing & Ownership Fix",
+    "href": "/services/duplicate-listing-ownership-fix",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Review duplicate profiles and ownership access to plan a supported ownership or duplicate resolution request.",
+    "keywords": "Duplicate Listing & Ownership Fix Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "gmb-rejected-updates-fix",
+    "name": "GMB Rejected Updates Fix",
+    "href": "/services/gmb-rejected-updates-fix",
+    "category": "Performance Marketing",
+    "parent": "Google My Business Audit",
+    "summary": "Review rejected name, address, category and other edits against supporting business information.",
+    "keywords": "GMB Rejected Updates Fix Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-audit",
+    "name": "Website Audit",
+    "href": "/services/website-audit",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Explore website audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "keywords": "Website Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-speed-core-web-vitals-audit",
+    "name": "Website Speed & Core Web Vitals Audit",
+    "href": "/services/website-speed-core-web-vitals-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Identify slow pages, oversized images, rendering delays and layout shifts across key customer journeys.",
+    "keywords": "Website Speed & Core Web Vitals Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "mobile-responsive-website-audit",
+    "name": "Mobile & Responsive Website Audit",
+    "href": "/services/mobile-responsive-website-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review mobile navigation, overflowing layouts, touch targets and device-specific usability issues.",
+    "keywords": "Mobile & Responsive Website Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "technical-seo-indexing-audit",
+    "name": "Technical SEO & Indexing Audit",
+    "href": "/services/technical-seo-indexing-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review crawlability, robots directives, sitemaps, canonicals and indexing signals for important pages.",
+    "keywords": "Technical SEO & Indexing Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "broken-links-redirect-audit",
+    "name": "Broken Links & Redirect Audit",
+    "href": "/services/broken-links-redirect-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Find broken internal links, missing pages, redirect chains and migration URL gaps.",
+    "keywords": "Broken Links & Redirect Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-security-ssl-audit",
+    "name": "Website Security & SSL Audit",
+    "href": "/services/website-security-ssl-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review certificate validity, access controls, software updates and secure configuration.",
+    "keywords": "Website Security & SSL Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-forms-conversion-audit",
+    "name": "Website Forms & Conversion Audit",
+    "href": "/services/website-forms-conversion-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Check contact forms, validation, confirmation messages and enquiry delivery from submission to inbox.",
+    "keywords": "Website Forms & Conversion Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "analytics-conversion-tracking-audit",
+    "name": "Analytics & Conversion Tracking Audit",
+    "href": "/services/analytics-conversion-tracking-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Check analytics events, consent handling and duplicate or missing conversion measurements.",
+    "keywords": "Analytics & Conversion Tracking Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-accessibility-audit",
+    "name": "Website Accessibility Audit",
+    "href": "/services/website-accessibility-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review keyboard navigation, labels, contrast, focus visibility and accessible page structure.",
+    "keywords": "Website Accessibility Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "local-seo-location-pages-audit",
+    "name": "Local SEO & Location Pages Audit",
+    "href": "/services/local-seo-location-pages-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review genuine service-area coverage, business details and location page usefulness across Delhi NCR.",
+    "keywords": "Local SEO & Location Pages Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "geo-ai-search-visibility-audit",
+    "name": "GEO & AI Search Visibility Audit",
+    "href": "/services/geo-ai-search-visibility-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review answer clarity, entity consistency, source attribution and structured content for generative engine discovery.",
+    "keywords": "GEO & AI Search Visibility Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "content-structured-data-audit",
+    "name": "Content & Structured Data Audit",
+    "href": "/services/content-structured-data-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Check missing metadata, duplicate content, heading structure and structured data consistency.",
+    "keywords": "Content & Structured Data Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "ecommerce-checkout-audit",
+    "name": "Ecommerce & Checkout Audit",
+    "href": "/services/ecommerce-checkout-audit",
+    "category": "Web & Apps",
+    "parent": "Website Audit",
+    "summary": "Review product discovery, cart behaviour, payment handoffs and order confirmation journeys.",
+    "keywords": "Ecommerce & Checkout Audit Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-maintenance",
+    "name": "Website Maintenance",
+    "href": "/services/website-maintenance",
+    "category": "Web & Apps",
+    "parent": "Website Development",
+    "summary": "Explore website maintenance services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "keywords": "Website Maintenance Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-updates-plugin-maintenance",
+    "name": "Website Updates & Plugin Maintenance",
+    "href": "/services/website-updates-plugin-maintenance",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Plan compatible CMS, theme and plugin updates with staging checks and rollback preparation.",
+    "keywords": "Website Updates & Plugin Maintenance Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-backup-restore-support",
+    "name": "Website Backup & Restore Support",
+    "href": "/services/website-backup-restore-support",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Set backup scope, retention and restoration checks for website files and content.",
+    "keywords": "Website Backup & Restore Support Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-bug-fixes-technical-support",
+    "name": "Website Bug Fixes & Technical Support",
+    "href": "/services/website-bug-fixes-technical-support",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Reproduce layout, navigation and functional defects and verify scoped fixes.",
+    "keywords": "Website Bug Fixes & Technical Support Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-uptime-error-monitoring",
+    "name": "Website Uptime & Error Monitoring",
+    "href": "/services/website-uptime-error-monitoring",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Configure availability checks and review application errors with agreed escalation coverage.",
+    "keywords": "Website Uptime & Error Monitoring Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-security-maintenance",
+    "name": "Website Security Maintenance",
+    "href": "/services/website-security-maintenance",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Maintain access permissions, security updates and configuration reviews.",
+    "keywords": "Website Security Maintenance Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-content-product-updates",
+    "name": "Website Content & Product Updates",
+    "href": "/services/website-content-product-updates",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Maintain service copy, product details, images and internal links as business information changes.",
+    "keywords": "Website Content & Product Updates Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "website-performance-maintenance",
+    "name": "Website Performance Maintenance",
+    "href": "/services/website-performance-maintenance",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Review loading performance and address regressions introduced by content or software changes.",
+    "keywords": "Website Performance Maintenance Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "ongoing-seo-geo-maintenance",
+    "name": "Ongoing SEO & GEO Maintenance",
+    "href": "/services/ongoing-seo-geo-maintenance",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Review metadata, indexing, structured content and useful answers as services and search needs evolve.",
+    "keywords": "Ongoing SEO & GEO Maintenance Delhi NCR Noida Gurugram"
+  },
+  {
+    "slug": "hosting-domain-ssl-support",
+    "name": "Hosting Domain & SSL Support",
+    "href": "/services/hosting-domain-ssl-support",
+    "category": "Web & Apps",
+    "parent": "Website Maintenance",
+    "summary": "Coordinate hosting settings, domain renewals, DNS changes and certificate maintenance.",
+    "keywords": "Hosting Domain & SSL Support Delhi NCR Noida Gurugram"
   }
 ]

@@ -65,7 +65,7 @@ export default function NotFound() {
         <p>The link may have moved, or this page isn’t ready yet.<br />Let’s get you somewhere useful.</p>
         <div className="not-found-actions">
           <Link href="/" className="primary-cta"><ArrowLeft size={17} aria-hidden="true" />Back to home</Link>
-          <Link href="/Services" className="not-found-services">Explore our services<ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link href="/services" className="not-found-services">Explore our services<ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
       </div>
       <span className="not-found-signature">Good ideas travel far. Let’s find yours.</span>

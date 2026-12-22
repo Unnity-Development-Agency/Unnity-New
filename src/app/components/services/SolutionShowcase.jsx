@@ -5,7 +5,7 @@ import { ArrowUpRight, Check, ChevronDown, Layers, Pause, Play } from "lucide-re
 import "./solution-showcase.css";
 import "./solution-previews.css";
 
-const interval = 3000;
+const interval = 6500;
 const number = value => String(value).padStart(2, "0");
 
 export default function SolutionShowcase({ name, items, intro }) {
@@ -93,7 +93,7 @@ export default function SolutionShowcase({ name, items, intro }) {
     <div className="svc-container">
       <header className="svc-section-top">
         <p className="svc-eyebrow">Our solutions</p>
-        <h2 id="solutions-heading">{name} project examples</h2>
+        <h2 id="solutions-heading">{name} solutions</h2>
         <p>{intro}</p>
       </header>
       <div ref={stage} className="solution-stage" style={{ "--duration": interval + "ms" }}>
@@ -138,7 +138,7 @@ export default function SolutionShowcase({ name, items, intro }) {
           onTouchEnd={finishSwipe}>
           {items.map(({ title, type, preview }, index) => (
             <div key={title} className={`solution-art visual-${type}${active === index ? " is-current" : ""}`}
-              inert={active !== index}>{preview}</div>
+              inert={active !== index}>{type === "mobile" ? preview : <div className="solution-laptop"><div className="solution-laptop-lid"><span className="solution-laptop-camera" /><div className="solution-laptop-display">{preview}</div></div><div className="solution-laptop-base"><span /></div><div className="solution-laptop-shadow" /></div>}</div>
           ))}
         </div>
       </div>

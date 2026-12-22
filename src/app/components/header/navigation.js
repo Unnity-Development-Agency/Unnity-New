@@ -3,10 +3,10 @@ import catalogue from "../services/service-catalogue.json";
 
 // Every service page lives under this base. Change it once if your route folder is named differently
 // (e.g. "/services"). Individual pages are then  <base>/<slug>.
-export const SERVICES_BASE = "/Services";
+export const SERVICES_BASE = "/services";
 
 const tags = {
-  "google-ads": "Most demanded", "meta-ads": "Most demanded",
+  "google-ads": "Trending", "meta-ads": "Trending",
   "chatgpt-ads": "New", "ai-generated-videos": "New", "vox-pop-videos": "New",
   "social-performance-combo": "Bestseller",
 };
@@ -16,9 +16,21 @@ function menuItem({ name, slug, href }) {
   const label = tags[slug];
   return {
     label: name, href, slug,
-    tag: label && { label, type: label === "New" ? "new" : "hot" },
+    tag: label && { label, type: label === "New" ? "new" : label === "Trending" ? "trending" : "hot" },
     children: children.length ? children.map(menuItem) : undefined,
   };
+}
+
+const auditHeadings = new Set(["Google My Business Audit", "Website Audit", "Website Maintenance"]);
+
+function flatMenu(services) {
+  return services.filter(item => !item.parent || auditHeadings.has(item.name)).map(item => {
+    if (auditHeadings.has(item.name)) return { ...menuItem(item), heading: true };
+    const entry = menuItem(item);
+    if (entry.children) entry.children = entry.children.filter(child => !auditHeadings.has(child.label));
+    if (!entry.children?.length) entry.children = undefined;
+    return entry;
+  });
 }
 
 export const serviceGroups = [
@@ -33,7 +45,7 @@ export const serviceGroups = [
     title: category === "Web & Apps" ? "Web & App Development" : category,
     brand,
     count: services.length,
-    items: services.filter(item => !item.parent).map(menuItem),
+    items: flatMenu(services),
   };
 });
 

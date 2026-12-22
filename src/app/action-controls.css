@@ -16,8 +16,7 @@ body
     .quote-close,
     .quote-nudge,
     .wind-header nav a,
-    .wind-header nav button,
-    .wind-surface > button
+    .wind-header nav button
   ) {
   border-radius: var(--action-radius) !important;
   background-image: linear-gradient(
@@ -61,8 +60,7 @@ body .wind-header nav > ul > li:last-child > a {
       .quote-close,
       .quote-nudge,
       .wind-header nav a,
-      .wind-header nav button,
-      .wind-surface > button
+      .wind-header nav button
     ):hover:not(:disabled) {
     background-size: 100% 100% !important;
   }
@@ -81,8 +79,7 @@ body
     .quote-close,
     .quote-nudge,
     .wind-header nav a,
-    .wind-header nav button,
-    .wind-surface > button
+    .wind-header nav button
   ):focus-visible {
   background-size: 100% 100% !important;
 }
@@ -101,8 +98,7 @@ body
       .quote-close,
       .quote-nudge,
       .wind-header nav a,
-      .wind-header nav button,
-      .wind-surface > button
+      .wind-header nav button
     ) {
     transition: none !important;
   }

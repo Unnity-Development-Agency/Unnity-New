@@ -8,12 +8,12 @@ const TAGLINE =
   "We empower brands with innovative marketing strategies to amplify growth and impact.";
 
 const SERVICES = [
-  { label: "UI/UX Design", href: "/Services/ui-ux-design" },
-  { label: "Google Ads", href: "/Services/google-ads" },
-  { label: "Meta Ads", href: "/Services/meta-ads" },
-  { label: "Website Development", href: "/Services/website-development" },
-  { label: "SEO Optimization", href: "/Services/seo-optimization" },
-  { label: "Brand Consultation", href: "/Services/brand-consultation" },
+  { label: "UI/UX Design", href: "/services/ui-ux-design" },
+  { label: "Google Ads", href: "/services/google-ads" },
+  { label: "Meta Ads", href: "/services/meta-ads" },
+  { label: "Website Development", href: "/services/website-development" },
+  { label: "SEO Optimization", href: "/services/seo-optimization" },
+  { label: "Brand Consultation", href: "/services/brand-consultation" },
 ];
 
 const LINKS = [
@@ -338,7 +338,7 @@ function ContactItem({ icon, children }) {
 }
 
 /* ---------- Footer ---------- */
-export default function Footer({ city }) {
+export default function Footer({ city, country }) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
   const [time, setTime] = useState("");
@@ -431,7 +431,7 @@ export default function Footer({ city }) {
             <ul>
               {SERVICES.map((s) => (
                 <li key={s.label}>
-                  <FooterLink href={cityPath(city, s.href.split("/").pop())}>{s.label}</FooterLink>
+                  <FooterLink href={cityPath(city, s.href.split("/").pop(), country)}>{s.label}</FooterLink>
                 </li>
               ))}
             </ul>

@@ -859,7 +859,12 @@
   },
   "ios-development": {
     "intro": "We build native iPhone and iPad apps with Swift and SwiftUI, from the first prototype through TestFlight and App Store submission.",
-    "tools": ["Swift", "SwiftUI", "Xcode", "TestFlight"],
+    "tools": [
+      "Swift",
+      "SwiftUI",
+      "Xcode",
+      "TestFlight"
+    ],
     "points": [
       {
         "title": "Native Swift development",
@@ -893,7 +898,12 @@
   },
   "android-development": {
     "intro": "We build native Android apps for the phones, tablets and foldables your customers use, with testing and support through Google Play releases.",
-    "tools": ["Kotlin", "Jetpack Compose", "Android SDK", "Android Studio"],
+    "tools": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "Android Studio"
+    ],
     "points": [
       {
         "title": "Kotlin and Jetpack Compose",
@@ -1257,7 +1267,12 @@
   },
   "react-native-development": {
     "intro": "We share screens and business logic across iOS and Android while keeping gestures, permissions and native integrations platform-specific.",
-    "tools": ["React Native", "TypeScript", "iOS", "Android"],
+    "tools": [
+      "React Native",
+      "TypeScript",
+      "iOS",
+      "Android"
+    ],
     "points": [
       {
         "title": "Shared React Native screens",
@@ -1286,6 +1301,588 @@
       {
         "title": "Release automation",
         "copy": "We use GitHub Actions for build checks and document signing and distribution separately for each store."
+      }
+    ]
+  },
+  "google-my-business-audit": {
+    "intro": "Explore google my business audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "points": [
+      {
+        "title": "GMB Suspension Recovery",
+        "copy": "Review suspension notices, business evidence and profile details to prepare a reinstatement request."
+      },
+      {
+        "title": "GMB Account Restriction Fix",
+        "copy": "Review account access, affected profiles and restriction notices to plan the appropriate support request."
+      },
+      {
+        "title": "GMB Verification Fix",
+        "copy": "Review verification status, business details and evidence requirements for the verification options offered to your profile."
+      },
+      {
+        "title": "GMB Listing Not Showing",
+        "copy": "Check profile status, business information and search visibility to identify discoverability issues."
+      },
+      {
+        "title": "Duplicate Listing & Ownership Fix",
+        "copy": "Review duplicate profiles and ownership access to plan a supported ownership or duplicate resolution request."
+      },
+      {
+        "title": "GMB Rejected Updates Fix",
+        "copy": "Review rejected name, address, category and other edits against supporting business information."
+      }
+    ]
+  },
+  "gmb-suspension-recovery": {
+    "intro": "Review suspension notices, business evidence and profile details to prepare a reinstatement request.",
+    "points": [
+      {
+        "title": "GMB Suspension Recovery",
+        "copy": "Review suspension notices, business evidence and profile details to prepare a reinstatement request."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "gmb-account-restriction-fix": {
+    "intro": "Review account access, affected profiles and restriction notices to plan the appropriate support request.",
+    "points": [
+      {
+        "title": "GMB Account Restriction Fix",
+        "copy": "Review account access, affected profiles and restriction notices to plan the appropriate support request."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "gmb-verification-fix": {
+    "intro": "Review verification status, business details and evidence requirements for the verification options offered to your profile.",
+    "points": [
+      {
+        "title": "GMB Verification Fix",
+        "copy": "Review verification status, business details and evidence requirements for the verification options offered to your profile."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "gmb-listing-not-showing": {
+    "intro": "Check profile status, business information and search visibility to identify discoverability issues.",
+    "points": [
+      {
+        "title": "GMB Listing Not Showing",
+        "copy": "Check profile status, business information and search visibility to identify discoverability issues."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "duplicate-listing-ownership-fix": {
+    "intro": "Review duplicate profiles and ownership access to plan a supported ownership or duplicate resolution request.",
+    "points": [
+      {
+        "title": "Duplicate Listing & Ownership Fix",
+        "copy": "Review duplicate profiles and ownership access to plan a supported ownership or duplicate resolution request."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "gmb-rejected-updates-fix": {
+    "intro": "Review rejected name, address, category and other edits against supporting business information.",
+    "points": [
+      {
+        "title": "GMB Rejected Updates Fix",
+        "copy": "Review rejected name, address, category and other edits against supporting business information."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-audit": {
+    "intro": "Explore website audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "points": [
+      {
+        "title": "Website Speed & Core Web Vitals Audit",
+        "copy": "Identify slow pages, oversized images, rendering delays and layout shifts across key customer journeys."
+      },
+      {
+        "title": "Mobile & Responsive Website Audit",
+        "copy": "Review mobile navigation, overflowing layouts, touch targets and device-specific usability issues."
+      },
+      {
+        "title": "Technical SEO & Indexing Audit",
+        "copy": "Review crawlability, robots directives, sitemaps, canonicals and indexing signals for important pages."
+      },
+      {
+        "title": "Broken Links & Redirect Audit",
+        "copy": "Find broken internal links, missing pages, redirect chains and migration URL gaps."
+      },
+      {
+        "title": "Website Security & SSL Audit",
+        "copy": "Review certificate validity, access controls, software updates and secure configuration."
+      },
+      {
+        "title": "Website Forms & Conversion Audit",
+        "copy": "Check contact forms, validation, confirmation messages and enquiry delivery from submission to inbox."
+      },
+      {
+        "title": "Analytics & Conversion Tracking Audit",
+        "copy": "Check analytics events, consent handling and duplicate or missing conversion measurements."
+      },
+      {
+        "title": "Website Accessibility Audit",
+        "copy": "Review keyboard navigation, labels, contrast, focus visibility and accessible page structure."
+      },
+      {
+        "title": "Local SEO & Location Pages Audit",
+        "copy": "Review genuine service-area coverage, business details and location page usefulness across Delhi NCR."
+      },
+      {
+        "title": "GEO & AI Search Visibility Audit",
+        "copy": "Review answer clarity, entity consistency, source attribution and structured content for generative engine discovery."
+      },
+      {
+        "title": "Content & Structured Data Audit",
+        "copy": "Check missing metadata, duplicate content, heading structure and structured data consistency."
+      },
+      {
+        "title": "Ecommerce & Checkout Audit",
+        "copy": "Review product discovery, cart behaviour, payment handoffs and order confirmation journeys."
+      }
+    ]
+  },
+  "website-speed-core-web-vitals-audit": {
+    "intro": "Identify slow pages, oversized images, rendering delays and layout shifts across key customer journeys.",
+    "points": [
+      {
+        "title": "Website Speed & Core Web Vitals Audit",
+        "copy": "Identify slow pages, oversized images, rendering delays and layout shifts across key customer journeys."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "mobile-responsive-website-audit": {
+    "intro": "Review mobile navigation, overflowing layouts, touch targets and device-specific usability issues.",
+    "points": [
+      {
+        "title": "Mobile & Responsive Website Audit",
+        "copy": "Review mobile navigation, overflowing layouts, touch targets and device-specific usability issues."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "technical-seo-indexing-audit": {
+    "intro": "Review crawlability, robots directives, sitemaps, canonicals and indexing signals for important pages.",
+    "points": [
+      {
+        "title": "Technical SEO & Indexing Audit",
+        "copy": "Review crawlability, robots directives, sitemaps, canonicals and indexing signals for important pages."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "broken-links-redirect-audit": {
+    "intro": "Find broken internal links, missing pages, redirect chains and migration URL gaps.",
+    "points": [
+      {
+        "title": "Broken Links & Redirect Audit",
+        "copy": "Find broken internal links, missing pages, redirect chains and migration URL gaps."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-security-ssl-audit": {
+    "intro": "Review certificate validity, access controls, software updates and secure configuration.",
+    "points": [
+      {
+        "title": "Website Security & SSL Audit",
+        "copy": "Review certificate validity, access controls, software updates and secure configuration."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-forms-conversion-audit": {
+    "intro": "Check contact forms, validation, confirmation messages and enquiry delivery from submission to inbox.",
+    "points": [
+      {
+        "title": "Website Forms & Conversion Audit",
+        "copy": "Check contact forms, validation, confirmation messages and enquiry delivery from submission to inbox."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "analytics-conversion-tracking-audit": {
+    "intro": "Check analytics events, consent handling and duplicate or missing conversion measurements.",
+    "points": [
+      {
+        "title": "Analytics & Conversion Tracking Audit",
+        "copy": "Check analytics events, consent handling and duplicate or missing conversion measurements."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-accessibility-audit": {
+    "intro": "Review keyboard navigation, labels, contrast, focus visibility and accessible page structure.",
+    "points": [
+      {
+        "title": "Website Accessibility Audit",
+        "copy": "Review keyboard navigation, labels, contrast, focus visibility and accessible page structure."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "local-seo-location-pages-audit": {
+    "intro": "Review genuine service-area coverage, business details and location page usefulness across Delhi NCR.",
+    "points": [
+      {
+        "title": "Local SEO & Location Pages Audit",
+        "copy": "Review genuine service-area coverage, business details and location page usefulness across Delhi NCR."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "geo-ai-search-visibility-audit": {
+    "intro": "Review answer clarity, entity consistency, source attribution and structured content for generative engine discovery.",
+    "points": [
+      {
+        "title": "GEO & AI Search Visibility Audit",
+        "copy": "Review answer clarity, entity consistency, source attribution and structured content for generative engine discovery."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "content-structured-data-audit": {
+    "intro": "Check missing metadata, duplicate content, heading structure and structured data consistency.",
+    "points": [
+      {
+        "title": "Content & Structured Data Audit",
+        "copy": "Check missing metadata, duplicate content, heading structure and structured data consistency."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "ecommerce-checkout-audit": {
+    "intro": "Review product discovery, cart behaviour, payment handoffs and order confirmation journeys.",
+    "points": [
+      {
+        "title": "Ecommerce & Checkout Audit",
+        "copy": "Review product discovery, cart behaviour, payment handoffs and order confirmation journeys."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-maintenance": {
+    "intro": "Explore website maintenance services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
+    "points": [
+      {
+        "title": "Website Updates & Plugin Maintenance",
+        "copy": "Plan compatible CMS, theme and plugin updates with staging checks and rollback preparation."
+      },
+      {
+        "title": "Website Backup & Restore Support",
+        "copy": "Set backup scope, retention and restoration checks for website files and content."
+      },
+      {
+        "title": "Website Bug Fixes & Technical Support",
+        "copy": "Reproduce layout, navigation and functional defects and verify scoped fixes."
+      },
+      {
+        "title": "Website Uptime & Error Monitoring",
+        "copy": "Configure availability checks and review application errors with agreed escalation coverage."
+      },
+      {
+        "title": "Website Security Maintenance",
+        "copy": "Maintain access permissions, security updates and configuration reviews."
+      },
+      {
+        "title": "Website Content & Product Updates",
+        "copy": "Maintain service copy, product details, images and internal links as business information changes."
+      },
+      {
+        "title": "Website Performance Maintenance",
+        "copy": "Review loading performance and address regressions introduced by content or software changes."
+      },
+      {
+        "title": "Ongoing SEO & GEO Maintenance",
+        "copy": "Review metadata, indexing, structured content and useful answers as services and search needs evolve."
+      },
+      {
+        "title": "Hosting Domain & SSL Support",
+        "copy": "Coordinate hosting settings, domain renewals, DNS changes and certificate maintenance."
+      }
+    ]
+  },
+  "website-updates-plugin-maintenance": {
+    "intro": "Plan compatible CMS, theme and plugin updates with staging checks and rollback preparation.",
+    "points": [
+      {
+        "title": "Website Updates & Plugin Maintenance",
+        "copy": "Plan compatible CMS, theme and plugin updates with staging checks and rollback preparation."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-backup-restore-support": {
+    "intro": "Set backup scope, retention and restoration checks for website files and content.",
+    "points": [
+      {
+        "title": "Website Backup & Restore Support",
+        "copy": "Set backup scope, retention and restoration checks for website files and content."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-bug-fixes-technical-support": {
+    "intro": "Reproduce layout, navigation and functional defects and verify scoped fixes.",
+    "points": [
+      {
+        "title": "Website Bug Fixes & Technical Support",
+        "copy": "Reproduce layout, navigation and functional defects and verify scoped fixes."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-uptime-error-monitoring": {
+    "intro": "Configure availability checks and review application errors with agreed escalation coverage.",
+    "points": [
+      {
+        "title": "Website Uptime & Error Monitoring",
+        "copy": "Configure availability checks and review application errors with agreed escalation coverage."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-security-maintenance": {
+    "intro": "Maintain access permissions, security updates and configuration reviews.",
+    "points": [
+      {
+        "title": "Website Security Maintenance",
+        "copy": "Maintain access permissions, security updates and configuration reviews."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-content-product-updates": {
+    "intro": "Maintain service copy, product details, images and internal links as business information changes.",
+    "points": [
+      {
+        "title": "Website Content & Product Updates",
+        "copy": "Maintain service copy, product details, images and internal links as business information changes."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "website-performance-maintenance": {
+    "intro": "Review loading performance and address regressions introduced by content or software changes.",
+    "points": [
+      {
+        "title": "Website Performance Maintenance",
+        "copy": "Review loading performance and address regressions introduced by content or software changes."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "ongoing-seo-geo-maintenance": {
+    "intro": "Review metadata, indexing, structured content and useful answers as services and search needs evolve.",
+    "points": [
+      {
+        "title": "Ongoing SEO & GEO Maintenance",
+        "copy": "Review metadata, indexing, structured content and useful answers as services and search needs evolve."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
+      }
+    ]
+  },
+  "hosting-domain-ssl-support": {
+    "intro": "Coordinate hosting settings, domain renewals, DNS changes and certificate maintenance.",
+    "points": [
+      {
+        "title": "Hosting Domain & SSL Support",
+        "copy": "Coordinate hosting settings, domain renewals, DNS changes and certificate maintenance."
+      },
+      {
+        "title": "Evidence & priorities",
+        "copy": "Document the affected journeys, available evidence and priority actions."
+      },
+      {
+        "title": "Verification & handover",
+        "copy": "Review completed work and document dependencies and next steps."
       }
     ]
   }

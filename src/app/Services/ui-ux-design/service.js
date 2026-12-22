@@ -2,7 +2,7 @@ export const service = {
   "slug": "ui-ux-design",
   "name": "UI/UX Design",
   "category": "Web & Apps",
-  "parent": null,
+  "parent": "Website Development",
   "seoTitle": "UI/UX Design Services in Delhi NCR",
   "description": "User experience and interface design that turn complex requirements into clear journeys, readable screens and a consistent product language.",
   "headline": "Make the next step",
