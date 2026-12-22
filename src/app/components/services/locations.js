@@ -1,5 +1,6 @@
 import countries from "./countries.json";
 
+export const countryLabel = country => country?.slug === "united-arab-emirates" ? "UAE" : country?.name;
 export const locationSlug = value => value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 export function countryBySlug(slug) { return countries.find(country => country.slug === slug); }
 export function countryCity(country, slug) { return country?.cities.find(city => locationSlug(city) === slug); }

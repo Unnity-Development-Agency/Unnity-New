@@ -60,7 +60,6 @@
 @media (max-width: 650px) {
   .svc-page .svc-approach-steps summary { gap: 12px; }
   .svc-page .svc-approach-steps details > div { padding-left: 0; }
-  .svc-page .svc-paths,
   .ai-video-page :is(.ai-usecases-grid, .ai-fit-grid, .ai-delivery-notes) {
     display: grid;
     grid-template-columns: none;
@@ -78,8 +77,7 @@
     scrollbar-color: #b9a3c8 transparent;
   }
   .ai-video-page :is(.ai-usecases-grid, .ai-fit-grid, .ai-delivery-notes) { --gutter: 24px; }
-  :is(.svc-page, .ai-video-page) :is(.svc-paths,
-    .ai-usecases-grid, .ai-fit-grid, .ai-delivery-notes) > * { scroll-snap-align: start; }
+  :is(.svc-page, .ai-video-page) :is(.ai-usecases-grid, .ai-fit-grid, .ai-delivery-notes) > * { scroll-snap-align: start; }
 }
 :is(.svc-page, .ai-video-page) :is(.svc-scope-grid > a,
  .svc-cta-band, .svc-photograph, .ai-usecase-card, .ai-fit-card, .wk-card,
@@ -87,7 +85,7 @@
   border-radius: var(--svc-card-radius);
 }
 :is(.svc-page, .ai-video-page) :is(.svc-scope-grid > a,
-  .ai-usecase-card, .ai-fit-card, .svc-service-search input, .svc-paths,
+  .ai-usecase-card, .ai-fit-card, .svc-service-search input,
   .svc-approach-steps, .svc-faq-centred, .svc-cta-band) {
   background: var(--glass-surface);
   border-color: #ffffffc9;
@@ -95,15 +93,6 @@
   backdrop-filter: blur(12px) saturate(135%);
 }
 .svc-page .svc-cta h2 { font-weight: 500; }
-@media (max-width: 650px) {
-  .svc-page .svc-directory-hero .svc-paths { background: none; box-shadow: none; border: 0; }
-  .svc-page .svc-directory-hero .svc-paths a {
-    border: 1px solid #ffffffc9;
-    border-radius: var(--svc-card-radius);
-    background: var(--glass-surface);
-    box-shadow: var(--glass-edge);
-  }
-}
 .svc-page .svc-directory-hero {
   position: relative;
   isolation: isolate;
@@ -120,11 +109,37 @@
   mask-image: linear-gradient(125deg, transparent 48%, #000 95%);
 }
 .svc-page .svc-directory-hero h1 {
-  font-size: clamp(38px, 5.1vw, 76px);
-  letter-spacing: -.058em;
+  font-size: clamp(38px, 4.1vw, 64px);
+  letter-spacing: -.052em;
+  font-weight: 650;
+  max-width: 1050px;
   color: #201333;
 }
 .svc-page .svc-directory-hero h1 span { color: #76528d; }
+.svc-directory-hero .svc-lead { color: var(--svc-ink); line-height: 1.7; }
+.svc-directory-hero .svc-lead a { font-weight: 600; text-decoration: underline; text-decoration-color: #d8c9e2; text-underline-offset: 3px; }
+.svc-directory-hero .svc-paths h2 { font-weight: 600; }
+@media (max-width:650px) {
+  .svc-page .directory-copy .svc-actions { column-gap:14px; }
+  .directory-copy .svc-actions .primary-cta { padding-inline:15px; }
+}
+@media (max-width:375px) {
+  .svc-page .svc-directory-hero h1 { font-size:36px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .svc-directory-hero::before { animation: directory-fold 1200ms var(--svc-ease) both; }
+  .svc-directory-hero :is(.svc-lead, .svc-actions, .directory-card) {
+    animation: directory-enter 620ms var(--svc-ease) backwards;
+  }
+  .svc-directory-hero .svc-lead { animation-delay: 120ms; }
+  .svc-directory-hero .svc-actions { animation-delay: 200ms; }
+  .svc-directory-hero .directory-card { animation-delay: 240ms; }
+  .svc-directory-hero .directory-card:nth-child(2) { animation-delay: 280ms; }
+  .svc-directory-hero .directory-card:nth-child(3) { animation-delay: 320ms; }
+  .svc-directory-hero .directory-card:nth-child(4) { animation-delay: 360ms; }
+}
+@keyframes directory-fold { from { transform: translateX(4%) scale(1.08); opacity: 0; } }
+@keyframes directory-enter { from { transform: translateY(12px); opacity: 0; } }
 .svc-page .svc-hero-copy .svc-lead { line-height: 1.7; }
 .svc-page .svc-actions { column-gap: 24px; }
 

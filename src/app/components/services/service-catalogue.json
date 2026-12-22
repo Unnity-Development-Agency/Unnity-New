@@ -356,8 +356,8 @@
     "href": "/services/google-my-business-audit",
     "category": "Performance Marketing",
     "parent": null,
-    "summary": "Explore google my business audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
-    "keywords": "Google My Business Audit Delhi NCR Noida Gurugram"
+    "summary": "Check your Google Business Profile for listing errors, verification problems and missing information that can affect local visibility.",
+    "keywords": "Google Business Profile GBP maps local SEO listings reviews verification"
   },
   {
     "slug": "gmb-suspension-recovery",
@@ -366,7 +366,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Review suspension notices, business evidence and profile details to prepare a reinstatement request.",
-    "keywords": "GMB Suspension Recovery Delhi NCR Noida Gurugram"
+    "keywords": "Google Business Profile reinstatement appeal evidence"
   },
   {
     "slug": "gmb-account-restriction-fix",
@@ -375,7 +375,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Review account access, affected profiles and restriction notices to plan the appropriate support request.",
-    "keywords": "GMB Account Restriction Fix Delhi NCR Noida Gurugram"
+    "keywords": "Google Business Profile access policy review"
   },
   {
     "slug": "gmb-verification-fix",
@@ -384,7 +384,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Review verification status, business details and evidence requirements for the verification options offered to your profile.",
-    "keywords": "GMB Verification Fix Delhi NCR Noida Gurugram"
+    "keywords": "Google Business Profile video address verification"
   },
   {
     "slug": "gmb-listing-not-showing",
@@ -393,7 +393,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Check profile status, business information and search visibility to identify discoverability issues.",
-    "keywords": "GMB Listing Not Showing Delhi NCR Noida Gurugram"
+    "keywords": "Google Maps local pack visibility search"
   },
   {
     "slug": "duplicate-listing-ownership-fix",
@@ -402,7 +402,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Review duplicate profiles and ownership access to plan a supported ownership or duplicate resolution request.",
-    "keywords": "Duplicate Listing & Ownership Fix Delhi NCR Noida Gurugram"
+    "keywords": "Google Business Profile GBP maps merge claim access"
   },
   {
     "slug": "gmb-rejected-updates-fix",
@@ -411,7 +411,7 @@
     "category": "Performance Marketing",
     "parent": "Google My Business Audit",
     "summary": "Review rejected name, address, category and other edits against supporting business information.",
-    "keywords": "GMB Rejected Updates Fix Delhi NCR Noida Gurugram"
+    "keywords": "Google Maps listing edits address hours"
   },
   {
     "slug": "website-audit",
@@ -419,8 +419,8 @@
     "href": "/services/website-audit",
     "category": "Web & Apps",
     "parent": "Website Development",
-    "summary": "Explore website audit services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
-    "keywords": "Website Audit Delhi NCR Noida Gurugram"
+    "summary": "Find issues with speed, indexing, mobile usability and conversion tracking, then prioritise fixes by their impact on visitors.",
+    "keywords": "Google Search Console technical SEO performance accessibility UX"
   },
   {
     "slug": "website-speed-core-web-vitals-audit",
@@ -429,7 +429,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Identify slow pages, oversized images, rendering delays and layout shifts across key customer journeys.",
-    "keywords": "Website Speed & Core Web Vitals Audit Delhi NCR Noida Gurugram"
+    "keywords": "PageSpeed Insights Lighthouse LCP CLS INP performance"
   },
   {
     "slug": "mobile-responsive-website-audit",
@@ -438,7 +438,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review mobile navigation, overflowing layouts, touch targets and device-specific usability issues.",
-    "keywords": "Mobile & Responsive Website Audit Delhi NCR Noida Gurugram"
+    "keywords": "Chrome DevTools mobile usability layout touch"
   },
   {
     "slug": "technical-seo-indexing-audit",
@@ -447,7 +447,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review crawlability, robots directives, sitemaps, canonicals and indexing signals for important pages.",
-    "keywords": "Technical SEO & Indexing Audit Delhi NCR Noida Gurugram"
+    "keywords": "Google Search Console crawling sitemaps robots canonical"
   },
   {
     "slug": "broken-links-redirect-audit",
@@ -456,7 +456,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Find broken internal links, missing pages, redirect chains and migration URL gaps.",
-    "keywords": "Broken Links & Redirect Audit Delhi NCR Noida Gurugram"
+    "keywords": "Google Search Console 404 301 302 redirect chains"
   },
   {
     "slug": "website-security-ssl-audit",
@@ -465,7 +465,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review certificate validity, access controls, software updates and secure configuration.",
-    "keywords": "Website Security & SSL Audit Delhi NCR Noida Gurugram"
+    "keywords": "Cloudflare HTTPS TLS certificates headers"
   },
   {
     "slug": "website-forms-conversion-audit",
@@ -474,7 +474,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Check contact forms, validation, confirmation messages and enquiry delivery from submission to inbox.",
-    "keywords": "Website Forms & Conversion Audit Delhi NCR Noida Gurugram"
+    "keywords": "Google Analytics GA4 lead generation funnel tracking"
   },
   {
     "slug": "analytics-conversion-tracking-audit",
@@ -483,7 +483,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Check analytics events, consent handling and duplicate or missing conversion measurements.",
-    "keywords": "Analytics & Conversion Tracking Audit Delhi NCR Noida Gurugram"
+    "keywords": "Google Tag Manager GTM Google Analytics GA4 events"
   },
   {
     "slug": "website-accessibility-audit",
@@ -492,7 +492,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review keyboard navigation, labels, contrast, focus visibility and accessible page structure.",
-    "keywords": "Website Accessibility Audit Delhi NCR Noida Gurugram"
+    "keywords": "Chrome Lighthouse WCAG keyboard contrast screen readers"
   },
   {
     "slug": "local-seo-location-pages-audit",
@@ -500,8 +500,8 @@
     "href": "/services/local-seo-location-pages-audit",
     "category": "Web & Apps",
     "parent": "Website Audit",
-    "summary": "Review genuine service-area coverage, business details and location page usefulness across Delhi NCR.",
-    "keywords": "Local SEO & Location Pages Audit Delhi NCR Noida Gurugram"
+    "summary": "Check service areas, business details and location pages against the places your business actually serves.",
+    "keywords": "Google Maps business profile local search service areas"
   },
   {
     "slug": "geo-ai-search-visibility-audit",
@@ -510,7 +510,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review answer clarity, entity consistency, source attribution and structured content for generative engine discovery.",
-    "keywords": "GEO & AI Search Visibility Audit Delhi NCR Noida Gurugram"
+    "keywords": "ChatGPT Gemini generative engine optimization citations AI search"
   },
   {
     "slug": "content-structured-data-audit",
@@ -519,7 +519,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Check missing metadata, duplicate content, heading structure and structured data consistency.",
-    "keywords": "Content & Structured Data Audit Delhi NCR Noida Gurugram"
+    "keywords": "Google Search Console schema JSON-LD rich results"
   },
   {
     "slug": "ecommerce-checkout-audit",
@@ -528,7 +528,7 @@
     "category": "Web & Apps",
     "parent": "Website Audit",
     "summary": "Review product discovery, cart behaviour, payment handoffs and order confirmation journeys.",
-    "keywords": "Ecommerce & Checkout Audit Delhi NCR Noida Gurugram"
+    "keywords": "Shopify WooCommerce cart payments checkout funnel"
   },
   {
     "slug": "website-maintenance",
@@ -536,8 +536,8 @@
     "href": "/services/website-maintenance",
     "category": "Web & Apps",
     "parent": "Website Development",
-    "summary": "Explore website maintenance services for businesses in Delhi NCR, with issue-specific checks, prioritised recommendations and support.",
-    "keywords": "Website Maintenance Delhi NCR Noida Gurugram"
+    "summary": "Keep your website running with software updates, tested backups, performance checks and technical support.",
+    "keywords": "WordPress hosting backups updates security monitoring"
   },
   {
     "slug": "website-updates-plugin-maintenance",
@@ -546,7 +546,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Plan compatible CMS, theme and plugin updates with staging checks and rollback preparation.",
-    "keywords": "Website Updates & Plugin Maintenance Delhi NCR Noida Gurugram"
+    "keywords": "WordPress themes CMS versions plugins compatibility"
   },
   {
     "slug": "website-backup-restore-support",
@@ -555,7 +555,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Set backup scope, retention and restoration checks for website files and content.",
-    "keywords": "Website Backup & Restore Support Delhi NCR Noida Gurugram"
+    "keywords": "WordPress database recovery restore points"
   },
   {
     "slug": "website-bug-fixes-technical-support",
@@ -564,7 +564,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Reproduce layout, navigation and functional defects and verify scoped fixes.",
-    "keywords": "Website Bug Fixes & Technical Support Delhi NCR Noida Gurugram"
+    "keywords": "GitHub JavaScript errors troubleshooting debugging"
   },
   {
     "slug": "website-uptime-error-monitoring",
@@ -573,7 +573,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Configure availability checks and review application errors with agreed escalation coverage.",
-    "keywords": "Website Uptime & Error Monitoring Delhi NCR Noida Gurugram"
+    "keywords": "Grafana downtime alerts monitoring availability"
   },
   {
     "slug": "website-security-maintenance",
@@ -582,7 +582,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Maintain access permissions, security updates and configuration reviews.",
-    "keywords": "Website Security Maintenance Delhi NCR Noida Gurugram"
+    "keywords": "Cloudflare HTTPS firewall patches"
   },
   {
     "slug": "website-content-product-updates",
@@ -591,7 +591,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Maintain service copy, product details, images and internal links as business information changes.",
-    "keywords": "Website Content & Product Updates Delhi NCR Noida Gurugram"
+    "keywords": "Shopify WordPress CMS ecommerce catalogue inventory"
   },
   {
     "slug": "website-performance-maintenance",
@@ -600,7 +600,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Review loading performance and address regressions introduced by content or software changes.",
-    "keywords": "Website Performance Maintenance Delhi NCR Noida Gurugram"
+    "keywords": "PageSpeed Insights Core Web Vitals speed optimization"
   },
   {
     "slug": "ongoing-seo-geo-maintenance",
@@ -609,7 +609,7 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Review metadata, indexing, structured content and useful answers as services and search needs evolve.",
-    "keywords": "Ongoing SEO & GEO Maintenance Delhi NCR Noida Gurugram"
+    "keywords": "Google Search Console search visibility AI citations"
   },
   {
     "slug": "hosting-domain-ssl-support",
@@ -618,6 +618,6 @@
     "category": "Web & Apps",
     "parent": "Website Maintenance",
     "summary": "Coordinate hosting settings, domain renewals, DNS changes and certificate maintenance.",
-    "keywords": "Hosting Domain & SSL Support Delhi NCR Noida Gurugram"
+    "keywords": "Cloudflare DNS HTTPS certificate renewal hosting"
   }
 ]
