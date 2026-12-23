@@ -1,0 +1,200 @@
+.project-spotlight {
+  --road-height: clamp(22px, 2vw, 34px);
+  color: #201333;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  view-timeline-name: --project;
+}
+.project-spotlight::before {
+  content: "";
+  display: block;
+  height: var(--road-height);
+  border-block: 1px solid #ffffff26;
+  background:
+    linear-gradient(90deg, #dac9fb 0%, #b898ed 48%, transparent 49%) 0 center / 70px 3px repeat-x,
+    linear-gradient(90deg, #321b56, #583780 50%, #321b56);
+}
+.project-stage {
+  isolation: isolate;
+  position: relative;
+  /* Keep the viewport as the scroll source for the laptop's view timeline. */
+  overflow: clip;
+  background:
+    radial-gradient(ellipse 44% 58% at 80% 60%, var(--project-tint), transparent),
+    linear-gradient(112deg, #fcfbff 12%, #f4f0fa 62%, #e4d8f0);
+}
+.project-intro {
+  text-align: center;
+  max-width: 860px;
+  margin-inline: auto;
+  padding: clamp(40px, 4.8vw, 72px) 5% 0;
+}
+.project-intro p {
+  max-width: 650px;
+  margin: 14px auto 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #62586f;
+  text-wrap: balance;
+}
+.project-inner {
+  width: min(1580px, 92%);
+  min-height: max(480px, 66svh);
+  margin: auto;
+  padding-block: clamp(40px, 4vw, 64px) clamp(64px, 6vw, 96px);
+  display: grid;
+  grid-template-columns: 38% 60%;
+  grid-template-rows: max-content 1fr;
+  column-gap: 2%;
+  align-content: center;
+}
+.project-art {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: start;
+  position: relative;
+  padding: 0;
+  cursor: zoom-in;
+  container-type: inline-size;
+}
+.project-art:focus-visible { outline-offset: -12px; border-radius: 18px; }
+.project-art::before {
+  content: "";
+  position: absolute;
+  inset: 4% -12%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, var(--project-tint) 12%, transparent 70%);
+}
+.project-laptop {
+  display: block;
+  position: relative;
+}
+.project-laptop::before {
+  content: "";
+  position: absolute;
+  inset: 97% -4% -10%;
+  background: radial-gradient(ellipse, #23152f66, transparent 69%);
+  filter: blur(5px);
+}
+.project-display {
+  position: relative;
+  display: block;
+  width: 93%;
+  margin: auto;
+  padding: 1.8% 1.05% 2.1%;
+  border-radius: 1.55cqw 1.55cqw .4cqw .4cqw;
+  background: linear-gradient(125deg, #34313c, #0f0e14 26%, #18161e);
+  box-shadow: inset 0 0 0 1px #696675, 0 0 0 1px #d4d1db, 0 0 0 2px #898796, 0 2cqw 5cqw #39234e24;
+  transform-origin: bottom center;
+}
+.project-display::before {
+  content: "";
+  position: absolute;
+  top: .58cqw;
+  left: 50%;
+  width: .62cqw;
+  height: .62cqw;
+  border-radius: 50%;
+  background: radial-gradient(circle at 60% 35%, #6f7699, #0a0a13 60%);
+}
+.project-display img { display: block; width: 100%; height: auto; border-radius: .28cqw; }
+.project-base {
+  position: relative;
+  display: block;
+  height: 1.65cqw;
+  border-radius: .2cqw .2cqw 2.3cqw 2.3cqw / .2cqw .2cqw 1.4cqw 1.4cqw;
+  background:
+    linear-gradient(transparent 42%, #443f5355 65%, #423e4e 100%),
+    linear-gradient(90deg, #817d90, white 2%, #b3afbd 6%, #efeef5 40%, #a4a0ab 94%, #efeff4 98%, #807b8b);
+  box-shadow: 0 .65cqw .75cqw -.4cqw #24183087;
+}
+.project-base::after {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 15%;
+  height: 48%;
+  border-radius: 0 0 .8cqw .8cqw;
+  background: linear-gradient(90deg, #716f79, #aeabb8 12% 88%, #716f79);
+}
+.project-heading { align-self: start; }
+.project-heading .svc-eyebrow { margin-bottom: 12px; color: #71568a; }
+.project-copy .project-services {
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #62586f;
+  text-wrap: pretty;
+}
+.project-services a {
+  color: #603782;
+  text-decoration: underline;
+  text-decoration-color: #aa8aca;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+}
+.project-services strong { font-weight: 600; }
+.project-services a:is(:hover, :focus-visible) { color: #311752; text-decoration-thickness: 2px; }
+.project-visit, .project-preview button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: 100px;
+  color: white;
+  background: #39214f;
+  padding: 15px 22px;
+  margin-top: 28px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.project-visit:hover, .project-preview button:hover { background: #63427e; }
+.project-preview {
+  margin: auto;
+  width: min(96vw, 1830px);
+  height: min(92dvh, calc(52vw + 60px));
+  max-width: none;
+  border: none;
+  background: transparent;
+  color: white;
+}
+.project-preview::backdrop { background: #140c20ed; }
+.project-preview form { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.project-preview button { padding: 10px; margin: 0; }
+.project-preview img { object-fit: contain; object-position: top; padding-top: 60px; pointer-events: none; }
+@media (max-width: 960px) {
+  .project-inner { display: block; min-height: 0; width: min(90%, 640px); padding-block: 36px 76px; }
+  .project-stage .project-copy > p:first-child { margin-top: 0; }
+  .project-art { display: block; width: 100%; padding-block: 10%; }
+  .project-stage { background: radial-gradient(ellipse 80% 32% at 50% 34%, var(--project-tint), transparent), #f8f6fc; }
+}
+@media (max-width: 760px) {
+  .project-inner { text-align: center; }
+  .project-inner .project-copy > p { text-wrap: balance; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .project-laptop::before { transition: transform .45s cubic-bezier(.22,1,.36,1); }
+  @media (hover: hover) {
+    .project-art:hover .project-laptop::before { transform: scale(1.08, 1.35); }
+  }
+  @supports (animation-timeline: view()) {
+    .project-art { view-timeline-name: --laptop; }
+    .project-spotlight::before {
+      animation: project-road auto linear both;
+      animation-timeline: --project;
+      animation-range: entry-crossing 0% entry-crossing 100%;
+    }
+    .project-display {
+      /* Release the transform after entry so the PNG renders on a flat pixel grid. */
+      animation: project-open auto cubic-bezier(.22,.7,.32,1) backwards;
+      animation-timeline: --laptop;
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+@keyframes project-road {
+  to { background-position-x: -420px, 0px; }
+}
+@keyframes project-open {
+  from { transform: perspective(1100px) rotateX(-52deg) rotateY(-6deg); }
+  to { transform: none; }
+}

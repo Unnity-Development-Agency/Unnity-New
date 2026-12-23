@@ -1,0 +1,284 @@
+{
+  "industries": {
+    "lawn-mowers": {
+      "fallback": "cupid"
+    },
+    "apparel": {
+      "project": "cupid"
+    },
+    "home-furnishing": {
+      "project": "uber"
+    },
+    "home-furniture": {
+      "project": "uber"
+    },
+    "home-improvement": {
+      "fallback": "don"
+    },
+    "office-furniture": {
+      "fallback": "binge"
+    },
+    "dentist-dental-equipment": {
+      "fallback": "steel"
+    },
+    "dermatologist": {
+      "fallback": "it"
+    },
+    "fmcg": {
+      "fallback": "cupid"
+    },
+    "kitchen-appliances": {
+      "fallback": "uber"
+    },
+    "room-freshness-diffusers": {
+      "fallback": "core"
+    },
+    "book-publishing-house": {
+      "fallback": "cab"
+    },
+    "fitness": {
+      "project": "core"
+    },
+    "b2b-apparel-sourcing-platform": {
+      "fallback": "binge"
+    },
+    "study-abroad": {
+      "fallback": "steel"
+    },
+    "b2b-shipping-automation-solution": {
+      "fallback": "it"
+    },
+    "hotels": {
+      "fallback": "cupid"
+    },
+    "pet-industry": {
+      "fallback": "uber"
+    },
+    "telecom": {
+      "fallback": "core"
+    },
+    "music-distribution-platform": {
+      "fallback": "cab"
+    },
+    "architecture": {
+      "fallback": "don"
+    },
+    "law": {
+      "fallback": "binge"
+    },
+    "cabs": {
+      "project": "cab"
+    },
+    "jewellery": {
+      "fallback": "it"
+    },
+    "mens-belts-wallets": {
+      "project": "don"
+    },
+    "drones": {
+      "fallback": "uber"
+    },
+    "wedding-matrimonial": {
+      "fallback": "core"
+    },
+    "solar-lights": {
+      "fallback": "cab"
+    },
+    "candles": {
+      "fallback": "don"
+    },
+    "beauty": {
+      "fallback": "binge"
+    },
+    "entertainment-celebrations": {
+      "project": "binge"
+    },
+    "steel": {
+      "project": "steel"
+    },
+    "it": {
+      "project": "it"
+    },
+    "space-saving": {
+      "project": "uber"
+    }
+  },
+  "projects": {
+    "cupid": {
+      "title": "Cupid Clothings",
+      "image": "/industry/Cupidclothing-industry.png",
+      "category": "Fashion ecommerce",
+      "description": "A shopper looking for winter joggers can start with the seasonal collection or go straight to plus sizes. The same storefront keeps everyday loungewear, new arrivals and offers easy to find.",
+      "tint": "#e1effc",
+      "source": "https://cupidclothings.com/",
+      "serviceCopy": [
+        "A shopper searching for plus-size fleece joggers can land on the right collection through ",
+        {
+          "label": "Google search ads for clothing stores",
+          "slug": "google-ads"
+        },
+        ". From there, ",
+        {
+          "label": "Shopify size and fit filters",
+          "slug": "shopify-development"
+        },
+        " narrow the selection to styles available in the right size."
+      ],
+      "caption": "See how shoppers can find winter essentials by collection, category and size."
+    },
+    "uber": {
+      "title": "Uberlyfe",
+      "image": "/industry/Uberlyf-industry.png",
+      "category": "Furniture ecommerce",
+      "description": "Uberlyfe shows convertible sofas in furnished rooms so shoppers can picture each model in their own home. They can then compare sizes, fabrics and foam options.",
+      "tint": "#f6e8d8",
+      "source": "https://uberlyfe.com/",
+      "serviceCopy": [
+        "Will the sofa bed still fit when it folds out? Good ",
+        {
+          "label": "furniture product page design",
+          "slug": "ui-ux-design"
+        },
+        " puts the folded and open dimensions side by side. Short ",
+        {
+          "label": "sofa bed demonstration videos",
+          "slug": "video-production"
+        },
+        " show the conversion in a real room, so shoppers can judge whether they need to move the coffee table."
+      ],
+      "caption": "Explore how room photography helps shoppers choose a sofa bed for their space."
+    },
+    "core": {
+      "title": "The Core",
+      "image": "/industry/corefittness-industry.png",
+      "category": "Online fitness",
+      "description": "The Core brings strength training, Pilates and breathwork into the home. Women can explore the programmes, learn about the founder and book a call if they need help choosing where to start.",
+      "tint": "#dfece6",
+      "source": "https://thecore.fit/",
+      "serviceCopy": [
+        "A short Pilates routine gives women a feel for the trainer before they sign up. A ",
+        {
+          "label": "fitness social media strategy",
+          "slug": "social-media-marketing"
+        },
+        " can connect those weekly routines to a ",
+        {
+          "label": "fitness coaching website",
+          "slug": "website-development"
+        },
+        " where visitors compare programmes and book a call."
+      ],
+      "caption": "See how visitors can compare at-home fitness programmes and book a first call."
+    },
+    "cab": {
+      "title": "Cozy Cabz",
+      "image": "/industry/cozycabz-industry.png",
+      "category": "Travel booking",
+      "description": "A family booking an outstation cab from Delhi to Ajmer needs to know more than the fare. Cozy Cabz puts the route map beside each vehicle option so travellers can check seat count, luggage space and price before booking.",
+      "tint": "#f9e7ea",
+      "source": "https://www.cozycabz.com/",
+      "serviceCopy": [
+        "Travellers searching for a Delhi to Ajmer taxi want fares for that exact trip. ",
+        {
+          "label": "Route page SEO for cab services",
+          "slug": "seo-optimization"
+        },
+        " helps them find the right journey, while ",
+        {
+          "label": "outstation taxi search ads",
+          "slug": "google-ads"
+        },
+        " can take them directly to a comparison of cars and fares."
+      ],
+      "caption": "See how travellers compare routes, fares and vehicles before booking an outstation cab."
+    },
+    "don": {
+      "title": "Don Miller",
+      "image": "/industry/Donmiller-industry.png",
+      "category": "Accessories ecommerce",
+      "description": "A shopper buying a gift can start with the seasonal bag offer or browse belts and wallets by category. Don Miller keeps the featured collection and everyday accessories within reach from the same page.",
+      "tint": "#f6e7d7",
+      "source": "https://www.donmiller.in/",
+      "serviceCopy": [
+        "A shopper who discovers a gift set through ",
+        {
+          "label": "Instagram ads for accessories",
+          "slug": "meta-ads"
+        },
+        " expects the same offer at checkout. A ",
+        {
+          "label": "mobile checkout review",
+          "slug": "ecommerce-checkout-audit"
+        },
+        " can reveal where a missing discount or a failed payment interrupts the order."
+      ],
+      "caption": "Explore how a seasonal campaign brings shoppers into a wider collection of bags, belts and wallets."
+    },
+    "binge": {
+      "title": "The Binge Town",
+      "image": "/industry/thebingtown-industry.png",
+      "category": "Venue booking",
+      "description": "Planning a birthday screening starts with a city, a date and a guest list. The Binge Town puts those decisions first so guests can narrow down private theatres before choosing a celebration package.",
+      "tint": "#eee5fa",
+      "source": "https://thebingetown.com/",
+      "serviceCopy": [
+        "When someone searches for a private theatre nearby, a ",
+        {
+          "label": "local search audit for venue pages",
+          "slug": "local-seo-location-pages-audit"
+        },
+        " checks whether each location has the right address and booking details. Clear ",
+        {
+          "label": "mobile booking design",
+          "slug": "ui-ux-design"
+        },
+        " helps guests compare dates and select a time for their group."
+      ],
+      "caption": "See how guests find a private theatre for their city, date and group size."
+    },
+    "steel": {
+      "title": "Shree Labh Dhatu",
+      "image": "/industry/Shreelabhdhatu-industry.png",
+      "category": "Industrial supply",
+      "description": "A procurement team looking for stainless steel has different questions from a buyer sourcing copper wire. Shree Labh Dhatu organises its catalogue by metal so buyers can explore the right product family before requesting a quote.",
+      "tint": "#f0e2d7",
+      "source": "https://shreelabhdhatu.com/",
+      "serviceCopy": [
+        "Before requesting a quote, buyers often need to compare metal grades. ",
+        {
+          "label": "Technical buying guides",
+          "slug": "content-marketing"
+        },
+        " can explain which grade fits the job, while a ",
+        {
+          "label": "quote form audit",
+          "slug": "website-forms-conversion-audit"
+        },
+        " checks that specifications and quantities reach the sales team."
+      ],
+      "caption": "Follow the steps from choosing an industrial metal to requesting a quote."
+    },
+    "it": {
+      "title": "DianApps",
+      "image": "/industry/DianApps-industry.png",
+      "category": "Product engineering",
+      "description": "DianApps introduces its AI and software engineering work through the products it builds. Visitors can explore examples from their own industry before starting a conversation about a new app or platform.",
+      "tint": "#e6e8fe",
+      "source": "https://dianapps.com/",
+      "serviceCopy": [
+        "A CTO evaluating an app development partner wants to see how a similar product was built. ",
+        {
+          "label": "Software development case studies",
+          "slug": "content-marketing"
+        },
+        " can explain the technical decisions, and ",
+        {
+          "label": "targeted LinkedIn campaigns",
+          "slug": "linkedin-ads"
+        },
+        " can put those examples in front of relevant product and engineering teams."
+      ],
+      "caption": "See how product examples help businesses evaluate a software development partner."
+    }
+  }
+}

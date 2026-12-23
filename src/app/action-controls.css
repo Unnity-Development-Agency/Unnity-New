@@ -5,6 +5,7 @@
 body
   :is(
     .primary-cta,
+    .industry-actions > :is(button, a),
     .about-unnity-cta,
     .service-contact,
     .work-tabs button,
@@ -49,6 +50,7 @@ body .wind-header nav > ul > li:last-child > a {
   body
     :is(
       .primary-cta,
+      .industry-actions > :is(button, a),
       .about-unnity-cta,
       .service-contact,
       .work-tabs button,
@@ -68,6 +70,7 @@ body .wind-header nav > ul > li:last-child > a {
 body
   :is(
     .primary-cta,
+    .industry-actions > :is(button, a),
     .about-unnity-cta,
     .service-contact,
     .work-tabs button,
@@ -87,6 +90,7 @@ body
   body
     :is(
       .primary-cta,
+      .industry-actions > :is(button, a),
       .about-unnity-cta,
       .service-contact,
       .work-tabs button,

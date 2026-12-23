@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import ServiceSweep from "./ServiceSweep";
 import { Pause, Play } from "lucide-react";
 
 export default function ServiceLetterHero({ initial, revealText, logos }) {
@@ -45,11 +46,7 @@ export default function ServiceLetterHero({ initial, revealText, logos }) {
   }, [initial, revealText, logoKey]);
   return (
     <>
-      <div className="svc-hero-wipe" aria-hidden="true" key={revealText}>
-        {Array.from({ length: 6 }, (_, index) => (
-          <span key={index} style={{ "--row": index }} />
-        ))}
-      </div>
+      <ServiceSweep key={revealText} />
       <div className="svc-letter-world" ref={host} aria-hidden="true">
         <span className="svc-letter-fallback">{initial}</span>
       </div>

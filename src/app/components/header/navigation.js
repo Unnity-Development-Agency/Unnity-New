@@ -1,3 +1,4 @@
+import { industries } from "../../industry/industries";
 import catalogue from "../services/service-catalogue.json";
 // Change header labels and destinations here. Work items are placeholders.
 
@@ -54,6 +55,11 @@ export const navigation = [
   // `mega: true` opens the services panel instead of navigating. href is used by "View all services".
   { label: "Services", href: SERVICES_BASE, mega: true },
   {
+    id: "industry",
+    label: "Industry",
+    industries,
+  },
+  {
     id: "work",
     label: "See our work",
     children: [
@@ -74,17 +80,5 @@ export const navigation = [
       },
     ],
   },
-  {
-    id: "countries",
-    label: "Served Country",
-    children: [
-      { label: "United States", href: "/countries/united-states", flag: "us" },
-      { label: "Australia", href: "/countries/australia", flag: "au" },
-      { label: "Singapore", href: "/countries/singapore", flag: "sg" },
-      { label: "UAE (Dubai)", href: "/countries/united-arab-emirates", flag: "ae" },
-      { label: "United Kingdom", href: "/countries/united-kingdom", flag: "gb" },
-    ],
-  },
-  { label: "Blog", href: "/blog" },
   { label: "Brands", href: "/brands" },
 ];

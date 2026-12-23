@@ -1,6 +1,9 @@
 ﻿const hindi = {
   Home: "होम", Services: "सेवाएँ", "View all": "सभी देखें", "See our work": "हमारा काम",
-  "Countries we serve": "हम कहाँ सेवाएँ देते हैं", "Served Country": "देश", Blog: "ब्लॉग",
+  Industry: "उद्योग",
+  Industries: "उद्योग",
+  "Resume brand scroll": "ब्रांड की सूची चलाएँ",
+  "Pause brand scroll": "ब्रांड की सूची रोकें",
   Brands: "ब्रांड्स", "Contact us": "संपर्क करें", Overview: "परिचय",
   "Performance Marketing": "परफ़ॉर्मेंस मार्केटिंग", "Web & App Development": "वेब और ऐप डेवलपमेंट",
   Social: "सोशल मीडिया", "Strategy & Brand": "रणनीति और ब्रांड",

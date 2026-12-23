@@ -92,6 +92,12 @@
   box-shadow: var(--svc-card-shadow);
   backdrop-filter: blur(12px) saturate(135%);
 }
+.svc-page .svc-service-search input:focus {
+  border-color: rgb(0 0 0 / 55%);
+  outline: 1px solid transparent;
+  outline-offset: 1px;
+  box-shadow: none;
+}
 .svc-page .svc-cta h2 { font-weight: 500; }
 .svc-page .svc-directory-hero {
   position: relative;
@@ -216,7 +222,8 @@
 }
 @media (max-width: 760px) {
   :is(.svc-page, .ai-video-page) :is(h1, h2) br { display: none; }
-  main:is(.svc-page, .ai-video-page) section :is(h1, h2, h3, p) {
+  main:is(.svc-page, .ai-video-page) section :is(h1, h2, h3, p),
+  main .svc-page .industry-services :is(h2, h3, p) {
     text-wrap: wrap;
     overflow-wrap: anywhere;
   }

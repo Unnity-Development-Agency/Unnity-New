@@ -22,7 +22,7 @@ const LINKS = [
   { label: "See Our Work", href: "/our-work" },
   { label: "Careers", href: "/careers" },
   { label: "Privacy Policy", href: "/privacy-policy" },
-  { label: "Blog", href: "/blog" },
+  { label: "Blog" },
 ];
 
 /* Edit this list to the countries you actually serve (keep 6 so the columns line up). */
@@ -254,6 +254,9 @@ function Ribbons() {
 
 /* ---------- Small pieces ---------- */
 function FooterLink({ href, children }) {
+  if (!href) {
+    return <span className="inline-block py-1.5 text-[14px] leading-[1.5] text-white/65">{children}</span>;
+  }
   return (
     <a
       href={href}

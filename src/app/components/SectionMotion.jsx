@@ -11,15 +11,12 @@ const CONTENT = [
   ".section-heading > *",
   ".service-copy > h3, .service-copy > p, .service-copy > ul, .service-copy > a",
   ".work-showcase-heading h2, .work-showcase-heading p",
-  ".work-card-info > *",
   ".home-heading-surface > *",
   ".home-process ol > li",
-  "[aria-labelledby='clients-say-heading'] article > div > p",
   ".home-faq-intro > h2, .home-faq-intro > p",
   ".home-faq-tabs button",
   ".home-faq-layout li",
   ".expertise-heading > *",
-  ".expertise-card > :not(.expertise-sheen)",
   ".expertise-footer > *",
   ".ai-video-hero-copy > *",
   ".ai-section-heading > *",
@@ -34,94 +31,125 @@ const CONTENT = [
   ".web-faq-list > details",
 ].join(", ");
 
+const targets = [
+  CARDS, CONTENT, ".service-hover-card", ".directory-card", ".svc-section-top",
+  ".svc-faq details", ".svc-process-copy", ".svc-process-story figure",
+  ".solution-stage", ".expertise-overview", ".strength-note", ".local-brief > div",
+  ".svc-cta-band", ".industry-copy > *", ".industry-marketing :is(h2,p,li)",
+  "main :is(h1,h2,h3,p,article,details)", "main footer h3",
+].join(", ");
+
+const distance = 180;
+
 export default function SectionMotion() {
   useEffect(() => {
-    const root = document.body;
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (!root || !window.IntersectionObserver) return;
-    let observer;
-    let mutations;
-    const selector = [CARDS, CONTENT, "main h1", "main h2", "main footer h3", ".svc-faq details", ".svc-process-copy", ".svc-process-story figure", "main section"].join(", ");
-    const animations = new Map();
-    // Keep animation bookkeeping out of React-owned server-rendered markup.
-    // Streamed headings can become visible before their boundary hydrates.
-    const entered = new WeakSet();
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    const active = new Set();
+    const scaled = new Map();
+    let frame = 0;
+
+    function reset(element) {
+      scaled.get(element)?.cancel();
+      scaled.delete(element);
+    }
+
+    function apply(element, top) {
+      const progress = Math.min(1, Math.max(0, (window.innerHeight - top) / distance));
+      if (progress === 1 || element.matches(":focus-within")) {
+        reset(element);
+        return;
+      }
+      // Streamed sections can still be hydrating. Keep scroll effects off the style attribute.
+      let animation = scaled.get(element);
+      if (!animation) {
+        animation = element.animate([
+          { scale: "0.86", transformOrigin: "center top" },
+          { scale: "1", transformOrigin: "center top" },
+        ], { duration: 1000, fill: "both" });
+        animation.pause();
+        scaled.set(element, animation);
+      }
+      animation.currentTime = 1000 * (1 - (1 - progress) ** 2);
+    }
+
+    function update() {
+      frame = 0;
+      const positions = Array.from(active, element => [element, element.getBoundingClientRect().top]);
+      for (const [element, top] of positions) apply(element, top);
+    }
+
+    function schedule() {
+      if (!frame && active.size) frame = requestAnimationFrame(update);
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting, boundingClientRect } of entries) {
+        if (!target.isConnected) continue;
+        if (isIntersecting) {
+          active.add(target);
+          apply(target, boundingClientRect.top);
+        } else {
+          active.delete(target);
+          reset(target);
+        }
+      }
+    }, { rootMargin: "0px 0px 160px" });
+
+    function register(node) {
+      if (!(node instanceof Element)) return;
+      const elements = [...node.querySelectorAll(targets)];
+      if (node.matches(targets)) elements.push(node);
+      for (const element of elements) {
+        if (element.closest("[aria-hidden=true], [hidden], .svc-hero-studio, dialog, svg")) continue;
+        if (element.parentElement?.closest(targets)) continue;
+        observer.observe(element);
+      }
+    }
+
+    const mutations = new MutationObserver(records => {
+      for (const record of records) {
+        for (const node of record.removedNodes) {
+          if (!(node instanceof Element) || node.isConnected) continue;
+          for (const element of [node, ...node.querySelectorAll(targets)]) {
+            observer.unobserve(element);
+            active.delete(element);
+            reset(element);
+          }
+        }
+        record.addedNodes.forEach(register);
+      }
+    });
 
     function stop() {
-      observer?.disconnect();
-      mutations?.disconnect();
-
-      animations.forEach(animation => animation.cancel());
-      animations.clear();
+      observer.disconnect();
+      mutations.disconnect();
+      cancelAnimationFrame(frame);
+      frame = 0;
+      active.clear();
+      scaled.forEach(animation => animation.cancel());
+      scaled.clear();
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      document.removeEventListener("focusin", schedule);
+      document.removeEventListener("focusout", schedule);
     }
 
     function start() {
       stop();
       if (preference.matches) return;
-      const registered = new WeakSet();
-      observer = new IntersectionObserver(entries => {
-        entries.forEach(({ target, isIntersecting }) => {
-          if (!isIntersecting || !target.isConnected) return;
-          observer.unobserve(target);
-          // Re-entering the viewport never replays an entrance.
-          if (entered.has(target)) return;
-          entered.add(target);
-          const index = Array.prototype.indexOf.call(target.parentElement.children, target);
-          const card = target.matches(CARDS);
-          const sign = index % 2 ? 1 : -1;
-          const compact = window.innerWidth <= 650;
-          const heading = target.matches("h1,h2");
-          const surface = target.matches("section");
-          const from = surface ? { opacity: .78 } : heading ? { opacity: .24, translate: "0 .45em", scale: ".99" } : card
-            ? { opacity: 0, transform: `perspective(1000px) translateY(${compact ? 14 : 24}px) rotateX(6deg) rotateY(${sign * (compact ? 3 : 8)}deg) scale(.985)` }
-            : { opacity: 0, translate: `${sign * (compact ? 8 : 16)}px 10px` };
-          const to = surface ? { opacity: 1 } : heading ? { opacity: 1, translate: "0 0", scale: "1" } : card
-            ? { opacity: 1, transform: "perspective(1000px) translateY(0) rotateX(0) rotateY(0) scale(1)" }
-            : { opacity: 1, translate: "0 0" };
-          if (target.contains(document.activeElement)) return;
-          const animation = target.animate([from, to], {
-            duration: heading ? 620 : card ? 520 : 400,
-            delay: Math.min(index % 4, 3) * 30,
-            easing: "cubic-bezier(.16, 1, .3, 1)",
-            fill: "backwards",
-          });
-          animations.set(target, animation);
-          animation.onfinish = () => animations.delete(target);
-        });
-      }, { threshold: 0 });
-
-      function observe(element) {
-        if (registered.has(element) || entered.has(element)) return;
-        if (element.matches("section") && element.querySelector("section,h1,h2")) return;
-        if (element.closest("[aria-hidden=true], [hidden]")) return;
-        registered.add(element);
-        observer.observe(element);
-      }
-      function register(node) {
-        if (!(node instanceof Element)) return;
-        if (node.matches(selector)) observe(node);
-        node.querySelectorAll(selector).forEach(observe);
-      }
-      register(root);
-      mutations = new MutationObserver(records => {
-        for (const record of records) record.addedNodes.forEach(register);
-      });
-      mutations.observe(root, { childList: true, subtree: true });
-    }
-
-    function finishFocused(event) {
-      animations.forEach((animation, element) => {
-        if (element.contains(event.target)) animation.finish();
-      });
+      register(document.body);
+      mutations.observe(document.body, { childList: true, subtree: true });
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule);
+      document.addEventListener("focusin", schedule);
+      document.addEventListener("focusout", schedule);
     }
 
     start();
     preference.addEventListener("change", start);
-    root.addEventListener("focusin", finishFocused);
     return () => {
       stop();
       preference.removeEventListener("change", start);
-      root.removeEventListener("focusin", finishFocused);
     };
   }, []);
 

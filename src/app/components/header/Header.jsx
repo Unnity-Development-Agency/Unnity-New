@@ -11,6 +11,7 @@ import { preferredPath } from "../services/preferences";
 import SiteTranslation from "./SiteTranslation";
 import LocationPicker, { useMarket } from "./LocationPicker";
 import { menuText } from "./menuText";
+import IndustryMenu from "./IndustryMenu";
 import ServicesMenu from "./ServicesMenu";
 
 const isDesktop = () => window.matchMedia("(min-width: 1100px)").matches;
@@ -305,14 +306,14 @@ export default function Header() {
                   );
                 }
 
-                /* ---------- Shared work and country dropdowns ---------- */
-                if (item.children) {
+                /* ---------- Industry and work dropdowns ---------- */
+                if (item.children || item.industries) {
                   const menuId = item.id;
                   const open = menu === menuId;
                   return (
                     <li
                       key={t(item.label)}
-                      className="relative"
+                      className={item.industries ? undefined : "relative"}
                       onPointerEnter={hoverIn(menuId)}
                       onPointerLeave={hoverOut}
                     >
@@ -327,12 +328,15 @@ export default function Header() {
                           lastPointer.current = e.pointerType;
                         }}
                         onClick={onTrigger(menuId)}
-                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${item.children.some(child => pathname === child.href) ? "text-[#0f032b]" : "text-[#62586f]"}`}
+                        className={`${linkClass} flex w-full items-center justify-between gap-2 ${item.children?.some(child => pathname === child.href) ? "text-[#0f032b]" : "text-[#62586f]"}`}
                       >
-                        {t(mobileOpen && menuId === "countries" ? "Countries we serve" : item.label)}
+                        {t(item.label)}
                         {chevron(open)}
                       </button>
-                      {open && (
+                      {item.industries && (
+                        <IndustryMenu industries={item.industries} open={open} t={t} onNavigate={closeMenus} />
+                      )}
+                      {open && item.children && (
                         <ul
                           id={`${menuId}-navigation`}
                           className="wind-dropdown mt-1 rounded-lg border border-[#0f032b]/[0.07] bg-[#fdfcfe] p-2 min-[1100px]:absolute min-[1100px]:left-0 min-[1100px]:top-[calc(100%+12px)] min-[1100px]:w-[262px] min-[1100px]:shadow-[0_12px_32px_rgba(15,3,43,0.07)]"
@@ -341,7 +345,6 @@ export default function Header() {
                             <li key={child.href}>
                               <Link
                                 href={child.href}
-                                prefetch={item.id === "countries" ? false : undefined}
                                 onClick={closeMenus}
                                 aria-current={
                                   pathname === child.href ? "page" : undefined
@@ -349,10 +352,7 @@ export default function Header() {
                                 className="group block rounded-md px-3 py-3 transition-colors hover:bg-[#0f032b]/5 focus-visible:outline-2 focus-visible:outline-[#8f74b3]"
                               >
                                 <span className="flex items-center justify-between text-[13px] font-medium text-[#0f032b]">
-                                  <span className="flex items-center gap-3">
-                                    {child.flag && <Image src={`/flags/${child.flag}.svg`} width={24} height={18} alt="" unoptimized className="rounded-[2px] object-cover" />}
-                                    {t(child.label)}
-                                  </span>
+                                  <span>{t(child.label)}</span>
                                   <span
                                     aria-hidden="true"
                                     className="text-[#91849f]"
