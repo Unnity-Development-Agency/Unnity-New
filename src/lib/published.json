@@ -1,0 +1,24 @@
+{
+  "revision": 10,
+  "markets": {
+    "india": {
+      "slug": "india",
+      "name": "India",
+      "cities": [
+        "Rajsthan"
+      ]
+    }
+  },
+  "routes": {
+    "/services": {
+      "slug": "services",
+      "history": []
+    }
+  },
+  "seo": {},
+  "pages": {
+    "/industry/lawn-mowers": {
+      "servicesHeading": "Marketing Services For Lawn Mowers"
+    }
+  }
+}

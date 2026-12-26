@@ -1,0 +1,45 @@
+.studio .publish-calendar { display:grid; gap:18px; color:var(--ink) }
+.studio .publish-calendar section { background:white; border:1px solid var(--line); border-radius:var(--panel-radius); overflow:hidden }
+.studio .calendar-info,.studio .calendar-info>div,.studio .calendar-heading h2,.studio .publish-calendar button,.studio .calendar-task span { display:flex; align-items:center; gap:9px }
+.studio .calendar-info { justify-content:space-between; flex-wrap:wrap; padding:16px 20px }
+.studio .calendar-info strong { font-size:17px; font-weight:600 }
+.studio .publish-calendar button { border:1px solid var(--line); padding:8px 11px; border-radius:4px; background:white; font-size:14px; font-weight:550; justify-content:center }
+.studio .publish-calendar button:hover { border-color:#bcade5; background:#faf9ff; color:var(--accent) }
+.studio .publish-calendar button[aria-pressed=true] { color:var(--accent); border-color:#b6a3e8; background:var(--selected) }
+.studio .week-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); padding:0 20px; gap:9px }
+.studio .week-grid button { flex-direction:column; gap:3px; padding:10px 0; color:var(--muted) }
+.studio .week-grid button[aria-current=date] { border-color:var(--accent); box-shadow:inset 0 -2px var(--accent); color:var(--accent) }
+.studio .week-grid strong { font-size:21px; font-weight:600; line-height:1.25 }
+.studio .week-grid small { min-height:19px; color:var(--accent); font-size:12px; font-weight:550 }
+.studio .calendar-note,.studio .calendar-task p,.studio .calendar-foot { color:var(--muted); font-size:13px }
+.studio .calendar-info.calendar-note { padding-block:12px }
+.studio .calendar-note button { padding:0; color:var(--accent); border:none }
+.studio .calendar-heading { background:var(--quiet); border-bottom:1px solid var(--line); min-height:62px; padding-block:12px }
+.studio main[data-view=schedule] .publish-calendar .calendar-heading h2 { padding:0; font-size:17px; letter-spacing:-.2px }
+.studio .calendar-heading h2 svg,.studio .calendar-panel .calendar-info:first-child>div:first-child svg { color:var(--accent) }
+.studio .calendar-heading small { padding:0 7px; border:1px solid var(--line); background:#fff; border-radius:4px; color:var(--muted) }
+.studio .calendar-info .calendar-tabs { gap:4px }
+.studio .calendar-tabs button { padding:5px 10px; font-size:13px }
+.studio .calendar-tabs>svg { margin-right:5px }
+.studio .calendar-empty { display:flex; align-items:center; flex-wrap:wrap; gap:14px; color:var(--muted); padding:24px 20px }
+.studio .calendar-empty>svg { width:44px; height:44px; border-radius:50%; padding:10px; color:var(--accent); background:var(--selected) }
+.studio .calendar-empty>div { flex:1 1 240px }
+.studio .calendar-empty strong { display:block; color:var(--ink); font-size:15px; margin-bottom:3px }
+.studio .calendar-empty button { color:var(--accent) }
+.studio .calendar-task { display:grid; grid-template-columns:200px 1fr auto; align-items:center; padding:20px; gap:16px; overflow-wrap:anywhere }
+.studio .calendar-task+.calendar-task { border-top:1px solid var(--line) }
+.studio .calendar-task summary { color:var(--accent); cursor:pointer; font-size:13px; margin-top:4px }
+.studio .calendar-task span { color:var(--accent); background:var(--selected); width:fit-content; padding:4px 9px; font-size:13px; border-radius:4px; font-weight:550 }
+.studio .calendar-task[data-status=Published] span { color:#05653e; background:#e9f9f1 }
+.studio .calendar-task[data-status=Conflict] span { color:#894406; background:#fff5e7 }
+@media(max-width:760px){
+  .studio .publish-calendar { gap:14px }
+  .studio .calendar-info,.studio .calendar-task,.studio .calendar-empty { padding:14px }
+  .studio .week-grid { padding:0 10px; gap:4px }
+  .studio .week-grid button { font-size:12px; padding:7px 0 }
+  .studio .week-grid strong { font-size:17px }
+  .studio .week-grid small span { display:none }
+  .studio .calendar-task { grid-template-columns:1fr; gap:9px }
+  .studio .calendar-task span { grid-row:1 }
+  .studio .calendar-empty button { width:100% }
+}

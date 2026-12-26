@@ -7,8 +7,8 @@ export default function ServiceLinks({ service }) {
     <section id="capabilities" className="svc-section svc-specialisms" aria-labelledby="specialisms-title">
       <div className="svc-container">
         <header className="svc-section-top">
-          <p className="svc-eyebrow">{service.name} · {service.city || "Delhi NCR"}</p>
-          <h2 id="specialisms-title">What’s included in {service.name}</h2>
+          <p className="svc-eyebrow">{service.copy?.scopeLabel || service.name + " · " + (service.city || "Delhi NCR")}</p>
+          <h2 id="specialisms-title">{service.copy?.scopeTitle || "What’s included in " + service.name}</h2>
         </header>
         <div className="svc-scope-grid">
           {service.capabilities.map(([name, summary, brand], index) => {
@@ -16,7 +16,7 @@ export default function ServiceLinks({ service }) {
             return (
               <ServiceCard key={name} name={name} summary={summary} brand={brand} index={index}
                 href={`mailto:sayam@unnity.in?subject=${subject}`}
-                ariaLabel={`Enquire about ${name} by email`} action="Enquire by email" />
+                ariaLabel={`Enquire about ${name} by email`} action={service.copy?.scopeAction || "Enquire by email"} />
             );
           })}
         </div>

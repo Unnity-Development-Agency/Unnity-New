@@ -1,6 +1,7 @@
+import { internal } from "@/lib/routes";
 import { cities, cityFromSlug, cityPath } from "../services/locations";
 import { useEffect, useRef, useState } from "react";
-import countries from "../services/countries.json";
+import { countries } from "../services/locations";
 import CountryCities from "./CountryCities";
 import CardLogo from "../CardLogo";
 import Link from "next/link";
@@ -14,7 +15,7 @@ export default function ServicesMenu(props) {
 }
 
 function ServiceMenuContent({ currentMarket, mobile, pathname, onNavigate, onDirectoryChange }) {
-  const [, base, first, second, third] = pathname.split("/");
+  const [, base, first, second, third] = internal(pathname || "").split("/");
   const inServices = base === SERVICES_BASE.slice(1);
   const initialCountry = currentMarket.market.slug === "india" ? undefined : currentMarket.market;
   const initialCity = inServices && cityFromSlug(first);

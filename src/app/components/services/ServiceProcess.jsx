@@ -113,13 +113,13 @@ export default function ServiceProcess({ service }) {
           </g>
         </g>
       </svg>
-      <header><p>Our approach</p><h2 id="service-process-heading">Our {service.name} process</h2></header>
+      <header><p>{service.copy?.processLabel || "Our approach"}</p><h2 id="service-process-heading">{service.copy?.processTitle || "Our " + service.name + " process"}</h2></header>
       <ol>
         {service.process.map(([, description], index) => (
           <li key={stages[index]}>
             <MarginSketch stage={index} />
             <figure aria-hidden="true"><StageDrawing index={index} /><figcaption>{service.name} · {artifacts[index]}</figcaption></figure>
-            <div className="svc-process-copy"><span>0{index + 1}</span><h3>{stages[index]}</h3><p>{description}</p></div>
+            <div className="svc-process-copy"><span>0{index + 1}</span><h3>{service.copy?.["step"+index+"Title"] || stages[index]}</h3><p>{description}</p></div>
             {index < 3 && <>
               <svg className="svc-process-trail" viewBox="0 0 400 55" aria-hidden="true">
                 <path d="M395 2C310 72 130 3 12 48" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeDasharray="2 6" />

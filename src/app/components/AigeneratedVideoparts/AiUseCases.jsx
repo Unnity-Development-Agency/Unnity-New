@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import CardLogo from "../CardLogo";
 import { logoTheme } from "../cardTheme";
 import { ArrowUpRight } from "lucide-react";
@@ -7,58 +8,29 @@ import Link from "next/link";
 import { followCardPointer } from "../cardPointer";
 import "../SeoContent.css";
 
-const USE_CASES = [
-  {
-    title: "Ad films & commercials",
-    brand: "davinciresolve",
-    text: "AI ad films built around a script, a narrative and a considered grade. From full-length brand commercials to shorter campaign edits, the work follows the same creative discipline: a clear idea, a strong story and a finish suited to the channel.",
-  },
-  {
-    title: "Product & concept films",
-    brand: "blender",
-    text: "AI product videos for ideas that are not manufactured yet or cannot be shipped to a set. Bring a launch, pitch or product concept into view, and agree on the creative direction before committing to physical production.",
-  },
-  {
-    title: "Social & performance cuts",
-    brand: "instagram",
-    text: "One film, adapted for the way people watch. Vertical, square, six-second and fifteen-second edits, with or without on-screen text. AI video ads for Instagram, Facebook and YouTube give performance teams the versions they need without a reshoot for every format.",
-  },
-  {
-    title: "Founder & spokesperson videos",
-    brand: "linkedin",
-    text: "Presenter-led explainers and corporate messages using AI avatars. A practical format for teams that need consistent spokesperson videos across products, updates and languages, with a clear script and a repeatable delivery style.",
-  },
-  {
-    title: "Multilingual & regional versions",
-    brand: "youtube",
-    text: "One film, adapted to the language and context of each market, including Arabic for the Gulf. We already produce Arabic video for Metso's Middle East operation. The same attention to voice, wording and local context shapes our multilingual AI video production.",
-  },
-  {
-    title: "Scenes you cannot shoot",
-    brand: "openai",
-    text: "Aerial perspectives, impossible camera moves, changing seasons and interiors that would otherwise need a build. AI-generated scenes make room for ideas beyond the limits of a location or a shoot day, giving the film a creative advantage as well as a production alternative.",
-  },
-];
+import { USE_CASES } from "./uses.mjs";
 
-export default function AiUseCases() {
+import filmText from "./film-text.json";
+
+export default function AiUseCases({ copy = {} }) {
   return (
     <section className="ai-usecases" aria-labelledby="ai-usecases-heading">
       <div className="ai-video-container">
         <header className="ai-section-heading">
-          <h2 id="ai-usecases-heading">Six things worth making this way</h2>
-          <p>AI video production makes the most sense when it gives the idea more room. These are the formats where we put it to work.</p>
+          <h2 id="ai-usecases-heading">{copy.uses0Title || filmText.uses.uses0Title}</h2>
+          <p>{copy.uses1Text || filmText.uses.uses1Text}</p>
         </header>
         <div className="ai-usecases-grid">
-          {USE_CASES.map(({ title, brand, text }) => (
+          {USE_CASES.map(({ title, brand, text }, index) => (
             <article className="expertise-card ai-usecase-card" key={title} style={logoTheme({ brand })} onPointerMove={followCardPointer}>
               <span className="expertise-sheen" aria-hidden="true" />
               <div className="expertise-card-top"><span className="expertise-icon"><CardLogo brand={brand} /></span></div>
-              <h3>{title}</h3>
-              <div className="expertise-detail-copy"><p>{text}</p></div>
+              <h3>{copy["case"+index+"Title"] || title}</h3>
+              <div className="expertise-detail-copy"><p>{copy["case"+index+"Text"] || text}</p></div>
             </article>
           ))}
         </div>
-        <div className="ai-video-closing"><p>Have a film in mind?</p><Link className="primary-cta" href="/contact">Share your brief <ArrowUpRight size={22} aria-hidden="true" /></Link></div>
+        <div className="ai-video-closing"><p>{copy.uses2Text || filmText.uses.uses2Text}</p><Link className="primary-cta" href={publicPath("/contact")}>Share your brief <ArrowUpRight size={22} aria-hidden="true" /></Link></div>
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import CardLogo from "./CardLogo";
 import { logoTheme } from "./cardTheme";
 import { ArrowUpRight } from "lucide-react";
@@ -136,7 +137,7 @@ export default function SeoContent() {
                     <li key={tag}>{tag}</li>
                   ))}
                 </ul>
-                <a className="expertise-card-link" href="/contact">
+                <a className="expertise-card-link" href={publicPath("/contact")}>
                   Discuss your project{" "}
                   <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
@@ -149,7 +150,7 @@ export default function SeoContent() {
             Not sure where to start? Let&apos;s find the right fit for your
             brand.
           </p>
-          <a href="/contact">
+          <a href={publicPath("/contact")}>
             Talk to our team <ArrowUpRight size={17} aria-hidden="true" />
           </a>
         </div>

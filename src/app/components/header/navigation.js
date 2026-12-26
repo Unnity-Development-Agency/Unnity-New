@@ -1,3 +1,4 @@
+import { publicPath } from "@/lib/routes";
 import { industries } from "../../industry/industries";
 import catalogue from "../services/service-catalogue.json";
 // Change header labels and destinations here. Work items are placeholders.
@@ -65,20 +66,20 @@ export const navigation = [
     children: [
       {
         label: "Brand strategy",
-        href: "/work/brand-strategy",
+        href: publicPath("/work/brand-strategy"),
         description: "Ideas with a clear direction.",
       },
       {
         label: "Paid media",
-        href: "/work/paid-media",
+        href: publicPath("/work/paid-media"),
         description: "Campaigns built for growth.",
       },
       {
         label: "Content & creative",
-        href: "/work/creative",
+        href: publicPath("/work/creative"),
         description: "Work that makes an impression.",
       },
     ],
   },
-  { label: "Brands", href: "/brands" },
+  { label: "Brands", href: publicPath("/brands") },
 ];

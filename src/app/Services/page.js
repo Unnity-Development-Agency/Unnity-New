@@ -4,5 +4,5 @@ import { directoryMetadata } from "../components/services/service-seo";
 export const metadata = directoryMetadata();
 
 export default function Page() {
-  return <DirectoryPage />;
+  return <DirectoryPage city="Delhi" />;
 }

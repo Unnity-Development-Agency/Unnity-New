@@ -1,7 +1,8 @@
+import { managed } from "@/lib/seo";
 import PlaceholderPage, { placeholderMetadata } from "../components/PlaceholderPage";
 
-export const metadata = placeholderMetadata("Contact us", "/contact");
+export const metadata = managed("/contact", placeholderMetadata("Contact us", "/contact"));
 
 export default function Page() {
-  return <PlaceholderPage title="Contact us" />;
+  return <PlaceholderPage path="/contact" title="Contact us" />;
 }

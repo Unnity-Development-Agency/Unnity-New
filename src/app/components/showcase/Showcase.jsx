@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight, X } from "lucide-react";
@@ -236,7 +237,7 @@ export default function Showcase() {
       )}
       <div className="work-footer">
         <span aria-live="polite">Showing {visibleProjects.length} of {projects.length} projects</span>
-        <a className="work-contact" href="/contact">Your project could be next <ArrowUpRight size={18} /></a>
+        <a className="work-contact" href={publicPath("/contact")}>Your project could be next <ArrowUpRight size={18} /></a>
       </div>
       <dialog
         ref={dialog}

@@ -1,0 +1,39 @@
+{
+  "uses": {
+    "uses0Title": "Six things worth making this way",
+    "uses1Text": "AI video production makes the most sense when it gives the idea more room. These are the formats where we put it to work.",
+    "uses2Text": "Have a film in mind?"
+  },
+  "production": {
+    "production0Title": "How we make your film",
+    "production1Text": "From the first conversation to the final frame."
+  },
+  "gallery": {
+    "gallery0Title": "AI films you can judge for yourself",
+    "gallery1Text": "Brand stories and product films, from the first script to the final edit."
+  },
+  "delivery": {
+    "delivery0Title": "One film. Built for the whole campaign.",
+    "delivery1Text": "A launch film starts the story. A six-second hook earns attention. A regional voice brings it closer. We plan the versions together, so the idea holds its shape wherever it runs.",
+    "delivery2Title": "The complete story",
+    "delivery3Text": "Your approved brand or product film, finished with colour, voice and sound. The creative foundation for your website, launch presentation and campaign.",
+    "delivery4Title": "A stronger first few seconds",
+    "delivery5Text": "Reels, Shorts and paid social edits with their own opening hook, pacing and call to action. Composed for the screen, rather than simply cropped to fit.",
+    "delivery6Title": "The same idea. Closer to home.",
+    "delivery7Text": "Language, voice-over and captions adapted to the audience. Scope English, Hindi, regional or Arabic versions into the brief, with a clear review for each market.",
+    "delivery8Text": "Formats, durations and language versions are agreed before production."
+  },
+  "approach": {
+    "approach0Title": "Choose the right way to make it.",
+    "approach1Text": "The story decides the production approach. We can discuss a fully generated film or a combination of original footage, design and AI.",
+    "approach2Title": "Build the impossible",
+    "approach3Text": "Use AI for imagined environments, early product concepts and scenes that would be difficult to stage.",
+    "approach4Text": "Think: a concept launch or an unbuilt space.",
+    "approach5Title": "Keep the real details",
+    "approach6Text": "Use filmed footage or supplied assets when exact product geometry, a real demonstration or a personal performance matters.",
+    "approach7Text": "Think: a product close-up or founder interview.",
+    "approach8Title": "Bring both together",
+    "approach9Text": "Combine real products with generated settings, motion design and a considered edit for a campaign with room to explore.",
+    "approach10Text": "Think: your actual product in an imagined world."
+  }
+}

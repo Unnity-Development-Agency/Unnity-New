@@ -1,3 +1,5 @@
+import { localFaqs } from "@/app/components/services/localize.mjs";
+import { locationSlug } from "@/app/components/services/locations";
 ﻿import { notFound } from "next/navigation";
 import { cities, cityFromSlug } from "../../../components/services/cities";
 import { localize, serviceMetadata } from "../../../components/services/service-seo";
@@ -13,7 +15,7 @@ const film = {
 const catalogue = [...services, film];
 
 export function generateStaticParams() {
-  return cities.slice(1).flatMap(place => catalogue.map(({ slug }) => ({ city: place.toLowerCase(), slug })));
+  return cities.slice(1).flatMap(place => catalogue.map(({ slug }) => ({ city: locationSlug(place), slug })));
 }
 
 function resolveService(params) {
@@ -25,11 +27,7 @@ function resolveService(params) {
   if (!service.description.includes(city)) {
     service.description = service.name + " in " + city + ". " + service.description;
   }
-  service.faqs = service.faqs.filter(([, answer]) => !answer.includes("Greater Noida"));
-  service.faqs.push([
-    `How do we start a ${service.name} project in ${city}?`,
-    `Share the audience you serve in ${city}, your launch date and any existing work on ${service.capabilities[0][0].toLowerCase()}. Our New Delhi team can review the brief remotely. Confirm any site visits, travel costs and approvals before booking.`,
-  ]);
+  localFaqs(service, city);
   return service;
 }
 

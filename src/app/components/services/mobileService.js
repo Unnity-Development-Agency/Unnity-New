@@ -1,4 +1,4 @@
-import catalogue from "./service-catalogue.json";
+import catalogue from "./service-catalogue.json" with { type: "json" };
 
 export function mobileService(slug, capabilities, solutions, ...platformFaqs) {
   const item = catalogue.find(entry => entry.slug === slug);

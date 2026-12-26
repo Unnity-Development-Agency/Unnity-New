@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import { useEffect, useRef, useState } from "react";
 
 const MIME = { mp4: "video/mp4", m4v: "video/mp4", webm: "video/webm", mov: "video/quicktime", ogv: "video/ogg" };
@@ -47,7 +48,7 @@ export default function FilmPlayer({ film, className = "" }) {
           Your browser does not support this video.
         </video>
       ) : (
-        <div className="ai-film-error"><p>This film is unavailable right now.</p><a href="/contact">Ask us about this film</a></div>
+        <div className="ai-film-error"><p>This film is unavailable right now.</p><a href={publicPath("/contact")}>Ask us about this film</a></div>
       )}
     </div>
   );

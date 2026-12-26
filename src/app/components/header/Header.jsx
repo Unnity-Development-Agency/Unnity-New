@@ -1,5 +1,6 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -388,9 +389,9 @@ export default function Header() {
               })}
               <li className="mt-2 border-t border-[#0f032b]/10 pt-3 min-[1100px]:ml-4 min-[1100px]:mt-0 min-[1100px]:border-0 min-[1100px]:pt-0">
                 <Link
-                  href="/contact"
+                  href={publicPath("/contact")}
                   onClick={closeMenus}
-                  aria-current={pathname === "/contact" ? "page" : undefined}
+                  aria-current={pathname === publicPath("/contact") ? "page" : undefined}
                   className="wind-item flex min-h-10 items-center justify-center gap-2 rounded-full bg-[#2a1650] px-5 py-2.5 text-[12px] font-medium text-white transition-colors duration-200 hover:bg-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]"
                 >
                   {t("Contact us")} <ArrowUpRight size={16} />

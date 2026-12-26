@@ -8,7 +8,7 @@ import "./solution-previews.css";
 const interval = 6500;
 const number = value => String(value).padStart(2, "0");
 
-export default function SolutionShowcase({ name, items, intro }) {
+export default function SolutionShowcase({ name, items, intro, heading, label, menuLabel }) {
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -92,8 +92,8 @@ export default function SolutionShowcase({ name, items, intro }) {
   return (
     <div className="svc-container">
       <header className="svc-section-top">
-        <p className="svc-eyebrow">Our solutions</p>
-        <h2 id="solutions-heading">{name} solutions</h2>
+        <p className="svc-eyebrow">{label || "Our solutions"}</p>
+        <h2 id="solutions-heading">{heading || name + " solutions"}</h2>
         <p>{intro}</p>
       </header>
       <div ref={stage} className="solution-stage" style={{ "--duration": interval + "ms" }}>
@@ -102,7 +102,7 @@ export default function SolutionShowcase({ name, items, intro }) {
             onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}>
             <button ref={trigger} type="button" className="solution-trigger" aria-expanded={open}
               aria-controls="solution-menu" onClick={() => setOpen(value => !value)}>
-              <Layers size={16} aria-hidden="true" /> All solutions <ChevronDown size={15} aria-hidden="true" />
+              <Layers size={16} aria-hidden="true" /> {menuLabel || "All solutions"} <ChevronDown size={15} aria-hidden="true" />
             </button>
             <div className="solution-menu" id="solution-menu" hidden={!open}>
               {items.map(({ title }, index) => (

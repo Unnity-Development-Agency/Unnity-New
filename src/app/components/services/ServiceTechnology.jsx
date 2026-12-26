@@ -1,3 +1,4 @@
+import { publicPath } from "@/lib/routes";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
@@ -81,7 +82,7 @@ export default function ServiceTechnology({ service, website, logos }) {
           </div>
         ))}
       </div>
-      {website && !main && <Link className="svc-stack-link" href="/services/website-development#service-tools">View the full web development stack <ArrowUpRight size={15} aria-hidden="true" /></Link>}
+      {website && !main && <Link className="svc-stack-link" href={publicPath("/services/website-development")+"#service-tools"}>View the full web development stack <ArrowUpRight size={15} aria-hidden="true" /></Link>}
     </section>
   );
 }

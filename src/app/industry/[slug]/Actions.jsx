@@ -7,15 +7,15 @@ import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { useMarket } from "../../components/header/LocationPicker";
 import { preferredPath } from "../../components/services/preferences";
 
-export default function Actions() {
+export default function Actions({ primary, secondary }) {
   const current = useMarket(usePathname());
   return (
     <div className="industry-actions">
       <button type="button" aria-haspopup="dialog" aria-controls="quote-dialog"
         onClick={() => document.querySelector(".quote-launcher")?.click()}>
-        Get a quote <ArrowUpRight size={18} />
+        {primary} <ArrowUpRight size={18} />
       </button>
-      <Link href={preferredPath(current)}>Explore services <ArrowRight size={16} /></Link>
+      <Link href={preferredPath(current)}>{secondary} <ArrowRight size={16} /></Link>
     </div>
   );
 }

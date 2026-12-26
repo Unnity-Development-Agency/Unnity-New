@@ -249,8 +249,8 @@ export default function ServiceStrengths({ name, slug, city, content }) {
       <div className="svc-container">
         <div className="expertise-stage">
           <header className="expertise-overview">
-            <p className="svc-eyebrow">Unnity Media · {city || "Delhi NCR"}</p>
-            <h2 id="strength-why">Why choose Unnity for <span>{name}?</span></h2>
+            <p className="svc-eyebrow">{content.label || "Unnity Media · " + (city || "Delhi NCR")}</p>
+            <h2 id="strength-why">{content.heading || <>Why choose Unnity for <span>{name}?</span></>}</h2>
             {!phone && <p className="expertise-summary">{intro}</p>}
             {tools && <ul className="expertise-tools" aria-label="Development tools">
               {tools.map(tool => <li key={tool}>{tool}</li>)}
@@ -269,7 +269,7 @@ export default function ServiceStrengths({ name, slug, city, content }) {
               ))}
             </ol>
             <aside className="strength-note">
-              <strong><Lightbulb size={16} aria-hidden="true" /> Worth knowing</strong>
+              <strong><Lightbulb size={16} aria-hidden="true" /> {content.note || "Worth knowing"}</strong>
               <p>{intro}</p>
             </aside>
           </> : (

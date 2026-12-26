@@ -1,3 +1,4 @@
+import PublicOnly from "./components/PublicOnly";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "lenis/dist/lenis.css";
@@ -60,12 +61,14 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <SmoothScroll />
-        <SectionMotion />
-        <PointerAccent />
-        <Header />
+        <PublicOnly>
+          <SmoothScroll />
+          <SectionMotion />
+          <PointerAccent />
+          <Header />
+        </PublicOnly>
         {children}
-        <QuoteWidget />
+        <PublicOnly><QuoteWidget /></PublicOnly>
       </body>
     </html>
   );

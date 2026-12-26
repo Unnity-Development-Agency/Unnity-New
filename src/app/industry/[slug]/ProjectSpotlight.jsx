@@ -1,12 +1,13 @@
 "use client";
 
+import { publicPath } from "@/lib/routes";
 import Link from "next/link";
 import Image from "next/image";
 import { useRef } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import "./project-spotlight.css";
 
-export default function ProjectSpotlight({ work, industry }) {
+export default function ProjectSpotlight({ work, heading, action }) {
   const preview = useRef(null);
   const { title, image, category, caption, source, description, serviceCopy, tint } = work;
   const openPreview = () => preview.current.showModal();
@@ -14,7 +15,7 @@ export default function ProjectSpotlight({ work, industry }) {
     <section className="project-spotlight" aria-labelledby="project-heading" style={{ "--project-tint": tint }}>
       <div className="project-stage">
         <header className="project-intro">
-          <h2 id="project-heading">{industry ? `Our work in ${industry}` : "Featured website project"}</h2>
+          <h2 id="project-heading">{heading}</h2>
           <p>{caption}</p>
         </header>
         <div className="project-inner">
@@ -35,12 +36,12 @@ export default function ProjectSpotlight({ work, industry }) {
             <p>{description}</p>
             <p className="project-services">
               {serviceCopy.map(part => typeof part === "string" ? part : (
-                <Link key={part.slug} href={`/services/${part.slug}`}><strong>{part.label}</strong></Link>
+                <Link key={part.slug} href={publicPath(`/services/${part.slug}`)}><strong>{part.label}</strong></Link>
               ))}
             </p>
             <a className="project-visit" href={source} target="_blank" rel="noopener noreferrer"
-              aria-label={`Visit Work - ${title} (opens in a new tab)`}>
-              Visit Work <ArrowUpRight size={17} aria-hidden="true" />
+              aria-label={`${action} - ${title} (opens in a new tab)`}>
+              {action} <ArrowUpRight size={17} aria-hidden="true" />
             </a>
           </div>
         </div>

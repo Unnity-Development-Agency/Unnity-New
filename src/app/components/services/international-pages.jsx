@@ -1,3 +1,4 @@
+import { localFaqs } from "./localize.mjs";
 import { notFound } from "next/navigation";
 import { countryBySlug, countryCity, countryLabel } from "./locations";
 import { services } from "../../Services/[city]/services";
@@ -19,9 +20,6 @@ export function resolveInternationalService(params) {
   const service = { ...localize(source, city), city, country: country.slug, countryName };
   service.seoTitle = `${source.name} in ${city}, ${countryName}`;
   service.description = `${source.name} for businesses in ${city}, ${countryName}. ${source.description || source.summary}`.replaceAll("Delhi NCR", city);
-  if (service.faqs) {
-    service.faqs = service.faqs.filter(([question, answer]) => !/Delhi|Noida|Gurugram|Faridabad|Ghaziabad/.test(question + answer));
-    service.faqs.push([`How do you work with businesses in ${city}?`, `Our New Delhi team coordinates remotely with businesses in ${city}, ${countryName}. We agree the scope, time-zone overlap, access requirements and review schedule before work begins.`]);
-  }
+  if (service.faqs) localFaqs(service, city, countryName);
   return service;
 }

@@ -1,7 +1,7 @@
 import DirectoryPage from "../../../../Services/DirectoryPage";
 import { directoryMetadata } from "../../../../components/services/service-seo";
 import { resolveLocation } from "../../../../components/services/international-pages";
-import countries from "../../../../components/services/countries.json";
+import { countries } from "../../../../components/services/locations";
 import { locationSlug } from "../../../../components/services/locations";
 export function generateStaticParams() { return countries.flatMap(country => country.cities.map(city => ({ country: country.slug, city: locationSlug(city) }))); }
 

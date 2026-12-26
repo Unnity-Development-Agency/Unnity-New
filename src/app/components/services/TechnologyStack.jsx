@@ -26,13 +26,13 @@ function Ribbon({ logos }) {
   );
 }
 
-export default function TechnologyStack({ slug }) {
+export default function TechnologyStack({ slug, copy = {} }) {
   const logos = stacks[slug];
   return (
     <section className="svc-section tech-stack" aria-labelledby="stack-title">
       <header className={slug === "ai-generated-videos" ? "ai-section-heading" : "svc-section-top"}>
-        <h2 id="stack-title">Technology Stack Showcase</h2>
-        <p>A curated ecosystem of mobile, web, backend, cloud, design, and AI tools we use to build scalable digital products</p>
+        <h2 id="stack-title">{copy.techTitle || "Technology Stack Showcase"}</h2>
+        <p>{copy.techIntro || "A curated ecosystem of mobile, web, backend, cloud, design, and AI tools we use to build scalable digital products"}</p>
       </header>
       <div className="svc-container stack-ribbons">
         <Ribbon logos={logos.filter((_, i) => i % 2 === 0)} />

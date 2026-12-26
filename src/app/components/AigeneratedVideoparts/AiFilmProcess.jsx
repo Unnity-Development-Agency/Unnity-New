@@ -3,13 +3,7 @@
 import { useEffect, useRef } from "react";
 import "./ai-film-process.css";
 
-const STEPS = [
-  { title: "Brief & script", short: "Brief", text: "We start with the audience, the message and the job the film needs to do. Together, we shape the idea into a script with a clear story, voice and call to action." },
-  { title: "Film storyboard", short: "Storyboard", text: "The script becomes a visual plan. We establish the scenes, framing, lighting and visual references so you can see the direction before generation begins." },
-  { title: "Generation", short: "Generation", text: "We build the scenes, test variations and refine the details. Each shot is selected for how it serves the story, with attention to product accuracy, visual consistency and movement." },
-  { title: "Edit, grade & sound", short: "Post-production", text: "Selected shots become a film through pacing, colour, voice-over, music and sound design. We bring the images together into a consistent, finished piece." },
-  { title: "Release", short: "Release", text: "After your final review, we prepare the approved film for its destinations. Aspect ratios, cutdowns, captions and language versions follow the agreed campaign requirements." },
-];
+import { STEPS } from "./production.mjs";
 
 const clamp = value => Math.max(0, Math.min(1, value));
 const ease = value => value * value * (3 - 2 * value);
@@ -21,7 +15,9 @@ const SCENES = [
   { id: 2860, position: "50% 50%" },
 ];
 
-export default function AiFilmProcess() {
+import filmText from "./film-text.json";
+
+export default function AiFilmProcess({ copy = {} }) {
   const root = useRef(null);
   const viewport = useRef(null);
   const stars = useRef(null);
@@ -138,13 +134,13 @@ export default function AiFilmProcess() {
           {Array.from({ length: 36 }, (_, index) => <i key={index} style={{ left: `${(index * 37 + 11) % 100}%`, top: `${(index * 61 + 7) % 100}%`, opacity: 0.15 + (index % 5) * 0.09, width: index % 6 === 0 ? 2 : 1, height: index % 6 === 0 ? 2 : 1 }} />)}
         </div>
         <header className="ai-process-heading">
-          <h2 id="ai-process-heading">How we make your film</h2>
-          <p>From the first conversation to the final frame.</p>
+          <h2 id="ai-process-heading">{copy.production0Title || filmText.production.production0Title}</h2>
+          <p>{copy.production1Text || filmText.production.production1Text}</p>
         </header>
         <ol className="ai-process-stages">
           {STEPS.map((step, index) => <li className="ai-process-step" ref={element => { steps.current[index] = element; }} key={step.title}>
             <span className="ai-process-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-            <h3>{step.title}</h3><p>{step.text}</p>
+            <h3>{copy["filmStep"+index+"Title"] || step.title}</h3><p>{copy["filmStep"+index+"Text"] || step.text}</p>
           </li>)}
         </ol>
         <nav className="ai-process-navigation" aria-label="Film production stages">

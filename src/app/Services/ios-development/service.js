@@ -1,4 +1,4 @@
-import { mobileService } from "../../components/services/mobileService";
+import { mobileService } from "../../components/services/mobileService.js";
 
 export const service = mobileService(
   "ios-development",

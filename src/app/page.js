@@ -1,3 +1,5 @@
+import PageSchema from "@/app/components/PageSchema";
+import { managed } from "@/lib/seo";
 import { site } from "./site";
 import GatewayExperience from "./components/services/GatewayExperience";
 import Services from "./components/services/Services";
@@ -12,23 +14,11 @@ import Footer from "./components/Footer";
 import SeoContent from "./components/SeoContent";
 import "./home-refresh.css";
 
+export const metadata = managed("/", { title: { absolute: site.title }, description: site.description, openGraph: { title: site.title, siteName: site.name, type: "website" } });
+
 export default function Home() {
   return (
     <main id="main-content" className="home-page" tabIndex={-1}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: site.name,
-            description: site.description,
-            ...(site.url
-              ? { url: site.url, "@id": `${site.url}/#organization` }
-              : {}),
-          }).replace(/</g, "\\u003c"),
-        }}
-      />
       <GatewayExperience introduction={<AboutUnnity />} services={<Services />}>
         <LegacyHero />
       </GatewayExperience>
@@ -38,6 +28,7 @@ export default function Home() {
       <ClientsSay />
       <FAQ />
       <SeoContent />
+      <PageSchema path="/" />
       <Footer />
     </main>
   );

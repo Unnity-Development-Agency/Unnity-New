@@ -63,6 +63,9 @@ export function ServiceSolutions({ service }) {
     >
       <SolutionShowcase
         name={service.name}
+        heading={service.copy?.solutionsTitle}
+        label={service.copy?.solutionsLabel}
+        menuLabel={service.copy?.solutionsMenu}
         items={items}
         intro={solutionsIntro || service.intro}
       />
@@ -75,13 +78,11 @@ export function ServiceFAQ({ service }) {
     <section className="svc-section svc-faq">
       <div className="svc-container">
         <header className="svc-section-top">
-          <p className="svc-eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-          <h2>{service.name} FAQs</h2>
+          <p className="svc-eyebrow">{service.copy?.faqLabel || "FREQUENTLY ASKED QUESTIONS"}</p>
+          <h2>{service.copy?.faqTitle || service.name + " FAQs"}</h2>
           <p>
-            What to know about {service.name.toLowerCase()}, project scope and
-            working together.
+            {service.copy?.faqIntro || "What to know about " + service.name.toLowerCase() + ", project scope and working together."}
           </p>
-          mnmnj
         </header>
         <div className="svc-faq-centred">
           {service.faqs.map(([question, answer]) => (
@@ -106,32 +107,33 @@ export function ServiceCTA({
   country,
   name = "your next project",
   slug = "services",
+  copy = {},
 }) {
   return (
     <section className="svc-section svc-cta" id="service-enquiry">
       <div className="svc-container svc-cta-band">
         <div>
-          <p className="svc-eyebrow">LET’S MAKE IT HAPPEN</p>
+          <p className="svc-eyebrow">{copy.contactLabel || "LET’S MAKE IT HAPPEN"}</p>
           <h2>
-            {slug === "services"
+            {copy.contactTitle || (slug === "services"
               ? "Discuss your project"
-              : `Discuss your ${name} project`}
+              : `Discuss your ${name} project`)}
           </h2>
-          <p>Share the challenge. We’ll help shape the next step.</p>
+          <p>{copy.contactText || "Share the challenge. We’ll help shape the next step."}</p>
         </div>
         <div className="svc-cta-contact">
           <a
             className="primary-cta"
             href={`mailto:sayam@unnity.in?subject=${encodeURIComponent(`${name} enquiry in ${city || "Delhi"}`)}&body=${encodeURIComponent(`Hi Unnity Media,\n\nI would like to discuss ${name}.\n\nBusiness / website:\nWhat we need:\nTarget date:\nBudget range:\n`)}`}
           >
-            Let’s talk <ArrowUpRight size={20} aria-hidden="true" />
+            {copy.contactButton || "Let’s talk"} <ArrowUpRight size={20} aria-hidden="true" />
           </a>
           {/* <a href="tel:+919910187451">+91 99101 87451</a> */}
           <a
             className="svc-text-link"
             href="https://calendly.com/sayam-unnity/30min"
           >
-            Book a conversation <ArrowUpRight size={16} aria-hidden="true" />
+            {copy.book || "Book a conversation"} <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
         <div className="svc-cta-bottom">
@@ -146,7 +148,7 @@ export function ServiceCTA({
               (slug === "services" ? "#directory" : "")
             }
           >
-            All services <ArrowUpRight size={14} aria-hidden="true" />
+            {copy.directoryLink || "All services"} <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
         </div>
       </div>
@@ -155,14 +157,16 @@ export function ServiceCTA({
 }
 
 export function ServiceReasons({ service }) {
+  const copy = service.copy || {};
+  const content = localize(strengths[service.slug], service.city);
   return (
     <>
-      <TechnologyStack slug={service.slug} />
+      <TechnologyStack copy={copy} slug={service.slug} />
       <ServiceStrengths
         city={service.city}
         name={service.name}
         slug={service.slug}
-        content={localize(strengths[service.slug], service.city)}
+        content={{ ...content, label:copy.whyLabel, note:copy.whyNote, heading:copy.whyTitle, intro:copy.whyIntro || content.intro, points:content.points.map((p,i) => ({...p,title:copy["reason"+i+"Title"] || p.title,copy:copy["reason"+i+"Text"] || p.copy})) }}
       />
     </>
   );

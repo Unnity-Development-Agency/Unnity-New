@@ -1,5 +1,5 @@
 import { notFound, redirect } from "next/navigation";
-import countries from "../../../components/services/countries.json";
+import { countries } from "../../../components/services/locations";
 import { countryBySlug, cityPath } from "../../../components/services/locations";
 export function generateStaticParams() { return countries.map(({ slug }) => ({ country: slug })); }
 export default async function Page({ params }) {

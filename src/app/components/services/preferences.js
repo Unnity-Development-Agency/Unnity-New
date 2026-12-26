@@ -1,5 +1,6 @@
+import { internal } from "@/lib/routes";
 import { languages } from "./languages";
-import countries from "./countries.json";
+import { countries } from "./locations";
 import { cities, cityFromSlug, cityPath, countryBySlug, countryCity, locationSlug } from "./locations";
 
 export const markets = [{ name: "India", slug: "india", cities }, ...countries];
@@ -18,7 +19,7 @@ export function preferenceValue({ market, city, language }) {
 }
 
 export function serviceRoute(pathname) {
-  const [, base, first, second, third] = pathname.split("/");
+  const [, base, first, second, third] = internal(pathname).split("/");
   if (base?.toLowerCase() !== "services") return null;
   const country = countryBySlug(first);
   if (country) return { market: country, city: countryCity(country, second) || country.cities[0], slug: third };

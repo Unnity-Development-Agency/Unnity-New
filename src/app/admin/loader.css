@@ -1,0 +1,68 @@
+.studio-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 100svh;
+  background: #fff;
+  color: #292638;
+  font:
+    500 15px var(--font-geist-sans),
+    sans-serif;
+  letter-spacing: -0.3px;
+}
+.studio-loading svg {
+  width: 92px;
+}
+.studio-loading.mini {
+  min-height: 0;
+  flex-direction: row;
+  gap: 7px;
+  font-size: 13px;
+  background: transparent;
+  color: inherit;
+}
+.studio-loading.mini svg {
+  width: 28px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .studio-loading .fox {
+    transform-origin: 50px 49px;
+    animation: fox-bob 1.6s ease-in-out infinite;
+  }
+  .studio-loading .fox-eyes {
+    transform-origin: 50px 38px;
+    animation: fox-blink 2.6s infinite;
+  }
+  .studio-loading .fox-shadow {
+    transform-origin: center;
+    animation: fox-shade 1.6s ease-in-out infinite;
+  }
+  @keyframes fox-bob {
+    0%,
+    100% {
+      transform: translateY(1px) rotate(-4deg);
+    }
+    50% {
+      transform: translateY(-6px) rotate(5deg);
+    }
+  }
+  @keyframes fox-blink {
+    0%,
+    42%,
+    49%,
+    100% {
+      transform: scaleY(1);
+    }
+    46% {
+      transform: scaleY(0.08);
+    }
+  }
+  @keyframes fox-shade {
+    50% {
+      transform: scaleX(0.68);
+      opacity: 0.55;
+    }
+  }
+}
