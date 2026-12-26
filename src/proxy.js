@@ -17,7 +17,7 @@ export function proxy(request) {
     url.pathname = publicPath(redirect.target);
     return NextResponse.redirect(url, 308);
   }
-  if ((original === "/admin" || original.startsWith("/admin/")) && process.env.NODE_ENV === "production") return new NextResponse(null, { status: 404 });
+  if (original === "/admin" || original.startsWith("/admin/")) return NextResponse.next();
   url.pathname = internal(original);
   const canonical = publicPath(url.pathname);
   if (original !== canonical) {

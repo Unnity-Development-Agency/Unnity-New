@@ -21,6 +21,7 @@ export default function PageEditor(props) {
   const [page, setPage] = useState(null);
   const [error, fail] = useState("");
   useEffect(() => {
+    if (data.preview) return;
     const controller = new AbortController();
     apiRequest("cms/page?scope=" + scope + "&path=" + encodeURIComponent(path), {
       signal: controller.signal,
@@ -34,7 +35,12 @@ export default function PageEditor(props) {
         if (!controller.signal.aborted) fail(e.message);
       });
     return () => controller.abort();
-  }, [path, data.revision, scope]);
+  }, [path, data.revision, scope, data.preview]);
+  if (data.preview) return <div className="grid gap-3 py-4">
+    <label>Page name<input className="block w-full rounded-lg border p-3" readOnly value={row.name}/></label>
+    {row.description && <label>Summary<textarea className="block w-full rounded-lg border p-3" readOnly rows={4} value={row.description}/></label>}
+    <p>Editable page sections require the CMS.</p>
+  </div>;
   if (error) return <p role="alert">{error}</p>;
   if (!page)
     return (

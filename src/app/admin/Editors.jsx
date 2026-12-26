@@ -15,7 +15,7 @@ const tabs = [
   [Globe2,"GEO"],
   [ScanSearch,"AEO"],
 ];
-function Actions({ reset }) {
+function Actions({ reset, disabled }) {
   return (
     <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-4">
       {reset && (
@@ -27,7 +27,7 @@ function Actions({ reset }) {
           Restore defaults
         </button>
       )}
-      <button className="ml-auto flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2 font-medium text-white hover:bg-zinc-700">
+      <button disabled={disabled} className="ml-auto flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2 font-medium text-white hover:bg-zinc-700">
         <Save size={16} />
         Save &amp; Continue
       </button>
@@ -149,7 +149,7 @@ export function SeoEditor({ data, row, place, choose, save, ask, setDirty }) {
           </button>
         ))}
       </div>
-      <SeoTools {...{path,tab,options,update,ask}} revision={data.revision} live={{...live,title,description}}/>
+      {data.preview ? (["Schema", "GEO", "AEO"].includes(tab) && <p className="seo-box">These settings require the CMS.</p>) : <SeoTools {...{path,tab,options,update,ask}} revision={data.revision} live={{...live,title,description}}/>}
       <div className="tab-panel" hidden={tab !== "Search"}>
         <label className={label}>
           <span>
@@ -256,8 +256,7 @@ export function SeoEditor({ data, row, place, choose, save, ask, setDirty }) {
           <option value="">Inherit</option><option value="summary">Summary</option><option value="summary_large_image">Large image</option>
         </Dropdown></label>
       </div>
-      <Actions
-        reset={tab==="Schema" ? undefined : () => {
+      <Actions disabled={data.preview} reset={tab==="Schema" ? undefined : () => {
           ask({
             title: "Restore defaults?",
             text: "Remove all custom SEO settings for this page.",
