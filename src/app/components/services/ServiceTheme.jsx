@@ -1,12 +1,15 @@
 import Image from "next/image";
 import "./service-theme.css";
 
-// The shared header and footer sit outside main. Scope their colour to this
-// route so navigating away restores the site palette without client effects.
+// Cached pages can retain their styles. Match only the current route's header.
 export default function ServiceTheme({ theme }) {
+  if (!/^[a-z0-9-]+$/.test(theme.slug)) return null;
   return (
     <style>{`
-      body:has(main.service-themed) {
+      body:has(.wind-header[data-service-slug="${theme.slug}"]) {
+        ${theme.family === "google" ? "--service-nav-light: linear-gradient(100deg, #4285f42b, #ea433511 35%, #fbbc0412 64%, #34a85324);" : ""}
+        --service-nav-hue: ${theme.style["--hero-hue"]};
+        --service-nav-accent: ${theme.style["--hero-highlight"]};
         --service-shell: color-mix(in srgb, ${theme.style["--hero-ink"]} 63%, #070d20);
       }
     `}</style>
@@ -27,7 +30,7 @@ export function ServiceMark({ mark }) {
           </filter>
         </svg>
       )}
-      <Image className={"service-mark-" + mark.id} src={mark.src} alt="" unoptimized width={38} height={38} />
+      <Image className={"service-mark-" + mark.id} src={mark.src} alt="" loading="eager" unoptimized width={38} height={38} />
     </>
   );
 }

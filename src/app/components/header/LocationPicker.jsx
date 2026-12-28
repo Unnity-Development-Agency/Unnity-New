@@ -24,7 +24,7 @@ export function useMarket(pathname) {
   const saved = parsePreference(useSyncExternalStore(subscribe, snapshot, () => ""));
   const route = serviceRoute(pathname);
   const active = route || saved || { market: markets[0], city: "Delhi" };
-  return { saved: Boolean(saved), market: active.market, city: active.city, language: saved?.language || "en" };
+  return { serviceSlug: route?.slug, saved: Boolean(saved), market: active.market, city: active.city, language: saved?.language || "en" };
 }
 
 function Flag({ market }) {

@@ -1,5 +1,22 @@
-body:has(main.service-themed) .wind-header[data-particle-theme="true"] .wind-surface {
-  background-color: var(--service-shell, #170c37);
+/* Use the hero hue over neutral charcoal, with a little more light at the logo. */
+.wind-header[data-particle-theme="true"][data-service-slug] {
+  --nav-base: color-mix(in srgb, #15151b 83%, var(--service-nav-hue, #170c37));
+  --nav-edge: color-mix(in srgb, var(--service-nav-hue, #170c37) 16%, transparent);
+}
+.wind-header[data-particle-theme="true"][data-service-slug] .wind-surface {
+  background-color: var(--nav-base);
+  background-image: var(--service-nav-light, linear-gradient(105deg, var(--nav-edge), transparent 38%));
+  border-color: color-mix(in srgb, var(--service-nav-accent, white) 14%, transparent);
+  box-shadow: inset 0 1px 0 #ffffff0a, 0 6px 22px #080b181a;
+}
+.wind-header[data-particle-theme="true"][data-service-slug] .services-nav-entry > :is(a,button):hover {
+  background: var(--nav-edge);
+}
+@media (max-width: 1099px) {
+  .wind-header[data-particle-theme="true"][data-service-slug] #primary-navigation {
+    background: var(--nav-base);
+    border-color: var(--nav-edge);
+  }
 }
 .service-themed .service-mark-meesho,
 .service-themed .service-mark-blinkit { filter: url(#service-mark); }
@@ -88,3 +105,64 @@ main.service-themed .svc-section.svc-cta .svc-cta-band {
 }
 .service-themed :is(.solution-stage, .svc-cta-contact, .ai-video-closing) .primary-cta:hover { background: var(--service-shell); }
 .service-themed :is(a, button, summary):focus-visible { outline-color: var(--hero-ink); }
+
+/* Google products share a four-colour identity and keep their own product marks. */
+.service-themed[data-palette="google"] {
+  --google-line: linear-gradient(90deg, #4285f4 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75%);
+  --google-wash: radial-gradient(ellipse at 0% 100%, #4285f417, transparent 52%),
+    radial-gradient(ellipse at 100% 0%, #34a85317, transparent 50%);
+}
+.service-themed[data-palette="google"] .svc-geo.svc-hero-studio {
+  --hero-title: #202124;
+  --hero-body: #464c55;
+  background:
+    radial-gradient(ellipse at 60% 16%, #4285f440, transparent 33%),
+    radial-gradient(ellipse at 96% 20%, #ea433531, transparent 26%),
+    radial-gradient(ellipse at 98% 83%, #fbbc0448, transparent 30%),
+    radial-gradient(ellipse at 57% 85%, #34a85333, transparent 32%),
+    linear-gradient(105deg, white 17%, #f4f8ff 68%, white);
+}
+.service-themed[data-palette="google"] .svc-hero-copy .svc-eyebrow::after {
+  content: "";
+  width: 64px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--google-line);
+}
+.service-themed[data-palette="google"] .svc-hero-notes span::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--step-colour, #4285f4);
+}
+.service-themed[data-palette="google"] :is(.svc-hero-notes span, .svc-process-story li):nth-child(2) { --step-colour: #ea4335; }
+.service-themed[data-palette="google"] :is(.svc-hero-notes span, .svc-process-story li):nth-child(3) { --step-colour: #fbbc04; }
+.service-themed[data-palette="google"] :is(.svc-hero-notes span, .svc-process-story li):nth-child(4) { --step-colour: #34a853; }
+.service-themed[data-palette="google"] .svc-process-copy span { box-shadow: inset 0 -3px var(--step-colour, #4285f4); }
+.service-themed[data-palette="google"] .solution-position span::before { background: var(--google-line); }
+.service-themed[data-palette="google"] .tech-stack::before { background: var(--google-wash); }
+.service-themed[data-palette="google"] :is(.svc-section-top, .svc-cta-band) h2::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 3px;
+  margin: 15px auto 0;
+  background: var(--google-line);
+  border-radius: 2px;
+}
+@media (min-width: 761px) {
+  .service-themed[data-palette="google"] .svc-cta-band h2::after { margin-left: 0; }
+}
+@media (max-width: 899px) {
+  .service-themed[data-palette="google"] .svc-geo.svc-hero-studio {
+    background:
+      linear-gradient(white 9%, #ffffffea 32%, transparent 64%),
+      radial-gradient(ellipse at 8% 64%, #4285f43d, transparent 42%),
+      radial-gradient(ellipse at 91% 56%, #ea433533, transparent 35%),
+      radial-gradient(ellipse at 90% 94%, #fbbc0442, transparent 33%),
+      radial-gradient(ellipse at 5% 93%, #34a85335, transparent 37%), white;
+  }
+}

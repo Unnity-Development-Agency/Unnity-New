@@ -200,6 +200,7 @@ export default function Header() {
       <header
         ref={root}
         data-particle-theme={true}
+        data-service-slug={current.serviceSlug}
         dir="ltr"
         data-hidden={hideHeader}
         aria-hidden={hideHeader || undefined}

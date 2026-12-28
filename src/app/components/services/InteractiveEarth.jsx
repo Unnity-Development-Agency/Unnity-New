@@ -118,7 +118,7 @@ export default function InteractiveEarth({ logos, view, camera, city, point }) {
               ...origin, "--x": x + "cqw", "--y": y + "cqw",
               animationDelay: -(index * 1.4 + 2.2) + "s", animationDuration: logos.length * 1.4 + "s",
             }}>
-              <Image src={src} unoptimized width={24} height={24} alt="" />
+              <Image src={src} loading="eager" unoptimized width={24} height={24} alt="" />
             </span>
           );
         })}

@@ -24,7 +24,7 @@ export default function ServiceLayout({ service: source, children }) {
   const service = withPageCopy(localService(source));
   const theme = heroTheme(service);
   const { copy } = service;
-  return <><main id="main-content" tabIndex={-1} className="svc-page service-themed" style={theme.style} data-scene="letter">
+  return <><main id="main-content" tabIndex={-1} className="svc-page service-themed" style={theme.style} data-palette={theme.family} data-scene="letter">
     <ServiceTheme theme={theme} />
     <section className="svc-hero svc-geo svc-hero-letter svc-hero-studio">
       <div className="svc-container svc-hero-content"><nav className="svc-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href={cityPath(service.city, "", service.country)}>{copy.breadcrumb || "Services in " + (service.city || "Delhi")}</Link><span>/</span>{service.parent && <><Link href={parentHref(service)}>{service.parent}</Link><span>/</span></>}<span aria-current="page">{copy.breadcrumbName || service.name}</span></nav>
