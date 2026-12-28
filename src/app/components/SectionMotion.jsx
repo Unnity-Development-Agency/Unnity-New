@@ -34,7 +34,7 @@ const CONTENT = [
 const targets = [
   CARDS, CONTENT, ".service-hover-card", ".directory-card", ".svc-section-top",
   ".svc-faq details", ".svc-process-copy", ".svc-process-story figure",
-  ".solution-stage", ".expertise-overview", ".strength-note", ".local-brief > div",
+  ".solution-stage", ".expertise-overview", ".strength-note",
   ".svc-cta-band", ".industry-copy > *", ".industry-marketing :is(h2,p,li)",
   "main :is(h1,h2,h3,p,article,details)", "main footer h3",
 ].join(", ");

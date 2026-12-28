@@ -335,7 +335,11 @@ function ContactItem({ icon, children }) {
 }
 
 /* ---------- Footer ---------- */
-export default function Footer({ city, country }) {
+export default function Footer({ city, country, serviceNavigation }) {
+  const services = serviceNavigation
+    ? [...serviceNavigation.related.map(item => ({ label: item.name, href: item.href })),
+        ...SERVICES.filter(item => !serviceNavigation.related.some(r => r.href === item.href) && !item.href.endsWith("/"+serviceNavigation.slug))].slice(0,6)
+    : SERVICES;
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
   const [time, setTime] = useState("");
@@ -382,7 +386,7 @@ export default function Footer({ city, country }) {
   return (
     <footer
       ref={ref}
-      style={{ fontFamily: FONT, backgroundColor: "#160B30" }}
+      style={{ fontFamily: FONT, backgroundColor: "var(--service-shell, #160B30)" }}
       className="relative isolate overflow-hidden text-white"
     >
       <style>{`
@@ -426,7 +430,7 @@ export default function Footer({ city, country }) {
           <div {...rv(1)}>
             <ColumnTitle>Services</ColumnTitle>
             <ul>
-              {SERVICES.map((s) => (
+              {services.map((s) => (
                 <li key={s.label}>
                   <FooterLink href={cityPath(city, s.href.split("/").pop(), country)}>{s.label}</FooterLink>
                 </li>
@@ -448,7 +452,21 @@ export default function Footer({ city, country }) {
           <div {...rv(3)}>
             <ColumnTitle>Served Countries</ColumnTitle>
             <ul>
-              {COUNTRIES.map((c) => (
+              {serviceNavigation ? [
+                { name: country ? (country === "united-arab-emirates" ? "UAE" : serviceNavigation.current) : "India", country, cities: serviceNavigation.places.map(p => p.city) },
+                ...serviceNavigation.destinations,
+              ].map(market => (
+                <li key={market.name}>
+                  <details className="text-[14px] text-white/75">
+                    <summary className="cursor-pointer py-1.5 hover:text-white">{market.name}</summary>
+                    <ul className="max-h-48 overflow-auto pl-4">
+                      {market.cities.map(place => <li key={place}>
+                        <a className="block py-1.5 hover:text-white" href={cityPath(place, serviceNavigation.slug, market.country)}>{place}</a>
+                      </li>)}
+                    </ul>
+                  </details>
+                </li>
+              )) : COUNTRIES.map((c) => (
                 <li key={c}>
                   <span className="inline-block py-1.5 text-[14px] leading-[1.5] text-white/65">
                     {c}

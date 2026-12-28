@@ -1,7 +1,7 @@
 import { projectScope } from "./project-scope.js";
 import { playbooks } from "./service-playbooks.mjs";
 import { marketExample, targetsIndia } from "./market-plan.mjs";
-const briefs = {
+export const briefs = {
   Delhi: {
     example: "A retailer in Lajpat Nagar taking orders across Delhi",
     goal: "Separate in-store visits from delivery orders. Ask for a PIN code before promising delivery, and give shoppers who want to visit a clear route to the store.",
@@ -42,28 +42,9 @@ const briefs = {
 };
 
 export function localIntro(city, country) {
-  const sample = marketExample(city, country);
-  if (sample)
-    return (
-      sample.title +
-      " might receive a request like this. “" +
-      sample.question +
-      "” " +
-      sample.decision
-    );
-  if (!briefs[city])
-    return (
-      "Explore marketing, creative and development services for businesses in " +
-      city +
-      "."
-    );
-  const { example, goal } = briefs[city];
-  return (
-    "Explore strategy, advertising, content and development with our New Delhi team. Example brief: " +
-    example +
-    ". " +
-    goal
-  );
+  const location = country ? city + ", " + country.replaceAll("-", " ").replace(/\b\w/g, c => c.toUpperCase()) : city;
+  return "Our New Delhi team works with businesses in " + location +
+    " to plan campaigns, build websites and measure enquiries and sales.";
 }
 
 const localActions = {
@@ -129,7 +110,7 @@ const localActions = {
   },
 };
 
-const retail = {
+export const retail = {
   Delhi: {
     example: "A Delhi seller dispatching orders from Karol Bagh",
     goal: "Separate fast-moving products from items that need replenishment. Check how late an order can arrive and still leave the warehouse that day.",
@@ -162,67 +143,241 @@ const retail = {
   },
 };
 
+// Pair each local customer question with the work this service would involve.
+const serviceResponses = {
+  "creative-communication":
+    "Open the ad with that question. Show the answer in one image and let the viewer try the next step.",
+  "content-marketing":
+    "Write a short guide that answers this first, then walk through one request the business could fulfil and one it would have to decline.",
+  "reputation-management":
+    "Look for reviews where the customer expected a different answer. Draft a reply that explains the options and names who can help.",
+  "brand-consultation":
+    "Ask sales and operations to answer separately. Use what both teams can promise as the starting point for the brand message.",
+  "brand-identity-design":
+    "Try the new type and colours on a mobile service card. Can a customer spot the answer and the booking link at a glance?",
+  "ai-generated-videos":
+    "Storyboard a short film around the request. Use AI for the opening concept and approved footage to show exactly what the customer gets.",
+  "google-ads":
+    "Group searches with this intent into one ad group. Check whether the landing page answers the question before asking for a phone number.",
+  "meta-ads":
+    "Test a click-to-message ad against a short lead form. Count how many people give the team enough detail to confirm the request.",
+  "linkedin-ads":
+    "Adapt the request for a company buyer. Test a procurement audience and ask about quantity, approval and repeat orders.",
+  "amazon-ads":
+    "Identify one item the customer could order by post. Keep searches for local visits and appointments out of the product campaign.",
+  "chatgpt-ads":
+    "Use this conversation to assess whether a sponsored offer fits the question. Prepare a page that explains eligibility before asking for details.",
+  "snapchat-ads":
+    "Put the question on the first vertical frame. Show the answer with the sound off and end with a single swipe action.",
+  "seo-optimization":
+    "Check which page appears for searches like this. Put the answer near the top and link to the relevant service.",
+  "social-media-marketing":
+    "Turn the answer into a pinned post. Give the inbox team a follow-up question for cases that need confirmation.",
+  "influencer-marketing":
+    "Ask a local creator to try the request in person and show where they needed help. Give the post its own enquiry link.",
+  "ugc-video":
+    "Have a customer record the steps on their phone, including the moment they find out whether the request is possible.",
+  "vox-pop-videos":
+    "Ask passers-by what information they would need before booking. Cut together contrasting answers with permission.",
+  "brand-generated-content":
+    "Film a team member answering the question with a real example. Save a shorter cut for direct messages.",
+  "social-performance-combo":
+    "Compare two organic answers, then promote the one that brings in more requests the team can actually fulfil.",
+  "video-production":
+    "Film the handover from the customer’s point of view. Include the confirmation step and a close-up of the finished work.",
+  "website-development":
+    "Put the answer beside the enquiry button. Let customers send their requirements without repeating the details on a second page.",
+  "app-development":
+    "Prototype a request screen followed by a status update. Let customers change their details while confirmation is pending.",
+  "react-native-development":
+    "Build one request flow for both platforms. Check that a saved draft survives switching apps on iOS and Android.",
+  "ios-development":
+    "Test opening the request from a notification on iPhone. Return the customer to the right screen after sign-in.",
+  "android-development":
+    "Try the form on a budget Android phone. Check that using Back or losing the connection preserves the customer’s answers.",
+  "ui-ux-design":
+    "Give someone this task on a phone. Watch where they hesitate before choosing an option or asking for help.",
+  "frontend-development":
+    "Build an accessible options panel that updates the summary as the customer changes their selection.",
+  "backend-development":
+    "Check availability on the server before confirming. Send the same request twice to verify the team receives one record.",
+  "authentication-api-development":
+    "Let a customer sign in midway through the request. Check that only the right account can reopen the saved details.",
+  "threejs-development":
+    "Mock up a rotating product view to show a detail that matters to the decision. Offer a still image on slower devices.",
+  "shopify-development":
+    "Show available options on the Shopify product page. Route custom requests to staff before taking payment.",
+  "woocommerce-development":
+    "Check the WooCommerce cart with an eligible item and a custom order. Make sure any restrictions appear before payment.",
+  "wix-development":
+    "Add a Wix enquiry form beside the answer. Confirm that staff receive the selected service with the visitor’s message.",
+  "ai-chatbot-development":
+    "Give the bot an approved answer and a clear reason to hand off. Test a request that needs a staff member to confirm availability.",
+  "ai-powered-website-development":
+    "Use the visitor’s wording to suggest a relevant service page. Show the source and let them correct the suggestion.",
+  "google-my-business-audit":
+    "Compare the profile’s hours, service area and contact options with what staff can offer this customer.",
+  "gmb-suspension-recovery":
+    "Check where service actually takes place. Gather evidence of the operating address and service model for the profile appeal.",
+  "gmb-account-restriction-fix":
+    "Identify the account responsible for the listing customers use. Review its access and restriction notice before requesting a review.",
+  "gmb-verification-fix":
+    "Prepare evidence showing who operates the business and how this service is provided for the available verification method.",
+  "gmb-listing-not-showing":
+    "Test a branded Maps search near the customer’s location. Check publication status before investigating search visibility.",
+  "duplicate-listing-ownership-fix":
+    "Follow both Maps results to see which reaches the right team. Document ownership and reviews before requesting a correction.",
+  "gmb-rejected-updates-fix":
+    "Compare the rejected profile edit with the public service page. Collect supporting evidence for the disputed detail.",
+  "website-audit":
+    "Follow the journey from the homepage to a confirmed enquiry. Record the first point where the visitor has to guess.",
+  "website-speed-core-web-vitals-audit":
+    "Time how soon the answer appears on a slow phone. Check whether the contact button moves while images load.",
+  "mobile-responsive-website-audit":
+    "Try submitting the request with the mobile keyboard open. Check for hidden fields and buttons covered by sticky navigation.",
+  "technical-seo-indexing-audit":
+    "Inspect the page that answers this question. Check its canonical URL, indexing directives and links from the service directory.",
+  "broken-links-redirect-audit":
+    "Open an older link to this service. Trace each redirect and check that the final page still answers the original question.",
+  "website-security-ssl-audit":
+    "Check the secure connection from the landing page through form submission, including any embedded booking tools.",
+  "website-forms-conversion-audit":
+    "Submit a test enquiry and compare the confirmation screen with the details that arrive in the team inbox.",
+  "analytics-conversion-tracking-audit":
+    "Trace a successful submission into analytics. Reload the confirmation page to check that the enquiry is counted once.",
+  "website-accessibility-audit":
+    "Use a keyboard and screen reader to find the answer, correct an invalid field and hear the submission confirmation.",
+  "local-seo-location-pages-audit":
+    "Check whether the city page explains local availability and sends the visitor to the team that handles this request.",
+  "geo-ai-search-visibility-audit":
+    "Compare AI search answers with published service terms. Note which sources support the answer and where details are missing.",
+  "content-structured-data-audit":
+    "Compare the visible answer with the service information in structured data. Flag conflicting details or unsupported claims.",
+  "ecommerce-checkout-audit":
+    "Take a sample order through checkout. Check when the buyer first sees eligibility, fees and the final total.",
+  "website-maintenance":
+    "Keep this request as a monthly test. Check the service page, contact route and confirmation after each release.",
+  "website-updates-plugin-maintenance":
+    "Run the same enquiry on staging before and after plugin updates. Compare the emails and saved fields.",
+  "website-backup-restore-support":
+    "Restore a backup in isolation and verify that the service page, form settings and a sample enquiry are recoverable.",
+  "website-bug-fixes-technical-support":
+    "Replay the customer’s steps on the affected device. Save a repeatable test for the point where the journey broke.",
+  "website-uptime-error-monitoring":
+    "Monitor the service page and a test submission separately so staff know when the form fails even if the page loads.",
+  "website-security-maintenance":
+    "Review who can access enquiry records. Confirm that routine security updates leave the public contact form usable.",
+  "website-content-product-updates":
+    "Update the answer across the service page, FAQ and confirmation email. Check each version against the latest staff guidance.",
+  "website-performance-maintenance":
+    "Track how quickly the booking controls respond after each content release. Investigate slowdowns before the next update.",
+  "ongoing-seo-geo-maintenance":
+    "Review search queries and AI answers each month. Refresh the source page when customers start asking for different details.",
+  "hosting-domain-ssl-support":
+    "Check that the domain, certificate and enquiry email still work together after a hosting change.",
+};
+
 export function briefText(city, service) {
   const { slug, country, name } = service;
+  const plan = playbooks[slug];
   const sample = marketExample(city, country);
-  if (targetsIndia(slug, country))
+  const domestic = !country && briefs[city];
+  if (!plan || (!sample && !domestic)) {
     return {
-      briefTitle: "Selling in India from " + city,
-      focusTitle: "Where will customers receive the product?",
-      focus:
-        "Your team can manage the project remotely. The delivery area for this campaign is in India. Confirm the seller account, eligible products and fulfilment partner before booking media.",
-      action: playbooks[slug].action,
-      measure: playbooks[slug].metric,
-      quoteTitle: "What affects the quote?",
-      quote: projectScope[slug],
-    };
-  if (sample)
-    return {
-      briefTitle: sample.title,
-      focusTitle: sample.question,
-      focus: sample.decision,
-      outcome: sample.measure,
-      action: playbooks[slug]?.action,
-      measure: playbooks[slug]?.metric || sample.measure + ".",
-      quoteTitle: "How to compare " + name + " proposals",
-      quote: projectScope[slug],
-    };
-  if (service.country || !briefs[city])
-    return {
-      briefTitle: service.name + " for your market",
+      briefTitle: name + " for your market",
       focusTitle: "Remote collaboration",
       focus:
-        "Our New Delhi team coordinates research, delivery and reviews remotely. We agree your target audience, service area, time-zone overlap and local requirements before starting.",
+        "Tell our New Delhi team which customers you serve and what they need to do. We’ll confirm the service area, access requirements and review times before work begins.",
       quoteTitle: "Scope and delivery",
       quote:
-        "Share your current setup, business goals and relevant account or website information. We define responsibilities, milestones and measurement around the agreed work.",
+        projectScope[slug] ||
+        "Agree on deliverables, responsibilities, milestones and a way to check the result.",
     };
-  const isRetail =
-    /^(amazon|blinkit|flipkart|meesho|myntra)-ads$|^(shopify|woocommerce)-development$/.test(
-      service.slug,
-    );
-  const brief = isRetail ? retail[city] : briefs[city];
-  const film = [
-    "ai-generated-videos",
-    "video-production",
-    "ugc-video",
-    "brand-generated-content",
-  ].includes(service.slug);
-  const focus = film ? brief.film : brief.goal;
-  const topic =
-    service.slug === "seo-optimization" ? "search" : service.category;
-  const local = !isRetail && !film && localActions[city][topic];
-  const action = [!service.parent && local, playbooks[slug]?.action]
-    .filter(Boolean)
-    .join(" ");
+  }
 
-  return {
-    briefTitle: brief.example,
-    focusTitle: service.name + " in " + city,
-    focus,
-    ...(action ? { action } : {}),
-    measure: playbooks[slug]?.metric || brief.measure,
+  const brief = {
+    briefTitle: plan.question,
+    problem: plan.problem,
+    action: plan.action,
+    deliverable: plan.deliverable,
+    measure: plan.metric,
     quoteTitle: "What affects the quote?",
-    quote: projectScope[service.slug],
+    quote: projectScope[slug],
+  };
+
+  if (targetsIndia(slug, country)) {
+    return {
+      ...brief,
+      focusTitle: "Selling in India from " + city,
+      focus:
+        "Confirm the Indian seller account, fulfilment partner and supported delivery areas. The team can manage campaigns from " +
+        city +
+        " while measuring sales in India.",
+    };
+  }
+
+  if (sample) {
+    return {
+      ...brief,
+      focusTitle: sample.title,
+      focus:
+        "“" +
+        sample.question +
+        "” " +
+        (serviceResponses[slug] || sample.decision),
+    };
+  }
+
+  // Keep local scenarios illustrative. A neighbourhood example is not evidence of sales.
+  const retailProject =
+    /^(amazon|blinkit|flipkart|meesho|myntra)-ads$|^(shopify|woocommerce)-development$|^ecommerce-checkout-audit$/.test(
+      slug,
+    );
+  const business = retailProject ? retail[city].example : domestic.example;
+  const local = retailProject ? retail[city].goal : domestic.goal;
+  const context = {
+    "google-ads":
+      "Check which search terms led to serviceable enquiries. " + local,
+    "meta-ads":
+      "Ask one qualifying question about the buyer’s location or timing. " +
+      local,
+    "seo-optimization":
+      "Compare the affected landing page with the search intent behind it. " +
+      local,
+    "linkedin-ads":
+      "Separate individual requests from company orders. Ask who signs off on the purchase and whether a repeat contract is possible.",
+    "amazon-ads":
+      "Pick a product suited to shipping. Separate marketplace searches for that item from requests for a local appointment or collection.",
+    "ai-generated-videos": domestic?.film,
+    "video-production": domestic?.film,
+  };
+  const profile = /^(google-my-business|gmb-|duplicate-listing)/.test(slug);
+  const operations =
+    /maintenance|backup|uptime|hosting|security|bug-fixes/.test(slug);
+  let focus = context[slug];
+  if (profile) {
+    focus =
+      "Check the listing for " +
+      business.replace(/^An? /, "the ") +
+      ". Establish whether customers visit a staffed site or staff travel to them before reviewing the address and service area.";
+  } else if (operations) {
+    focus =
+      "Use the enquiry journey for " +
+      business.replace(/^An? /, "the ") +
+      " as a release check. Verify a test request still reaches the right team after the change.";
+  } else if (!focus) {
+    focus =
+      (!retailProject &&
+        !service.parent &&
+        localActions[city]?.[service.category]) ||
+      local;
+  }
+  return {
+    ...brief,
+    focusTitle:
+      profile || operations ? "A practical check in " + city : business,
+    focus:
+      focus +
+      (["linkedin-ads", "amazon-ads"].includes(slug) ? " " + local : ""),
   };
 }

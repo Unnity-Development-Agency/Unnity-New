@@ -1,0 +1,90 @@
+body:has(main.service-themed) .wind-header[data-particle-theme="true"] .wind-surface {
+  background-color: var(--service-shell, #170c37);
+}
+.service-themed .service-mark-meesho,
+.service-themed .service-mark-blinkit { filter: url(#service-mark); }
+.service-themed .service-mark-myntra { filter: contrast(1.45); mix-blend-mode: multiply; }
+.service-themed .svc-geo h1 br { display: none; }
+.service-themed .svc-geo h1 span { display: block; }
+
+main.service-themed:is(.svc-page, .ai-video-page) {
+  --brand: var(--hero-ink);
+  --svc-ink: color-mix(in srgb, var(--hero-ink) 48%, #101727);
+  --svc-body: color-mix(in srgb, var(--hero-ink) 22%, #465064);
+  --svc-line: color-mix(in srgb, var(--hero-ink) 17%, white);
+  --svc-paper: color-mix(in srgb, var(--hero-hue) 2%, white);
+  --svc-mist: color-mix(in srgb, var(--hero-hue) 8%, white);
+  --service-glow: color-mix(in srgb, var(--hero-highlight) 14%, transparent);
+  --service-panel: linear-gradient(125deg, var(--service-shell), color-mix(in srgb, var(--hero-ink) 86%, #101523));
+  --glass-edge: inset 0 1px 1px white, 0 0 0 1px var(--svc-line);
+  --glass-surface: linear-gradient(140deg, #fff, var(--svc-mist));
+  --glass-tint: var(--hero-ink);
+  --ai-ink: var(--svc-ink);
+  --ai-body: var(--svc-body);
+  color: var(--svc-ink);
+  background: var(--svc-paper);
+}
+.service-themed.svc-page[data-scene] .svc-section:not(.service-strengths),
+.service-themed .ai-usecases {
+  background: radial-gradient(ellipse at 95% 54%, var(--service-glow), transparent 55%),
+    linear-gradient(150deg, var(--svc-mist), var(--svc-paper) 68%);
+}
+.service-themed.svc-page[data-scene] :is(.svc-section-top, .svc-cta-band) .svc-eyebrow,
+.service-themed :is(.svc-section-top, .svc-cta-band) h2 span,
+.service-themed .svc-process-story header p,
+.service-themed .solution-controls :is(.solution-position, .solution-pause, .solution-menu button span),
+.service-themed .svc-faq :is(summary:hover, summary svg, details[open] summary),
+.service-themed .svc-cta :is(.svc-text-link, .svc-cta-bottom a) { color: var(--hero-ink); }
+
+.service-themed.svc-page .svc-section-top > p:last-child:not(.svc-eyebrow),
+.service-themed .svc-process-story :is(figcaption, .svc-process-copy p),
+.service-themed .svc-cta p, .service-themed .stack-track li { color: var(--svc-body); }
+.service-themed .svc-scope-grid > a,
+.service-themed .svc-faq-centred {
+  background: linear-gradient(142deg, white, var(--svc-paper));
+  border-color: var(--svc-line);
+  box-shadow: 0 6px 22px color-mix(in srgb, var(--hero-ink) 6%, transparent);
+}
+.service-themed .svc-scope-grid :is(.expertise-number, .expertise-card-link) { color: var(--hero-ink); }
+.service-themed .solution-controls .solution-pause,
+.service-themed .solution-menu button:is(:hover, [aria-pressed=true]),
+.service-themed .solution-position span { background: var(--svc-mist); border-color: var(--svc-line); }
+.service-themed .solution-position span::before { background: var(--hero-ink); }
+.service-themed .solution-media::before,
+.service-themed .tech-stack::before {
+  background: radial-gradient(ellipse at 30% 50%, var(--svc-mist), transparent 52%),
+    radial-gradient(ellipse at 76% 55%, var(--service-glow), transparent 50%);
+}
+.service-themed .tech-stack { --stack-start: var(--svc-paper); }
+main.service-themed:is(.svc-page,.ai-video-page) .svc-section.service-strengths {
+  --strength-copy: color-mix(in srgb, var(--hero-hue) 12%, white);
+  --strength-accent: color-mix(in srgb, var(--hero-highlight) 65%, white);
+}
+.service-themed .service-strengths :is(.svc-eyebrow, .strength-note, .expertise-wordmark) { color: var(--strength-accent); }
+.service-themed .service-strengths > svg path { stroke: var(--strength-accent); }
+.service-themed .service-strengths .strength-list li {
+  background: linear-gradient(130deg, white, var(--svc-mist));
+  box-shadow: var(--glass-edge);
+}
+.service-themed .svc-process-story {
+  color: var(--svc-ink);
+  background: linear-gradient(145deg, var(--svc-mist), white 42%, var(--svc-paper));
+}
+.service-themed .svc-process-story :is(h2,h3) { color: var(--svc-ink); }
+.service-themed .svc-process-story figure {
+  background: radial-gradient(ellipse, var(--service-glow), transparent 69%);
+}
+main.service-themed .svc-section.svc-cta .svc-cta-band {
+  background: radial-gradient(ellipse at 90% 20%, color-mix(in srgb, var(--hero-highlight) 27%, transparent), transparent 55%),
+    linear-gradient(120deg, white, color-mix(in srgb, var(--hero-hue) 17%, white));
+  border-color: var(--svc-line);
+}
+.service-themed .svc-cta-bottom { border-color: var(--svc-line); }
+.service-themed :is(.solution-stage, .svc-cta-contact, .ai-video-closing) .primary-cta {
+  background: var(--hero-ink);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--hero-ink) 15%, transparent);
+}
+.service-themed :is(.solution-stage, .svc-cta-contact, .ai-video-closing) .primary-cta:hover { background: var(--service-shell); }
+.service-themed :is(a, button, summary):focus-visible { outline-color: var(--hero-ink); }

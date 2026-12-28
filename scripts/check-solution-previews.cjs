@@ -54,10 +54,11 @@ const fs = require('node:fs');
       await page.locator('.solution-stage').screenshot({ path: `node_modules/.cache/solution-preview-qa/mobile-${width}.png` });
     }
     // Restore scroll into streamed content and reload to exercise hydration.
-    await page.locator('.local-brief').scrollIntoViewIfNeeded();
+    await page.locator('.svc-faq').scrollIntoViewIfNeeded();
     await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.locator('.local-brief h2').waitFor();
-    await page.locator('.local-brief').scrollIntoViewIfNeeded();
+    await page.locator('.svc-faq h2').waitFor();
+    assert.equal(await page.locator('#example-brief, .local-brief').count(), 0);
+    await page.locator('.svc-faq').scrollIntoViewIfNeeded();
     await page.waitForTimeout(1000);
     assert.equal(await page.locator('[data-section-entered]').count(), 0);
     await page.emulateMedia({ reducedMotion: 'reduce' });

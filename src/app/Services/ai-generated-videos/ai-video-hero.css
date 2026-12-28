@@ -45,3 +45,6 @@
   .ai-video-hero::before { background: linear-gradient(180deg, #100a1d88, #130c20b3 50%, #110b1ccc); }
   .ai-video-hero .ai-video-lead { font-size: 14px; line-height: 1.8; }
 }
+.ai-video-hero h1 span { color: color-mix(in srgb, var(--hero-highlight) 38%, white); }
+.ai-video-hero .ai-video-eyebrow { color: color-mix(in srgb, var(--hero-hue) 30%, white); }
+.ai-video-hero .ai-video-actions .primary-cta:first-child { background: var(--hero-ink); border-color: var(--hero-hue); }

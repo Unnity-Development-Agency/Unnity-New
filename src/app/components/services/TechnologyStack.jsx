@@ -2,7 +2,7 @@ import Image from "next/image";
 import { names, stacks } from "./technology-stacks.json";
 import "./technology-stack.css";
 
-const extensions = { flipkart: "png", blinkit: "png", meesho: "png", myntra: "jpg" };
+import { logoPath } from "./hero-theme";
 
 function Ribbon({ logos }) {
   // Repeat complete cycles to fill wide screens, then duplicate for the seamless loop.
@@ -14,7 +14,7 @@ function Ribbon({ logos }) {
           <ul key={copy} aria-hidden={copy > 0}>
             {logos.map(id => (
               <li key={id}>
-                <Image src={`/images/technologies/${id}.${extensions[id] || "svg"}`}
+                <Image src={logoPath(id)}
                   alt="" width={36} height={36} unoptimized />
                 {names[id]}
               </li>

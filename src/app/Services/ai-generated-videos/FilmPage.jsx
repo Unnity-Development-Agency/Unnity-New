@@ -1,23 +1,29 @@
+import ServiceTheme from "../../components/services/ServiceTheme";
+import { heroTheme } from "../../components/services/hero-theme";
+import { footerNavigation } from "../../components/services/market-links.mjs";
+import { localFilm } from "../../components/services/market-content.mjs";
 import PageSchema from "@/app/components/PageSchema";
 import { pageCopy } from "@/lib/page-copy";
 import { ServiceReasons } from "../../components/services/ServiceSections";
 import Link from "next/link";
 import { ArrowUpRight, ArrowDown } from "lucide-react";
 import FilmBackdrop from "../../components/AigeneratedVideoparts/FilmBackdrop";
-import LocalBrief from "../../components/services/LocalBrief";
 import WorkVideos from "../../components/AigeneratedVideoparts/WorkVideos";
 import AiUseCases from "../../components/AigeneratedVideoparts/AiUseCases";
 import AiFilmProcess from "../../components/AigeneratedVideoparts/AiFilmProcess";
-import AiFilmGuide, { AiFilmApproach, AiFilmFaq, FILM_FAQS } from "../../components/AigeneratedVideoparts/AiFilmGuide";
+import AiFilmGuide, { AiFilmApproach, AiFilmFaq } from "../../components/AigeneratedVideoparts/AiFilmGuide";
 import Footer from "../../components/Footer";
 import "./ai-video-hero.css";
 import "../../components/services/service-glass.css";
 
 export default function FilmPage({ city, country }) {
-  const copy = pageCopy(city, "ai-generated-videos", country, "AI Video Production");
-  const faqs = FILM_FAQS.map((f,i) => ({question:copy["faq"+i+"Title"] || f.question, answer:copy["faq"+i+"Text"] || f.answer}));
+  const film = localFilm(city, country);
+  const copy = { ...film.defaults, ...pageCopy(city, "ai-generated-videos", country, "AI Video Production") };
+  const theme = heroTheme({ slug: "ai-generated-videos" });
+  const faqs = film.faqs.map(([question, answer],i) => ({question:copy["faq"+i+"Title"] || question, answer:copy["faq"+i+"Text"] || answer}));
   return (
-    <><main id="main-content" className="ai-video-page" tabIndex={-1}>
+    <><main id="main-content" className="ai-video-page service-themed" style={theme.style} tabIndex={-1}>
+      <ServiceTheme theme={theme} />
       <section className="ai-video-hero" aria-labelledby="ai-video-heading">
         <FilmBackdrop />
         <div className="ai-video-container ai-video-hero-grid">
@@ -37,10 +43,9 @@ export default function FilmPage({ city, country }) {
       <ServiceReasons service={{ copy, city, slug: "ai-generated-videos", name: "AI Video Production" }} />
       <AiFilmApproach copy={copy} />
       <AiFilmProcess copy={copy} />
-      <LocalBrief city={city} service={{ copy, country, slug: "ai-generated-videos", name: "AI video production" }} />
       <AiFilmGuide copy={copy} />
       <AiFilmFaq copy={copy} faqs={faqs} />
       <PageSchema city={city} country={country} slug="ai-generated-videos" />
-    </main><Footer country={country} city={city} /></>
+    </main><Footer serviceNavigation={footerNavigation("ai-generated-videos", city, country)} country={country} city={city} /></>
   );
 }

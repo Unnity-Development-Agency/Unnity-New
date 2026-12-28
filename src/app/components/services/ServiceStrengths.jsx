@@ -236,7 +236,7 @@ export default function ServiceStrengths({ name, slug, city, content }) {
   return (
     <section
       className="svc-section service-strengths"
-      style={{ background: processColor }}
+      style={{ background: `var(--service-panel, ${processColor})` }}
       data-service={slug}
       aria-labelledby="strength-why"
       onPointerEnter={followPointer}

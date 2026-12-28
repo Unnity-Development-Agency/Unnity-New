@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useEffectEvent, useRef, useState, useSyncExternalStore } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import { Check, ChevronDown, MapPin, Search, X } from "lucide-react";
 import Image from "next/image";
 import { markets, parsePreference, preferenceCookie, preferenceValue, preferredPath, serviceRoute } from "../services/preferences";
@@ -35,15 +35,13 @@ export default function LocationPicker({ current, onOpen }) {
   const dialog = useRef(null);
   const [draft, setDraft] = useState(null);
   const [field, setField] = useState(null);
-  const [welcome, setWelcome] = useState(false);
   const [query, setQuery] = useState("");
   const [error, setError] = useState(false);
   const { market, city, language } = draft || current;
   const text = pickerText(language);
   const savedText = pickerText(current.language);
   const choices = market.cities.filter(name => name.toLowerCase().includes(query.toLowerCase().trim()));
-  function open(firstVisit = false) {
-    setWelcome(firstVisit);
+  function open() {
     setField(null);
     onOpen();
     setDraft(current);
@@ -53,16 +51,6 @@ export default function LocationPicker({ current, onOpen }) {
     dialog.current.querySelector("#market-title").focus({ preventScroll: true });
     dialog.current.querySelector(".location-body").scrollTop = 0;
   }
-  const showWelcome = useEffectEvent(() => {
-    if (parsePreference(snapshot()) || document.querySelector("dialog[open], #primary-navigation.block") ||
-        dialog.current.closest("[inert]")) return;
-    try { if (sessionStorage.getItem("market-dismissed")) return; } catch {}
-    open(true);
-  });
-  useEffect(() => {
-    const timer = setTimeout(showWelcome, 900);
-    return () => clearTimeout(timer);
-  }, []);
   function toggleField(next) {
     setField(field === next ? null : next);
     setQuery("");
@@ -96,17 +84,14 @@ export default function LocationPicker({ current, onOpen }) {
       aria-label={savedText.title + ", " + current.city}
       onClick={() => open()}>
       {current.saved ? <i className="market-live" aria-hidden="true" /> : <MapPin size={14} aria-hidden="true" />}
-      <span>{current.saved ? current.city + ", " + (current.market.name.length > 9 ? flags[current.market.slug].toUpperCase().replace("GB", "UK") : current.market.name) : savedText.location}</span>
+      <span>{current.saved ? current.city + ", " + (current.market.name.length > 9 ? flags[current.market.slug].toUpperCase().replace("GB", "UK") : current.market.name) : current.city}</span>
 
     </button>
     <dialog className="market-sheet" translate="no" dir={language === "ar" ? "rtl" : "ltr"} ref={dialog} aria-labelledby="market-title" data-lenis-prevent
       lang={language} onCancel={event => {
         if (field) { event.preventDefault(); setField(null); }
       }}
-      onClose={() => {
-        if (welcome) { try { sessionStorage.setItem("market-dismissed", "1"); } catch {} }
-        setDraft(null);
-      }}
+      onClose={() => setDraft(null)}
       onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
       <div className="location-shell" onPointerDown={event => { if (!event.target.closest(".market-field")) setField(null); }}>
         <div className="location-top">
@@ -172,7 +157,7 @@ export default function LocationPicker({ current, onOpen }) {
           {error && <p role="alert">{text.cookies}</p>}
           <div className="market-buttons">
             <button type="button" className="market-skip" onClick={() => dialog.current.close()}>
-              {welcome ? text.later : text.cancel}
+              {text.cancel}
             </button>
             <button type="button" disabled={!city} className="market-confirm" onClick={confirm}>
               {text.confirm}

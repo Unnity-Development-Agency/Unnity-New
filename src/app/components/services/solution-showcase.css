@@ -1,4 +1,10 @@
 .svc-solutions-section { overflow-x: clip; }
+.svc-page .svc-solutions-section .svc-section-top { max-width: 940px; }
+.svc-page .svc-solutions-section .svc-section-top > p:last-child:not(.svc-eyebrow) {
+  max-width: 880px;
+  font-weight: 450;
+  color: #584965;
+}
 .solution-stage {
   max-width: 1120px;
   margin-inline: auto;
@@ -129,7 +135,6 @@
   .solution-stage .solution-art[inert] { transform: translateX(14px); }
 }
 @media (max-width: 760px) {
-  .svc-solutions-section .svc-section-top > p:not(.svc-eyebrow) { display: none; }
   .svc-solutions-section .svc-container { max-width: 540px; }
   .solution-stage { grid-template-columns: 1fr; grid-template-rows: auto; gap: 20px; padding: 0; }
   .solution-controls { justify-content: space-between; gap: 6px; }

@@ -1,7 +1,7 @@
 import { FAQ_DATA } from "../app/components/home-faq.mjs";
 import { CONTACT } from "../app/components/contact.mjs";
 import { FILMS } from "../app/components/AigeneratedVideoparts/films.js";
-import { FILM_FAQS } from "../app/components/services/film-faq.mjs";
+import { marketContent, localFilm } from "../app/components/services/market-content.mjs";
 import { serviceAreas } from "../app/components/services/areas.mjs";
 import { directoryGroups } from "../app/components/services/directory-groups.js";
 import catalogue from "../app/components/services/service-catalogue.json" with {type:"json"};
@@ -44,13 +44,14 @@ export function schemaSource({path, pages, publicPath, site, service, city, coun
   }
   if (!service && !film) return;
   const pairs = (rows,key) => rows.map(([title,text],i)=>[copy[key+i+"Title"]||title,copy[key+i+"Text"]||text]);
+  const market = marketContent(slug, city, country);
   const crumbs = [{name:"Home",url:base.home},{name:copy.breadcrumb||"Services in "+city,url:link(prefix)}];
   if (service?.parent && !film) crumbs.push({name:service.parent,url:link(prefix+"/"+service.parent.toLowerCase().replace(/[^a-z0-9]+/g,"-"))});
   crumbs.push({name:copy.breadcrumbName||copy.title||name,url:base.url});
   return {...base,kind:film?"film":"service",name:copy.title||name,areas,country,crumbs,
-    description:copy.intro || (film ? "AI ad films, product videos and brand stories, written and directed by Unnity." : service.description || service.intro),
+    description:copy.intro || market?.intro || (film ? "AI ad films, product videos and brand stories, written and directed by Unnity." : service.description || service.intro),
     offers:film ? undefined : pairs(service.capabilities,"scope"),
-    faqs:pairs(film ? FILM_FAQS.map(f=>[f.question,f.answer]) : service.faqs,"faq"),
+    faqs:pairs(film ? localFilm(city, country).faqs : [...service.faqs, ...(market?.faqs || [])],"faq"),
     videos:film ? FILMS.map((f,i)=>({id:f.id,name:copy["film"+i+"Title"]||f.title,
       description:copy["film"+i+"Text"]||f.description,thumbnailUrl:site.url+f.poster,
       contentUrl:site.url+(Array.isArray(f.src)?f.src[0]:f.src)})) : undefined};

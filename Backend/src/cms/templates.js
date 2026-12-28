@@ -7,8 +7,8 @@ import filmText from "../../../src/app/components/AigeneratedVideoparts/film-tex
 import { catalog, sources } from "./catalog.js";
 import { directoryGroups } from "../../../src/app/components/services/directory-groups.js";
 import { localize, localFaqs } from "../../../src/app/components/services/localize.mjs";
-import { localIntro, briefText } from "../../../src/app/components/services/briefs.mjs";
-import { FILM_FAQS } from "../../../src/app/components/services/film-faq.mjs";
+import { localIntro } from "../../../src/app/components/services/briefs.mjs";
+import { localService, localFilm } from "../../../src/app/components/services/market-content.mjs";
 import strengths from "../../../src/app/components/services/service-strengths.json" with { type: "json" };
 import catalogue from "../../../src/app/components/services/service-catalogue.json" with { type: "json" };
 
@@ -72,11 +72,16 @@ export function template(state, path) {
   }
   const film = slug === "ai-generated-videos";
   const area = location.prefix === "/services" ? undefined : city;
-  const service = { ...localize(sources.get(slug), area), city:area, country };
+  let service = { ...localize(sources.get(slug), area), city:area, country };
+  const filmContent = film && localFilm(city, country);
+  if (!film) {
+    if (area) localFaqs(service,city,country);
+    service = localService(service);
+  }
   const name = film ? "AI Video Production" : service.name;
   if (film) {
     section("Film hero", { eyebrow:"AI VIDEO PRODUCTION", title:"AI-generated videos in " + (area || "Delhi NCR") + ".",accent:"Produced like real films.",
-      intro:"AI ad films, product videos and brand stories, written and directed by Unnity. From an unbuilt product to an impossible scene, we take the idea through script, edit, sound and colour.",
+      intro:filmContent.defaults.intro || "AI ad films, product videos and brand stories, written and directed by Unnity. From an unbuilt product to an impossible scene, we take the idea through script, edit, sound and colour.",
       primary:"Brief us on a film", secondary:"See the films" });
   } else {
     const hero = section("Hero", { breadcrumb:"Services in "+city, breadcrumbName:name, eyebrow:"Unnity Media", title:name, accent:"in " + (area || "Delhi NCR"), intro:service.intro, primary:service.cta, secondary:"See what’s included" });
@@ -90,7 +95,7 @@ export function template(state, path) {
       gallery("film"+i+"Title","Film "+(i+1),f.title);
       if (f.description) gallery("film"+i+"Text","Description "+(i+1),f.description);
     });
-    pairs("Use cases",filmText.uses,"case",USE_CASES.map(c=>[c.title,c.text]));
+    pairs("Use cases",{...filmText.uses,uses1Text:filmContent.defaults.uses1Text || filmText.uses.uses1Text},"case",USE_CASES.map(c=>[c.title,c.text]));
   }
   section("Technology stack", {techTitle:"Technology Stack Showcase", techIntro:"A curated ecosystem of mobile, web, backend, cloud, design, and AI tools we use to build scalable digital products"});
   const reasons = localize(strengths[slug],area);
@@ -98,22 +103,15 @@ export function template(state, path) {
   if (!film) {
     const steps = ["Understand","Shape","Create","Review & deliver"];
     pairs("Process", {processLabel:"Our approach",processTitle:"Our "+name+" process"}, "step", service.process.map((p,i)=>[steps[i],p[1]]));
-    if (area) localFaqs(service,city,country);
   }
   if (film) {
-    filmSection("Production approach",filmText.approach);
+    filmSection("Production approach",{...filmText.approach,approach1Text:filmContent.defaults.approach1Text || filmText.approach.approach1Text});
     pairs("Film process",filmText.production,"filmStep",STEPS.map(s=>[s.title,s.text]));
   }
-  const brief = briefText(city,film ? {...service,name:"AI video production"} : service);
-  section("Local project brief", {
-    briefLabel: city + (brief.measure ? " / Example brief" : " / Project planning"),
-    briefLink: brief.measure ? "Explore all services in " + city + " →" : "Explore services in " + city,
-    ...(brief.measure ? {measureLabel:"What to measure"} : {}), ...brief,
-  });
   if (film) filmSection("Campaign delivery",filmText.delivery);
   pairs("Frequently asked questions", film ? {faqTitle:"Before we make the first frame.",faqIntro:"Practical answers about AI video production, from your first brief to the final delivery."} :
     {faqLabel:"FREQUENTLY ASKED QUESTIONS", faqTitle:name+" FAQs",faqIntro:"What to know about "+name.toLowerCase()+", project scope and working together."},
-    "faq",film ? FILM_FAQS.map(f=>[f.question,f.answer]) : service.faqs);
+    "faq",film ? filmContent.faqs : service.faqs);
   if (!film) section("Contact",contact(name));
   return sections;
 }
