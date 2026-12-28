@@ -4,6 +4,7 @@ import { countryBySlug, countryCity, countryLabel } from "./locations";
 import { services } from "../../Services/[city]/services";
 import catalogue from "./service-catalogue.json";
 import { localize } from "./service-seo";
+import { marketService } from "./market-plan.mjs";
 
 export function resolveLocation(params) {
   const country = countryBySlug(params.country);
@@ -17,9 +18,7 @@ export function resolveInternationalService(params) {
   const countryName = countryLabel(country);
   const source = services.find(service => service.slug === params.slug) || (params.slug === "ai-generated-videos" ? catalogue.find(service => service.slug === params.slug) : null);
   if (!source) notFound();
-  const service = { ...localize(source, city), city, country: country.slug, countryName };
-  service.seoTitle = `${source.name} in ${city}, ${countryName}`;
-  service.description = `${source.name} for businesses in ${city}, ${countryName}. ${source.description || source.summary}`.replaceAll("Delhi NCR", city);
+  const service = marketService(localize(source, city), city, country.slug, countryName);
   if (service.faqs) localFaqs(service, city, countryName);
   return service;
 }

@@ -1,0 +1,77 @@
+.industry-faq {
+  --faq-pad: clamp(16px, 3vw, 24px);
+  padding: clamp(56px, 7vw, 100px) 5vw;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  background: #fcfbff;
+  color: #453057;
+}
+.industry-faq h2 { max-width: 920px; margin: 0 auto clamp(28px, 4vw, 48px); }
+.industry-faq-list {
+  display: grid;
+  gap: 10px;
+  max-width: 980px;
+  margin-inline: auto;
+}
+.industry-faq details {
+  background: white;
+  border: 1px solid #e3dfea;
+  border-radius: 6px;
+  scroll-margin-top: 124px;
+  transition: background-color .25s, border-color .25s;
+}
+.industry-faq details:hover { border-color: #b9a3c8; }
+.industry-faq details[open] { background: #f4f0fa; border-color: #d6c8e4; }
+.industry-faq summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 17px var(--faq-pad);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.industry-faq summary::-webkit-details-marker { display: none; }
+.industry-faq summary:focus-visible { outline: 2px solid #806099; outline-offset: 3px; border-radius: 6px; }
+.industry-faq summary svg { flex: none; transition: transform .25s ease; }
+.industry-faq details[open] svg { transform: rotate(180deg); }
+.industry-faq details p {
+  margin: 0 var(--faq-pad);
+  padding: 13px 0 18px;
+  border-top: 1px solid #dfd5eb;
+  color: #4f4860;
+  font-size: 14px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+.industry-faq-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 32px;
+  font-size: 14px;
+  color: #6f677d;
+}
+.industry-faq-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #453057;
+  font-weight: 600;
+  border-bottom: 1px solid #b9a3c8;
+}
+@media (max-width: 767px) {
+  .industry-faq summary { font-size: 14px; gap: 12px; }
+  .industry-faq details p { font-size: 13px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .industry-faq details[open] p { animation: industry-answer-in .24s ease-out; }
+  @keyframes industry-answer-in {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: none; }
+  }
+}

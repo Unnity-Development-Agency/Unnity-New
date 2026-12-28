@@ -19,7 +19,6 @@ export default function Schedule({ data, refresh, openEditor, openPublish }) {
   const [status,filter] = useState("All");
   const [offline, setOffline] = useState(false);
   useEffect(() => {
-    if (data.preview) return;
     let active = true;
     const timer = setInterval(async () => {
       setNow(Date.now());
@@ -31,7 +30,7 @@ export default function Schedule({ data, refresh, openEditor, openPublish }) {
       } catch { if (active) setOffline(true); }
     }, 10000);
     return () => { active = false; clearInterval(timer); };
-  }, [refresh, data.preview]);
+  }, [refresh]);
   const jobs = data.jobs || [];
   const upcoming = jobs.filter(j => !j.finished).sort((a,b) => a.at - b.at);
   const history = jobs.filter(j => j.finished).sort((a,b) => b.finished - a.finished);

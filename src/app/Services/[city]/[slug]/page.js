@@ -1,4 +1,5 @@
 import { localFaqs } from "@/app/components/services/localize.mjs";
+import { marketService } from "@/app/components/services/market-plan.mjs";
 import { locationSlug } from "@/app/components/services/locations";
 ﻿import { notFound } from "next/navigation";
 import { cities, cityFromSlug } from "../../../components/services/cities";
@@ -22,11 +23,8 @@ function resolveService(params) {
   const city = cityFromSlug(params.city);
   const source = catalogue.find(item => item.slug === params.slug);
   if (!city || !source) notFound();
-  const service = { ...localize(source, city), city };
+  const service = marketService(localize(source, city), city);
   if (source === film) return service;
-  if (!service.description.includes(city)) {
-    service.description = service.name + " in " + city + ". " + service.description;
-  }
   localFaqs(service, city);
   return service;
 }

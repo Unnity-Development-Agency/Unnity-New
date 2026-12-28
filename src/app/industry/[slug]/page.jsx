@@ -11,6 +11,10 @@ import { publicPath } from "@/lib/routes";
 import { industryMetadata } from "./search";
 import IndustryServices from "./IndustryServices";
 import ProjectSpotlight from "./ProjectSpotlight";
+import IndustryReviews from "./IndustryReviews";
+import Footer from "../../components/Footer";
+import IndustryFAQ from "./IndustryFAQ";
+import { industryFaqs } from "./faqs.mjs";
 
 import HowWeWork from "../../components/HowWeWork";
 import "../../home-refresh.css";
@@ -45,6 +49,7 @@ export default function IndustryPage({ params }) {
   return (
     <Suspense fallback={<main className="industry-hero" aria-busy="true" />}>
       <IndustryContent params={params} />
+      <Footer />
     </Suspense>
   );
 }
@@ -73,6 +78,10 @@ async function IndustryContent({ params }) {
         <HowWeWork copy={overrides} />
       </div>
       <ProjectSpotlight key={`project-${slug}`} work={work} heading={values.projectHeading} action={values.projectAction} />
+      <div className="home-page">
+        <IndustryReviews />
+        <IndustryFAQ key={slug} {...industryFaqs[slug]} />
+      </div>
       <PageSchema path={path} />
     </main>
   );

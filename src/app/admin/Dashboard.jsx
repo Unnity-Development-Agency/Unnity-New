@@ -1,8 +1,5 @@
 "use client";
 
-import { buildCatalog } from "@/lib/admin-catalog.mjs";
-import snapshot from "@/lib/published.json";
-import services from "../components/services/service-catalogue.json";
 import { managerRows } from "@/lib/url-manager.mjs";
 import ChangeHistory from "./ChangeHistory";
 import Schedule from "./Schedule";
@@ -20,14 +17,6 @@ import { History, ChevronDown, BriefcaseBusiness, Building2, CalendarClock, Laye
 import { apiRequest } from "@/lib/api.mjs";
 import RouteEditor, { UrlNavigation } from "./UrlEditor";
 import { SeoEditor, MarketEditor, input } from "./Editors";
-
-function publishedPreview() {
-  const rows = services.map(item => ({
-    key: "/services/" + item.slug, name: item.name, group: item.parent || item.category,
-    title: item.name, description: item.summary,
-  }));
-  return { ...buildCatalog(snapshot, rows), changes: [], preview: true };
-}
 
 const sections = {
   pages: [FilePenLine, "Page Editor V1", "Edit a shared template or customize one service or location.", PageEditor],
@@ -70,13 +59,7 @@ export default function Dashboard({ initialView = "seo" }) {
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
-    async function load() {
-      if (process.env.NODE_ENV === "production" && !process.env.NEXT_PUBLIC_API_URL) return publishedPreview();
-      return apiRequest("cms", { signal: AbortSignal.timeout(5000) }).catch(publishedPreview);
-    }
-    let active = true;
-    load().then(result => { if (active) setData(result); });
-    return () => { active = false; };
+    apiRequest("cms").then(setData).catch(() => notify({ error: true, text: "Start the local backend with npm run dev:api, then refresh this page." }));
   }, []);
   useEffect(() => {
     if (!dirty) return;
@@ -107,7 +90,6 @@ export default function Dashboard({ initialView = "seo" }) {
     notify(null);
   }
   async function save(action) {
-    if (data.preview) return;
     setSaving(true);
     try {
       const updated = await postSettings(action.type === "restore" ? "/restore" : "", { ...action, revision: data.revision });
@@ -134,13 +116,13 @@ export default function Dashboard({ initialView = "seo" }) {
   const folders = view==="routes" && row?.group==="Root folders";
   const singlePanel = folders || row?.key==="@redirects";
   const [SectionIcon, title, hint, Editor] = sections[view];
-  if (!data) return <Loader/>;
+  if (!data && !notice) return <Loader/>;
   return <div className="studio min-h-screen [&_button]:cursor-pointer [&_button:disabled]:opacity-50">
     <div className="studio-header sticky top-0 z-40 flex min-h-13 flex-wrap items-center gap-3 border-b border-slate-200 bg-white px-5 py-1.5 md:px-8">
       <Image src="/images/unnity-logo.png" alt="Unnity" width={745} height={417} className="h-auto w-[78px]" priority />
       <span className="hidden border-l border-slate-200 pl-5 text-slate-500 sm:inline">Site manager</span>
       {editingPages && <div className="editor-toolbar" ref={setToolbar}/>}
-      <Publish buttonRef={publishButton} data={data} disabled={data.preview || dirty || saving} ask={ask} onComplete={(result, published) => {
+      <Publish buttonRef={publishButton} data={data} disabled={dirty || saving} ask={ask} onComplete={(result, published) => {
         setData(result);
         if (published === "/schedule") { navigate("schedule"); notify({text:"Changes scheduled."}); return; }
         if (published === "/discard") navigate(view);
@@ -170,14 +152,14 @@ export default function Dashboard({ initialView = "seo" }) {
             </section>
           </nav>}
         </Fragment>)}
-        <div className="mt-12 hidden border-t border-zinc-200 p-3 pt-4 text-xs leading-5 text-zinc-500 lg:block">{data.preview ? "Preview mode" : <>Draft workspace<br/>Save edits here first. Publish changes when ready.</>}</div>
+        <div className="mt-12 hidden border-t border-zinc-200 p-3 pt-4 text-xs leading-5 text-zinc-500 lg:block">Draft workspace<br/>Save edits here first. Publish changes when ready.</div>
       </aside>
       <main data-view={view} className="mx-auto w-full max-w-[1330px] min-w-0 p-3 md:p-6">
         <div className="workspace-title"><SectionIcon size={24}/><div><h1 className="text-[23px] font-semibold tracking-tight">{editingPages ? "Page Editor V1 / " + (isIndustry ? "Industry" : "Services") : title}</h1>
         <p className="mt-0.5 mb-4 text-slate-500">{hint}</p></div></div>
         <Toast notice={notice} dismiss={notify}/>
         <Confirmation prompt={prompt} close={ask}/>
-        {data.preview && <p role="status" className="mb-4 rounded-lg bg-amber-50 px-4 py-3 text-sm text-amber-900">Preview only. The CMS is offline. Saving and publishing are disabled.</p>}
+        {!data && <p>{notice?.error ? "Workspace unavailable. Refresh after starting the backend." : "Loading pages…"}</p>}
         {saving && <div className="studio-toast" data-open="true"><Loader compact label="Saving draft…"/></div>}
         {data && view === "history" && <ChangeHistory {...{data,ask,save,saving}}/>}
         {data && view === "schedule" && <Schedule data={data} refresh={setData} openEditor={()=>change("pages")} openPublish={()=>publishButton.current?.click()}/> }
@@ -254,7 +236,7 @@ export default function Dashboard({ initialView = "seo" }) {
             <div className="mt-1 flex items-center justify-between gap-2"><h2 className="text-xl font-semibold tracking-tight wrap-anywhere">{row.name}</h2>
             {!row.folder && row.url?.startsWith("/") && <a href={activeUrl} target="_blank" rel="noreferrer" aria-label="Open page" className="rounded-lg border border-slate-200 p-2"><ArrowUpRight size={17}/></a>}</div>
             <p className="panel-path">{activeUrl}</p>
-            <fieldset disabled={saving || (data.preview && view !== "seo")} onInput={e => { if (!data.preview && e.target.name) { setDirty(true); notify(null); } }}>
+            <fieldset disabled={saving} onInput={e => { if (e.target.name) { setDirty(true); notify(null); } }}>
               <Editor targets={bulk ? candidates.filter(r=>targets.includes(r.key)) : null} scope={bulk ? (isIndustry ? "page" : "service") : mode} key={[row.key,place,mode,data.revision].join(":")} {...{ data,row,place,save,ask,setDirty,toolbar,saving }} choose={p => change(view,row.key,p)}/>
             </fieldset>
           </div>

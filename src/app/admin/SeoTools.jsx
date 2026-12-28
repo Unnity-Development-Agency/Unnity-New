@@ -3,6 +3,18 @@ import { CheckCircle2, CircleAlert, RefreshCw, Copy, ExternalLink } from "lucide
 import { apiRequest } from "@/lib/api.mjs";
 import { buildSchema, checkSchema, normalize, questions } from "@/lib/schema.mjs";
 import Loader from "./Loader";
+import { cityFromSlug, countryBySlug, countryCity } from "../components/services/locations";
+import { marketReady } from "../components/services/market-plan.mjs";
+
+function defaultIndex(path, source) {
+  if (source.placeholder) return false;
+  if (!path.startsWith("/services/")) return true;
+  const [, , first, second, third] = path.split("/");
+  const country = countryBySlug(first);
+  if (country) return marketReady(countryCity(country, second), third, country.slug);
+  const city = cityFromSlug(first);
+  return city ? marketReady(city, second) : marketReady("Delhi", first);
+}
 
 export const schemaField = key => key.startsWith("schema") || key==="videoDates";
 export function cleanOptions(options) {
@@ -61,7 +73,7 @@ export default function SeoTools({path,revision,tab,options,update,live,ask}) {
     ask({title:"Reset this schema?",text:"Use the automatic template. Search, indexing, social, GEO and AEO settings stay unchanged.",action:"Reset schema",
       run:()=>update(Object.fromEntries(Object.entries(options).filter(([key])=>!schemaField(key))))});
   }
-  const siteBlocked = result.noindex || (live.index ?? !source.placeholder) === false;
+  const siteBlocked = result.noindex || !(live.index ?? defaultIndex(path, source));
   const canonical = live.canonical || source.url;
   const visibleQuestions = questions(source,edit);
   const updateRow = (i,j,value)=>update({...options,questions:rows.map((pair,n)=>n===i?pair.map((v,k)=>k===j?value:v):pair)});

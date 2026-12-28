@@ -10,7 +10,8 @@ export const locationSlug = slugify;
 export function countryBySlug(slug) { return countries.find(country => country.slug === slug); }
 export function countryCity(country, slug) { return country?.cities.find(city => locationSlug(city) === slug); }
 
-export const cities = india.cities;
+// Older CMS snapshots can still include the retired test entry.
+export const cities = india.cities.filter(city => locationSlug(city) !== "rajsthan");
 
 export function originalPath(city = "Delhi", slug = "", country) {
   if (country) return `/services/${country}/${locationSlug(city)}` + (slug ? `/${slug}` : "");

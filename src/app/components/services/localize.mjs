@@ -1,3 +1,5 @@
+import { targetsIndia } from "./market-plan.mjs";
+
 export function localize(value, city) {
   if (!city) return value;
   if (Array.isArray(value)) return value.map(item => localize(item, city));
@@ -13,15 +15,17 @@ export function localize(value, city) {
 }
 
 export function localFaqs(service, city, countryName) {
+  // Remove the original NCR coverage answer, not valid examples in Noida or Gurugram.
+  service.faqs = service.faqs.filter(([, answer]) => !answer.includes("Greater Noida"));
   if (countryName) {
-    service.faqs = service.faqs.filter(([question, answer]) => !/Delhi|Noida|Gurugram|Faridabad|Ghaziabad/.test(question + answer));
-    service.faqs.push([`How do you work with businesses in ${city}?`, `Our New Delhi team coordinates remotely with businesses in ${city}, ${countryName}. We agree the scope, time-zone overlap, access requirements and review schedule before work begins.`]);
+    service.faqs.push(targetsIndia(service.slug, countryName)
+      ? [`Can a team in ${city} manage ${service.name} for India?`, "We can review an eligible Indian seller account remotely with your team. Check seller permissions, stock and supported delivery areas in India before agreeing on a campaign."]
+      : [`How do you deliver ${service.name} for businesses in ${city}?`, `Our New Delhi team works remotely with you in ${city}, ${countryName}. Share your priorities for ${service.capabilities[0][0].toLowerCase()} and a local point of contact. We agree on review times and who can approve changes before work begins.`]);
   } else {
-    service.faqs = service.faqs.filter(([, answer]) => !answer.includes("Greater Noida"));
-  service.faqs.push([
-    `How do we start a ${service.name} project in ${city}?`,
-    `Share the audience you serve in ${city}, your launch date and any existing work on ${service.capabilities[0][0].toLowerCase()}. Our New Delhi team can review the brief remotely. Confirm any site visits, travel costs and approvals before booking.`,
-  ]);
+    service.faqs.push([
+      `How do we get started with ${service.name} in ${city}?`,
+      `Share the audience you serve in ${city}, your launch date and any existing work on ${service.capabilities[0][0].toLowerCase()}. Our New Delhi team can review the brief remotely. Confirm any site visits, travel costs and approvals before booking.`,
+    ]);
   }
   return service.faqs;
 }

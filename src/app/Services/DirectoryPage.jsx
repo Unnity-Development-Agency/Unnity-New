@@ -10,14 +10,24 @@ import { ServiceCTA } from "../components/services/ServiceSections";
 import "../components/services/service-system.css";
 import "../components/services/service-glass.css";
 
+const research = {
+  Austin: {
+    fact: "In Austin, 30.3% of residents aged five and over spoke a language other than English at home in 2020–2024. Check the language used in your enquiries before translating a booking form.",
+    url: "https://www.census.gov/quickfacts/fact/table/austincitytexas/NES010223",
+  },
+  Dallas: {
+    fact: "In Dallas, 41.2% of residents aged five and over spoke a language other than English at home in 2020–2024. Compare the languages customers request with the support your team can offer through checkout and delivery.",
+    url: "https://www.census.gov/quickfacts/fact/table/dallascitytexas/POP815224",
+  },
+};
+
 export default function DirectoryPage({ city = "Delhi", country }) {
   const copy = pageCopy(city, "", country?.slug);
   const countryName = countryLabel(country);
   const location = country ? city + ", " + countryName : city;
   const servicePath = slug => cityPath(city, slug, country?.slug);
-  const projectBrief = country
-    ? "Explore marketing, design and development services for businesses in " + location + ". Our New Delhi team works remotely with you to plan campaigns, build your website and review results in your time zone."
-    : localIntro(city);
+  const projectBrief = localIntro(city, country?.slug);
+  const evidence = country?.slug === "united-states" && research[city];
   return <><main className="svc-page" id="main-content" tabIndex={-1}>
     <ServiceDirectory copy={copy} city={city} country={country?.slug} location={location}>
         <p className="svc-eyebrow">{copy.eyebrow || "Unnity Media / " + (countryName || "India")}</p>
@@ -25,10 +35,16 @@ export default function DirectoryPage({ city = "Delhi", country }) {
         <p className="svc-lead">
           {copy.intro || <>We build websites and mobile apps, manage paid campaigns and help businesses
           improve their <Link href={servicePath("seo-optimization")}>SEO</Link> and{" "}
-          <Link href={servicePath("geo-ai-search-visibility-audit")}>visibility in AI search</Link>.</>}
+          <Link href={servicePath("geo-ai-search-visibility-audit")}>visibility in AI search</Link>.
+          {country && " Our New Delhi team works remotely with businesses in " + location + "."}</>}
         </p>
     </ServiceDirectory>
     <section className="svc-section svc-dark"><div className="svc-container svc-editorial"><header><p className="svc-eyebrow">{copy.planningLabel || "PROJECT PLANNING"}</p><h2>{copy.planningTitle || "Planning a project in " + city}</h2></header><div><p className="svc-large-copy">{copy.planningText || projectBrief}</p><p className="svc-muted">{copy.planningHint || "Tell us who you want to reach, what you already have and how you measure success."}</p><div className="svc-directory-links"><Link className="svc-text-link" href={servicePath("website-development")}>{copy.websiteLink || "Build a better website"} <ArrowUpRight size={17} /></Link><Link className="svc-text-link" href={servicePath("social-performance-combo")}>{copy.socialLink || "Connect content and campaigns"} <ArrowUpRight size={17} /></Link><Link className="svc-text-link" href={servicePath("ai-generated-videos")}>{copy.filmLink || "Explore AI films"} <ArrowUpRight size={17} /></Link></div></div></div></section>
+    {evidence && !copy.planningText && (
+      <aside className="svc-container py-8 text-sm leading-relaxed text-[#564762]">
+        {evidence.fact} <a className="underline underline-offset-4" href={evidence.url}>U.S. Census Bureau QuickFacts</a>
+      </aside>
+    )}
     <PageSchema city={city} country={country?.slug} />
     <ServiceCTA copy={copy} city={city} country={country?.slug} />
   </main><Footer city={city} country={country?.slug} /></>;

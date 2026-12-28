@@ -1,0 +1,58 @@
+.industry-reviews {
+  padding: clamp(56px, 6vw, 88px) 0 clamp(24px, 4vw, 52px);
+  background: linear-gradient(180deg, #fcfbff, #f1edf8);
+  color: #453057;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+.industry-reviews header { padding-inline: 20px; }
+.industry-reviews header p { margin-top: 14px; color: #544761; text-wrap: balance; }
+.industry-reviews small { display: block; margin-top: 8px; color: #6f677d; }
+.industry-review-window {
+  overflow: hidden;
+  padding: 36px 0 28px;
+  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+}
+.industry-review-track, .industry-review-group { display: flex; width: max-content; }
+.industry-review-track { animation: industry-reviews-loop 72s linear infinite; }
+.industry-review-group { gap: 20px; padding-right: 20px; }
+.industry-review-group figure {
+  display: flex;
+  flex-direction: column;
+  width: min(380px, 86vw);
+  padding: clamp(20px, 3vw, 28px);
+  background: white;
+  border: 1px solid #e3dfea;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px -18px #2a165038;
+}
+.industry-review-stars { display: flex; gap: 4px; color: #e89d19; }
+.industry-review-group blockquote { margin: 20px 0 24px; color: #3a3347; font-size: 15px; line-height: 1.65; }
+.industry-review-group figcaption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #efecf4;
+  padding-top: 18px;
+  margin-top: auto;
+  font-size: 13px;
+  color: #6f677d;
+}
+.industry-review-group strong { display: block; font-size: 15px; font-weight: 600; color: #2a1650; }
+.industry-review-group figcaption img {
+  flex: none;
+  object-fit: cover;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f1edf8;
+}
+.industry-review-window:focus .industry-review-track { animation-play-state: paused; }
+@keyframes industry-reviews-loop { to { transform: translate3d(-50%, 0, 0); } }
+@media (hover: hover) {
+  .industry-review-window:hover .industry-review-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .industry-review-window { overflow-x: auto; mask-image: none; padding-inline: 20px; }
+  .industry-review-track { animation: none; }
+  .industry-review-group[aria-hidden="true"] { display: none; }
+}

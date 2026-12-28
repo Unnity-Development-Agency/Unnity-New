@@ -39,15 +39,13 @@ export default function ChangeHistory({ data, ask, save, saving }) {
   const [result,setResult] = useState(null);
   const [retry,setRetry] = useState(0);
   useEffect(()=>{
-    if (data.preview) return;
     const timer = setInterval(()=>setRetry(n=>n+1),30000);
     return ()=>clearInterval(timer);
-  },[data.preview]);
+  },[]);
   const change = (key,value) => setFilters({...filters,page:0,[key]:value});
   const url = "cms/changes?" + query(filters);
   const request = [url,data.revision,retry].join(":");
   useEffect(()=>{
-    if (data.preview) return;
     const controller = new AbortController();
     const timer = setTimeout(()=>{
       apiRequest(url,{signal:controller.signal})
@@ -55,7 +53,7 @@ export default function ChangeHistory({ data, ask, save, saving }) {
         .catch(()=>{if (!controller.signal.aborted) setResult({request,error:true});});
     },200);
     return ()=>{clearTimeout(timer);controller.abort();};
-  },[url,request,data.preview]);
+  },[url,request]);
   function restore(row) {
     ask({
       title:"Restore "+row.label+"?",
@@ -86,9 +84,9 @@ export default function ChangeHistory({ data, ask, save, saving }) {
     </div>
     <div className="record-tools">
       <span><Clock3 size={15}/>Newest first · {date.resolvedOptions().timeZone}</span>
-      <button disabled={data.preview || loading} onClick={()=>setRetry(n=>n+1)}><RefreshCw size={15}/> Refresh</button>
+      <button disabled={loading} onClick={()=>setRetry(n=>n+1)}><RefreshCw size={15}/> Refresh</button>
     </div>
-    {data.preview ? <p className="history-empty">Change history requires the CMS.</p> : !showList ? <p role="status">Loading history…</p> :
+    {!showList ? <p role="status">Loading history…</p> :
       result.error ? <p role="alert">History unavailable. Refresh to retry.</p> : <>
       {!result.rows.length && <div className="history-empty"><Inbox size={28}/><strong>No matching changes</strong>
         <button onClick={()=>setFilters(initial)}>Show all changes</button></div>}

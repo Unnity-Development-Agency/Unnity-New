@@ -1,14 +1,6 @@
 {
   "revision": 10,
-  "markets": {
-    "india": {
-      "slug": "india",
-      "name": "India",
-      "cities": [
-        "Rajsthan"
-      ]
-    }
-  },
+  "markets": {},
   "routes": {
     "/services": {
       "slug": "services",

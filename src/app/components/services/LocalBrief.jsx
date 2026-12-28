@@ -15,7 +15,8 @@ export default function LocalBrief({ city = "Delhi", service }) {
     </div>
     <div>
       <h3>{b.focusTitle}</h3><p>{b.focus}</p>
-      {b.action && <p>{b.action}</p>}
+      {b.outcome && !service.copy?.focus && <p><strong>Business outcome</strong> · {b.outcome}</p>}
+      {b.action && <><h3>{service.name} approach</h3><p>{b.action}</p></>}
       {b.measure && <p><strong>{b.measureLabel || "What to measure"}</strong> · {b.measure}</p>}
       <h3>{b.quoteTitle}</h3><p>{b.quote}</p>
     </div>

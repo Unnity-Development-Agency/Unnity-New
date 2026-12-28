@@ -6,6 +6,7 @@ import { serviceAreas } from "../app/components/services/areas.mjs";
 import { directoryGroups } from "../app/components/services/directory-groups.js";
 import catalogue from "../app/components/services/service-catalogue.json" with {type:"json"};
 import { industryContent } from "../app/industry/[slug]/content.mjs";
+import { industryFaqs } from "../app/industry/[slug]/faqs.mjs";
 import { resolveCopy, variablesFor } from "./service-template.mjs";
 
 const names = {"/contact":"Contact us","/blog":"Blog","/brands":"Brands","/work/creative":"Content & creative","/work/paid-media":"Paid media","/work/brand-strategy":"Brand strategy"};
@@ -25,7 +26,7 @@ export function schemaSource({path, pages, publicPath, site, service, city, coun
     const copy = resolveCopy(pages,path,{industry:original.values.accent,slug:publicPath(path).split("/").pop()});
     const {values,cards,story} = industryContent(slug,copy);
     return {...base,kind:"industry",name:values.title+" "+values.accent,description:values.intro,
-      faqs:[[story.question,story.answer]],listName:values.servicesHeading,
+      faqs:[[story.question,story.answer], ...industryFaqs[slug].items.map(({q,a}) => [q,a])],listName:values.servicesHeading,
       items:cards.map(card=>({name:card.name,url:link("/services/"+card.slug)}))};
   }
   if (!prefix) return;

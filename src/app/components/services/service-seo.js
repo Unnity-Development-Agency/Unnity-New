@@ -2,6 +2,7 @@ import { managed } from "@/lib/seo";
 import { originalPath } from "./locations";
 import { cityPath, countryLabel } from "./locations";
 import { site } from "../../site";
+import { marketReady } from "./market-plan.mjs";
 
 export { serviceAreas } from "./areas.mjs";
 export function parentHref(service) {
@@ -22,6 +23,7 @@ export function directoryMetadata(city = "Delhi", country) {
 export function serviceMetadata(service) {
   return managed(originalPath(service.city, service.slug, service.country), {
     title: service.seoTitle,
+    robots: { index: marketReady(service.city || "Delhi", service.slug, service.country), follow: true },
     description: service.description,
     ...(site.url
       ? { alternates: { canonical: cityPath(service.city, service.slug, service.country) } }
