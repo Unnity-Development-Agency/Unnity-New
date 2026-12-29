@@ -44,4 +44,66 @@ export const adStudies = [
     source: "in/think/ai-excellence/tata-aig-ai-marketing-insurance/",
   },
 ];
-export const studyUrl = study => "https://business.google.com/" + study.source;
+// Third-party results published by Meta. Keep the original three CMS slots first.
+export const metaStudies = [
+  {
+    brand: "Shield Legal", market: "Lead generation", topic: "SMS verification",
+    metric: "65.6% lower", label: "cost per signed contract",
+    steps: ["Lead form", "Verify phone", "Contract"],
+    insight: "Shield Legal compared lead ads with and without an SMS check on phone numbers.",
+    source: "shield-legal",
+  },
+  {
+    brand: "Purdy & Figg", market: "Home care", topic: "Account structure",
+    metric: "5.3% more", label: "incremental purchases",
+    steps: ["Ad sets", "Consolidation", "Purchases"],
+    insight: "The brand tested a simpler campaign structure against its previous setup for Black Friday.",
+    source: "purdy-and-figg",
+  },
+  {
+    brand: "ROBINMAY", market: "Taiwan", topic: "Creative testing",
+    metric: "38% lower", label: "cost per purchase",
+    steps: ["Usual ads", "Add Reels", "Compare costs"],
+    insight: "The handbag brand compared its standard sales campaign with a version that also ran Reels.",
+    source: "2-robinmay",
+  },
+  {
+    brand: "Mango", market: "Fashion", topic: "Catalogue ads",
+    metric: "65% more", label: "incremental purchases",
+    steps: ["Catalogue", "Product videos", "Orders"],
+    insight: "Mango added carousel and video catalogue ads to its usual mix and compared it with the original campaign.",
+    source: "2-mango",
+  },
+  {
+    brand: "Lorenzo di Pontti", market: "Chile", topic: "Audience discovery",
+    metric: "30% more", label: "add-to-cart events",
+    steps: ["Audience", "Fashion ads", "Add to cart"],
+    insight: "The retailer used Advantage+ audience in a sales campaign to reach more fashion shoppers.",
+    source: "lorenzo-di-pontti",
+  },
+  {
+    brand: "Gain City", market: "Retail", topic: "Black Friday reminders",
+    metric: "Lower cost", label: "per add to cart and per link click",
+    steps: ["Opt-in", "WhatsApp offer", "Basket"],
+    insight: "Gain City added WhatsApp offers for existing subscribers to its Facebook and Instagram campaign.",
+    source: "gain-city-bm-success-story",
+  },
+  {
+    brand: "Arcos Dorados", market: "Restaurants", topic: "Customer engagement",
+    metric: "3× higher", label: "open rate on WhatsApp compared with email",
+    steps: ["Click to chat", "Messages", "Opens"],
+    insight: "The company used ads to start WhatsApp chats and followed up with personalised marketing messages.",
+    source: "arcos-dorados-bm-success-story",
+  },
+  {
+    brand: "Toshiko", market: "Indonesia & Vietnam", topic: "Regional messaging",
+    metric: "93% more", label: "messages over 12 weeks",
+    steps: ["Local ads", "Regional chat", "Enquiries"],
+    insight: "Facebook ads connected shoppers to the WhatsApp team serving their country.",
+    source: "toshiko-bm-success-story",
+  },
+].map(study => ({ ...study, publisher: "Meta" }));
+
+export const studyUrl = study => study.publisher === "Meta"
+  ? "https://business.facebook.com/business/success/" + study.source
+  : "https://business.google.com/" + study.source;

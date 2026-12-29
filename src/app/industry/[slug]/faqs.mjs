@@ -7,6 +7,10 @@ export const industryFaqs = {
         a: "Yes. Unnity helps lawn mower dealers reach homeowners and landscaping teams through local SEO, Google Maps listings and Google Ads. A buyer searching for a ride-on mower can compare cutting widths, check nearby stock and request a demonstration from the right branch.",
       },
       {
+        q: "How should a mower dealer split its local PPC budget?",
+        a: "Start with separate budgets for new machines and servicing. Compare the margin on completed sales and workshop jobs before moving spend between campaigns.",
+      },
+      {
         q: "Which lawn mower keywords bring local buyers to a dealership?",
         a: "Pair the model or mower type with a buying action and the area you serve. Send “cordless mower demo near me” to a dealer page with available models and booking times. Route spare parts searches to the parts counter.",
       },
@@ -38,6 +42,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for apparel and fashion brands?",
         a: "Yes. Our fashion marketing services cover ecommerce SEO, Google Shopping and Instagram campaigns for clothing brands and boutiques. We match collection ads to available sizes and colours, then guide shoppers to an online checkout or a fitting at your nearest store.",
+      },
+      {
+        q: "How should a fashion brand assess a paid media agency?",
+        a: "Ask for revenue after returns and cancellations, divided by ad spend. Compare collections over the same return window and review product margin separately.",
       },
       {
         q: "Why do my clothing ads get clicks when the right size is sold out?",
@@ -73,6 +81,10 @@ export const industryFaqs = {
         a: "Yes. Unnity offers ecommerce SEO and Shopping campaigns for curtains, cushions and upholstery fabrics. We organise collections by room, material and measurements so shoppers can compare textures, request a swatch or order the right size.",
       },
       {
+        q: "Should a furnishing brand advertise fabric samples or full sets?",
+        a: "Offer swatches for fabrics where texture and colour affect the decision. Track how many sample buyers order a set before comparing that campaign with direct sales.",
+      },
+      {
         q: "How should a curtain store target searches by window size?",
         a: "Build a measuring guide that shows where to start and end each measurement. Link common drops to matching curtains and state whether the listed width covers one panel or the pair.",
       },
@@ -104,6 +116,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for home furniture stores?",
         a: "Yes. Our furniture marketing services combine local SEO for showrooms with Google Shopping and social ads for individual ranges. Someone searching for a compact sofa can check dimensions, delivery coverage and the nearest store displaying that model before making a trip.",
+      },
+      {
+        q: "How can a furniture store track sales after a showroom visit?",
+        a: "Give each viewing request a reference. Ask staff to add it to the order so the store can connect a paid click with the final sale and avoid counting it twice.",
       },
       {
         q: "How can local SEO bring sofa buyers into a showroom?",
@@ -139,6 +155,10 @@ export const industryFaqs = {
         a: "Yes. We help renovation contractors attract local project enquiries through home improvement SEO and Google Search ads. For example, a kitchen remodelling campaign can show nearby projects, explain the work involved and invite homeowners to request a site visit.",
       },
       {
+        q: "How do I reduce unsuitable leads from renovation ads?",
+        a: "State the service area and project types in the ad. Ask for a postcode, project scope and preferred start date, then track how many requests your team can quote.",
+      },
+      {
         q: "How do renovation companies get more relevant quote requests?",
         a: "State the work you handle, service area and typical project scope above the form. Ask for the property type, rooms involved and intended start date so the team can distinguish a full remodel from a small repair.",
       },
@@ -170,6 +190,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for office furniture suppliers?",
         a: "Yes. Unnity provides B2B lead generation for office furniture suppliers through product SEO, Google Ads and LinkedIn campaigns. We connect searches for bulk office chairs or modular workstations to specification sheets and quote forms that capture seat count, location and installation dates.",
+      },
+      {
+        q: "Should office furniture suppliers start with LinkedIn Ads or Google Ads?",
+        a: "Use search ads for buyers requesting quotes for specific products. Use LinkedIn to introduce completed fit-outs to facilities teams. Compare both channels by accepted quotes.",
       },
       {
         q: "What should a bulk office furniture enquiry form ask for?",
@@ -205,6 +229,10 @@ export const industryFaqs = {
         a: "Yes. For dental clinics, we focus on local SEO, Google Business Profile updates and appointment pages. For dental equipment suppliers, we build product comparisons and Google Ads campaigns that help practice managers check installation requirements and book an equipment demo.",
       },
       {
+        q: "Should a dental clinic start with local SEO services or Google Ads?",
+        a: "Start with accurate clinic listings, treatment pages and a working appointment form. Use Google Ads for locations with available slots. Compare cost per attended appointment without sending patient details to ad platforms.",
+      },
+      {
         q: "Should dental clinics and equipment suppliers use the same SEO pages?",
         a: "Separate patient appointments from equipment procurement. A patient searching for a nearby dentist needs clinic hours and booking details. A practice comparing dental chairs needs specifications, installation requirements and a supplier contact.",
       },
@@ -236,6 +264,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for dermatology clinics?",
         a: "Yes. Our dermatology marketing services focus on local search visibility and appointment booking. We optimise Google Business Profiles and branch pages so prospective patients can find a dermatologist nearby, check consultation hours and request a visit. Your clinic reviews the medical content.",
+      },
+      {
+        q: "What should a dermatologist include on a local SEO page?",
+        a: "List the practitioners at that branch, consultation types, opening hours, directions and booking steps. Explain when the clinic confirms a request and where patients can ask general questions.",
       },
       {
         q: "How can local SEO help patients find the right dermatology branch?",
@@ -271,6 +303,10 @@ export const industryFaqs = {
         a: "Yes. Unnity helps FMCG brands launch products through marketplace SEO, quick commerce advertising and creator campaigns. We match each promotion to the pack size and flavour available in the target area, then track trial orders and repeat purchases where retailer data allows.",
       },
       {
+        q: "How do FMCG brands measure the value of a trial pack campaign?",
+        a: "Compare the cost of a first order with repeat purchases over the normal replenishment period. Include sampling discounts and delivery costs when estimating margin.",
+      },
+      {
         q: "How should an FMCG brand launch a product on quick commerce?",
         a: "Check which delivery areas actually stock the launch pack. Run local campaigns where shoppers can order it, link to the exact listing and monitor stock gaps before increasing spend.",
       },
@@ -302,6 +338,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for kitchen appliance brands?",
         a: "Yes. We provide kitchen appliance SEO, Google Shopping campaigns and product demonstration videos. A shopper researching a built-in oven can compare model dimensions, see it used in a recipe and check which local dealer offers installation.",
+      },
+      {
+        q: "Which appliance searches should lead to a comparison page?",
+        a: "Send searches that include two model numbers or a capacity question to a comparison. Direct exact model searches to the product page with stock, accessories and a retailer link.",
       },
       {
         q: "Which keywords should appliance dealers target beyond brand names?",
@@ -337,6 +377,10 @@ export const industryFaqs = {
         a: "Yes. Our home fragrance marketing services include ecommerce SEO, short product demos and Shopping ads for room fresheners, reed diffusers and refills. We help first-time buyers choose a scent and make it easy for returning customers to find the right refill.",
       },
       {
+        q: "How can a diffuser brand bring customers back for refills?",
+        a: "Show refill compatibility on every device page. Offer reminders based on the stated usage range and measure repeat orders from shoppers who opted in.",
+      },
+      {
         q: "How can customers choose a room fragrance online without smelling it?",
         a: "Describe the dominant notes, perceived intensity and a familiar scent comparison. Group fragrances by preferences such as fresh citrus or warm woods and offer a discovery set if available.",
       },
@@ -368,6 +412,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for book publishers?",
         a: "Yes. Unnity plans book launch campaigns for publishers, from author interviews and sample chapters to search-friendly title pages. We connect genre and subject searches to the right edition and update retailer links as a book moves from preorder to release.",
+      },
+      {
+        q: "When should a book marketing agency start promoting a new release?",
+        a: "Start once a release date, approved cover and preorder destination are ready. Test excerpts before launch and move the main links to available editions when the book goes on sale.",
       },
       {
         q: "When should a publisher start a book launch campaign?",
@@ -403,6 +451,10 @@ export const industryFaqs = {
         a: "Yes. We help gyms and fitness studios reach nearby members through local SEO, Google Maps and Instagram ads. Campaigns feature actual classes, trainers and available trial times. We track attended trials and paid memberships to see which sessions attract regular members.",
       },
       {
+        q: "How should a gym evaluate a Facebook Ads agency?",
+        a: "Compare trial offers by the number of members who join after attending. Check time slots and follow-up speed before increasing spend on an offer with many missed trials.",
+      },
+      {
         q: "How can gym ads attract people who can attend regularly?",
         a: "Target areas within a realistic commute and show actual class times. A weekday morning strength class should lead to available morning trials at the advertised branch.",
       },
@@ -434,6 +486,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for B2B apparel sourcing platforms?",
         a: "Yes. Our B2B apparel sourcing campaigns combine manufacturer directory SEO with LinkedIn ads for fashion buyers. We highlight factory capabilities, minimum order quantities and sample timelines so buyers can shortlist suitable suppliers and submit a production brief.",
+      },
+      {
+        q: "What makes a garment sourcing enquiry useful to a supplier?",
+        a: "Ask for the fabric, target quantity, delivery country and sample deadline. Route the enquiry to manufacturers with matching capabilities and record whether a sample was approved.",
       },
       {
         q: "Which B2B search terms attract fashion brands looking for factories?",
@@ -469,6 +525,10 @@ export const industryFaqs = {
         a: "Yes. Unnity provides SEO and student lead generation for overseas education consultants. We build course and destination pages around upcoming university intakes, then use Google Ads to connect prospective students with counsellors who handle their preferred programme and country.",
       },
       {
+        q: "How can education consultants filter study abroad leads?",
+        a: "Ask about the intended course, intake, destination and current qualification. Match responses to available programmes and compare campaigns by eligible applicants who attend a session.",
+      },
+      {
         q: "How should a study abroad consultant target intake searches?",
         a: "Build pages around destination, course level and intake year. Link to university deadlines, show the date checked and update the next available intake when applications close.",
       },
@@ -500,6 +560,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for B2B shipping automation platforms?",
         a: "Yes. Our shipping software marketing services combine B2B SaaS SEO, integration guides and demo campaigns. Merchants searching for Shopify shipping automation can see how orders sync, how failed deliveries are handled and what to prepare for a demo based on their shipment volume.",
+      },
+      {
+        q: "Which shipping software leads should sales prioritise?",
+        a: "Check monthly order volume, current carriers, store platform and the workflow the buyer wants to automate. Book a technical demo when the required integrations are supported.",
       },
       {
         q: "What should a Shopify shipping integration page demonstrate?",
@@ -535,6 +599,10 @@ export const industryFaqs = {
         a: "Yes. We help hotels and resorts attract direct bookings through local SEO, destination guides and Google Ads. We check the path from a room search to the reservation screen so guests can confirm dates, rates and cancellation terms before paying.",
       },
       {
+        q: "How should hotels compare direct booking ads with travel portals?",
+        a: "Compare the ad cost per completed stay with commission for a comparable reservation. Include cancellations, discounts and booking fees for the same room type and dates.",
+      },
+      {
         q: "Why do guests leave a hotel website after clicking Check availability?",
         a: "Test whether dates, guest count, room type and displayed rate carry into the booking engine. Check the final price on mobile and explain taxes, meal plans and cancellation terms before payment.",
       },
@@ -566,6 +634,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for pet product brands?",
         a: "Yes. We help pet brands sell online through ecommerce SEO, Google Shopping and creator demonstrations. For a dog harness campaign, for example, we can pair a fitting video with a measurement guide and link shoppers directly to the size shown.",
+      },
+      {
+        q: "How can pet brands reduce returns from shopping ads?",
+        a: "Put measurements and fitting instructions next to the size selector. Track return reasons by variant and revise ads that send shoppers to the wrong size.",
       },
       {
         q: "How can a pet brand reduce dog harness size exchanges?",
@@ -601,6 +673,10 @@ export const industryFaqs = {
         a: "Yes. Unnity provides travel eSIM marketing through destination SEO, paid search and mobile plan comparisons. We help travellers check network coverage, phone compatibility and when validity starts before buying a plan for their trip.",
       },
       {
+        q: "Which conversion should an eSIM campaign track?",
+        a: "Track payment and activation separately. A gap between them can point to incompatible devices or confusing installation steps. Compare the cost of activated plans by destination.",
+      },
+      {
         q: "What should a destination eSIM landing page tell travellers?",
         a: "List covered countries, partner networks where confirmed, data allowance, validity and whether calls or texts are included. Put the activation trigger and top-up options beside the plan price.",
       },
@@ -632,6 +708,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for music distribution platforms?",
         a: "Yes. We help music distribution platforms attract independent artists through release guides, search campaigns and creator partnerships. Our content explains fees, artwork requirements and release timelines, then guides artists from account creation to their first submitted track.",
+      },
+      {
+        q: "How can a distribution platform measure artist acquisition?",
+        a: "Track the steps from account creation to a valid first release. Compare cost per accepted release and identify the upload step where artists most often need help.",
       },
       {
         q: "How can a music distributor attract independent artists ready to release?",
@@ -667,6 +747,10 @@ export const industryFaqs = {
         a: "Yes. Our architecture marketing services combine local SEO, portfolio optimisation and project enquiry pages. We organise work by building type and site constraints so a client planning a narrow-plot home, for example, can find a relevant project and request a consultation.",
       },
       {
+        q: "What should an architect ask before booking a consultation?",
+        a: "Collect the site location, project type, approximate area and intended timeline. Send a relevant portfolio example before the meeting and record which enquiries become proposals.",
+      },
+      {
         q: "Which architecture portfolio pages attract relevant project enquiries?",
         a: "Group work by project type and constraints clients recognise, such as narrow plots or office conversions. Give each project a page explaining the brief, site conditions and the firm’s role.",
       },
@@ -698,6 +782,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for law firms?",
         a: "Yes. Unnity supports law firms with technical SEO, practice area pages and accessible website design. We help visitors find jurisdiction-specific information and office contacts. The firm reviews content and outreach plans against its professional obligations before publication.",
+      },
+      {
+        q: "What does a law firm SEO audit cover?",
+        a: "Review how practice areas and offices are indexed, check lawyer profiles and test contact routes. Flag outdated articles for legal review and keep confidential matters out of public examples.",
       },
       {
         q: "How should a law firm organise practice area information?",
@@ -733,6 +821,10 @@ export const industryFaqs = {
         a: "Yes. We provide local SEO and Google Ads for taxi operators, airport transfers and outstation cab services. Route pages show pickup points, fare inclusions and vehicle options, then guide passengers to a booking form, phone call or WhatsApp enquiry.",
       },
       {
+        q: "How can a PPC advertising agency reduce wasted spend on cab bookings?",
+        a: "Compare requested pickup areas with actual fleet coverage. Exclude unsupported routes, schedule ads around available vehicles and review cost per completed ride.",
+      },
+      {
         q: "Which details make an airport taxi page useful for local search?",
         a: "Name the airport, terminals served, pickup zones and driver contact process. Explain how waiting time is counted and what the passenger should do if a flight is delayed.",
       },
@@ -764,6 +856,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for jewellery brands and stores?",
         a: "Yes. Our jewellery marketing services combine local showroom SEO, bridal collection campaigns and close-up product videos. We help shoppers compare designs, understand pricing and save the pieces they want to see at a private viewing.",
+      },
+      {
+        q: "How can an Instagram Ads agency connect jewellery ads to store sales?",
+        a: "Carry the design reference and selected branch into the appointment request. Ask staff to record viewings and orders against that reference so the team can compare collections.",
       },
       {
         q: "How can a jewellery store turn bridal searches into appointments?",
@@ -799,6 +895,10 @@ export const industryFaqs = {
         a: "Yes. We run ecommerce SEO and Google Shopping campaigns for men’s accessories, including leather belts, slim wallets and personalised gifts. Product pages show fit, material and capacity, while seasonal ads lead to gift options that can arrive by the buyer’s deadline.",
       },
       {
+        q: "Which details help accessories shoppers choose a gift online?",
+        a: "Show how to measure an existing belt, what fits in the wallet and when personalised orders ship. Keep the selected colour and initials visible at checkout.",
+      },
+      {
         q: "How can a belt size guide reduce exchanges?",
         a: "Show how the brand measures a belt with a labelled diagram of the buckle and fastening hole. Explain the difference between total strap length and fit length, then map that measurement to available sizes.",
       },
@@ -830,6 +930,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for drone suppliers and training providers?",
         a: "Yes. Unnity helps drone suppliers reach commercial buyers through technical SEO, application videos and equipment demo campaigns. Separate training pages cover course schedules, practical sessions and prerequisites so prospective trainees can find the right batch.",
+      },
+      {
+        q: "What should a drone supplier collect before a product demo?",
+        a: "Ask about the intended application, site conditions, required output and timeline. Use those details to select the relevant model and demonstration format.",
       },
       {
         q: "How can drone dealers separate equipment buyers from training enquiries?",
@@ -865,6 +969,10 @@ export const industryFaqs = {
         a: "Yes. We help matrimonial services explain membership options and assisted matchmaking through search-friendly pages and registration campaigns. For wedding service providers, we use local SEO and portfolio content to attract enquiries by location, guest count and event date.",
       },
       {
+        q: "Why do matrimony registrations stop midway?",
+        a: "Review drop-off at each step with aggregated counts. Explain why information is requested, who can see it and how someone can return to a saved profile.",
+      },
+      {
         q: "How should a matrimonial website explain assisted matchmaking?",
         a: "Describe who shortlists profiles, how introductions are arranged and what the member controls. Show the frequency of contact and the services included at each membership level.",
       },
@@ -896,6 +1004,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for solar lighting brands?",
         a: "Yes. Our solar lighting marketing services include product SEO, Google Shopping and night-time demonstrations. We help buyers compare garden lights, motion sensor lights and wall-mounted models by coverage, panel position and runtime under stated test conditions.",
+      },
+      {
+        q: "How should solar lighting brands separate retail and project leads?",
+        a: "Send home buyers to a product page with price and stock. Give project teams a quote form for site type, unit count and installation needs. Measure orders and quotations separately.",
       },
       {
         q: "Which solar light keywords reflect different installation needs?",
@@ -931,6 +1043,10 @@ export const industryFaqs = {
         a: "Yes. We help candle brands market scented collections and gift sets through ecommerce SEO, Instagram content and seasonal Shopping ads. Retail campaigns highlight scent notes and delivery dates, while corporate gifting pages collect quantities, branding needs and deadlines.",
       },
       {
+        q: "When should a candle brand stop running seasonal gift ads?",
+        a: "Work back from the delivery deadline using production, packing and courier times. Switch to available pickup options or later occasions once a delivery promise is no longer realistic.",
+      },
+      {
         q: "How can a candle brand sell scents online?",
         a: "Describe what the fragrance smells like before lighting and as it burns. Use familiar notes, a consistent intensity scale and a comparison with another scent in the collection.",
       },
@@ -962,6 +1078,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for beauty and cosmetics brands?",
         a: "Yes. Unnity provides beauty ecommerce SEO, creator marketing and paid social campaigns for cosmetics brands. We link tutorials to the exact shades and products used, helping shoppers compare finishes, check availability and build a routine they can purchase.",
+      },
+      {
+        q: "How should a beauty brand compare a social media marketing agency and a paid ads team?",
+        a: "Ask who develops tutorials and who manages distribution. Test each creator against the same offer, audience and attribution window. Compare cost per first order and returns by shade.",
       },
       {
         q: "How can foundation shade pages help shoppers choose online?",
@@ -997,6 +1117,10 @@ export const industryFaqs = {
         a: "Yes. We help celebration venues attract local bookings through Google Maps, search ads and Instagram room tours. A group planning a private birthday screening can compare packages, check capacity and reserve an available slot at the right branch.",
       },
       {
+        q: "Which venue enquiries should a team prioritise?",
+        a: "Check date availability, event type, guest count and budget against the package. Offer a tour when the space fits or suggest another available date.",
+      },
+      {
         q: "How can a private screening venue reach birthday planners nearby?",
         a: "Build a birthday page for the actual branch with a room tour, group capacity, location and available time slots. Show how early guests can arrive for the surprise.",
       },
@@ -1028,6 +1152,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for steel suppliers and manufacturers?",
         a: "Yes. Our B2B steel marketing services combine industrial SEO and Google Search campaigns for specific grades, forms and dimensions. We guide procurement teams from a specification search to a quotation request that includes quantity, delivery location and required dates.",
+      },
+      {
+        q: "What should a B2B lead generation campaign for steel measure?",
+        a: "Track enquiries with enough detail to quote, the value of quotations issued and resulting orders. Separate repeat requests from new buyers when reviewing acquisition costs.",
       },
       {
         q: "Which SEO keywords bring steel buyers with a specific requirement?",
@@ -1063,6 +1191,10 @@ export const industryFaqs = {
         a: "Yes. We provide B2B technology marketing for IT service providers and SaaS companies through technical SEO, LinkedIn campaigns and software case studies. We build separate paths for buyers who want to test an integration, book a demo or discuss a custom project.",
       },
       {
+        q: "How should an IT company compare a PPC agency with a lead generation agency?",
+        a: "Ask each provider how it defines a qualified opportunity, verifies target accounts and connects campaign costs to sales records. Compare accepted opportunities over the same sales cycle.",
+      },
+      {
         q: "How can an IT company attract buyers searching for a specific integration?",
         a: "Publish a page for each supported integration with a real workflow, setup requirements, data direction and limitations. Show a sample result and offer a technical walkthrough for complex setups.",
       },
@@ -1094,6 +1226,10 @@ export const industryFaqs = {
       {
         q: "Does Unnity provide digital marketing services for space-saving furniture brands?",
         a: "Yes. We help space-saving furniture brands reach shoppers through product SEO, Google Shopping and room transformation videos. For a folding desk or wall bed, we show the full opening clearance and installation requirements before inviting the shopper to order or request a site assessment.",
+      },
+      {
+        q: "What should a wall bed landing page show before a quote request?",
+        a: "Show open and closed dimensions, ceiling clearance and installation requirements. Let buyers submit room measurements and a postcode so the team can assess fit and service coverage.",
       },
       {
         q: "How can a folding furniture page help shoppers check room fit?",

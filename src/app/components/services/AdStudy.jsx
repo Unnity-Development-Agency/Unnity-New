@@ -3,11 +3,12 @@ import { ArrowRight } from "lucide-react";
 import "./ad-study.css";
 
 export default function AdStudy({ study }) {
+  const meta = study.publisher === "Meta";
   return (
     <div className="ad-study">
       <div className="ad-study-bar">
-        <Image src="/images/technologies/googleads.svg" alt="" width={26} height={26} unoptimized />
-        Google Ads <span>Published case study</span>
+        <Image src={meta ? "/images/technologies/meta.svg" : "/images/technologies/googleads.svg"} alt="" width={26} height={26} unoptimized />
+        {meta ? "Meta Ads" : "Google Ads"} <span>Published case study</span>
       </div>
       <div className="ad-study-company"><strong>{study.brand}</strong><span>{study.market}</span></div>
       <div className="ad-study-result">

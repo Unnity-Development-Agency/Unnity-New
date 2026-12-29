@@ -12,6 +12,11 @@ export const solutionQuestions = {
     ["Why are Facebook leads hard to reach?", "Compare instant forms with website enquiries. Check response time, contact details and how many leads book a call."],
     ["Which Instagram ads bring profitable orders?", "Match purchases to order records and separate new buyers from returning customers before comparing acquisition costs."],
     ["Is the audience or the creative the problem?", "Keep the audience and offer fixed, change the opening message and compare completed actions across versions."],
+    ["Which products should we advertise first?", "Start with products that have reliable stock and enough margin to cover delivery, returns and the cost of acquiring a buyer."],
+    ["How can we tell if the campaign reached new buyers?", "Match completed orders to customer history and compare the cost of a first purchase across audiences."],
+    ["Who should see a reminder?", "Separate product viewers from shoppers who started checkout. Test a reminder against a group that receives none and compare completed purchases."],
+    ["Which conversations are worth paying for?", "Track replies that progress to a product recommendation, appointment or order. Compare cost per qualified conversation across ads."],
+    ["When is a new market ready for more budget?", "Check delivered orders, return rates and support capacity by region. Increase spend only when the margin on those orders supports it."],
   ],
   "linkedin-ads": [
     ["Are we reaching decision makers?", "Match job roles and company size to accepted sales opportunities. Exclude audiences that repeatedly submit unsuitable enquiries."],

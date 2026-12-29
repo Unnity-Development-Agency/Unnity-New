@@ -2,7 +2,7 @@
 export const marketing = {
   apparel: {
     question: "How can digital marketing help clothing and fashion stores get more customers?",
-    answer: "A shopper looking for a dress nearby wants to know what’s in stock, how it fits and whether the store is open. Unnity can connect your Google Maps listing, local SEO and social ads to the same collection. Recent reviews build trust, and a quick reply about a size or colour can turn an enquiry into a store visit.",
+    answer: "Connect Google Maps, local SEO and Meta Ads to collections available at the nearest store. Show current sizes, opening hours and pickup options. A shopper can then reserve a dress in the right size, and the store can count how many reservations became sales.",
     steps: [
       "Compete with online convenience by offering local pickup and size reservations.",
       "Show up in “near me” searches with accurate hours, directions and photos on Google Maps.",
@@ -21,7 +21,7 @@ export const marketing = {
   },
   "home-furniture": {
     question: "How can furniture stores turn online research into showroom visits?",
-    answer: "Shoppers comparing sofas need to know what will fit through the door and which finishes they can see in person. Local search pages can bring them to the right collection and show where a display model is available.",
+    answer: "Send each local search or Google Ad to a page showing the nearest showroom with that model on display. Include door clearance, dimensions and available finishes. Give each viewing request a reference so staff can link the visit and any sale to the campaign.",
     steps: ["Publish dimensions and finishes.", "Show showroom availability.", "Make it easy to request a viewing."],
   },
   "home-improvement": {
@@ -66,7 +66,7 @@ export const marketing = {
   },
   fitness: {
     question: "How can fitness studios turn local interest into trial bookings?",
-    answer: "A first-time visitor may be unsure which class suits them. Trainer introductions and short class previews can lead directly to a timetable with beginner sessions and trial availability.",
+    answer: "Link each local ad to a beginner-friendly class with a trainer preview and available trial slots. Match bookings to attendance and membership records to see what each new member cost.",
     steps: ["Reach people near the studio.", "Show the pace of each class.", "Let visitors reserve a trial on mobile."],
   },
   "b2b-apparel-sourcing-platform": {
@@ -86,7 +86,7 @@ export const marketing = {
   },
   hotels: {
     question: "How can digital marketing help hotels get more direct bookings?",
-    answer: "A traveller searching near a landmark wants to check distance, room options and dates. Local listings and destination pages can bring them to a mobile booking page that shows the rooms available for their stay.",
+    answer: "Send travellers to a mobile booking page that keeps their selected dates and shows available rooms, total price and distance from the landmark they searched for. Compare Google Ads spend with confirmed direct stays after cancellations.",
     steps: ["Show nearby landmarks and travel times.", "Match photos to room types.", "Keep dates selected through checkout."],
   },
   "pet-industry": {
@@ -151,7 +151,7 @@ export const marketing = {
   },
   beauty: {
     question: "How can beauty brands turn tutorial views into product discovery?",
-    answer: "A viewer following a tutorial may want the exact shade or product used in one step. Linking the video to a product guide helps them compare options and build a basket from the look.",
+    answer: "Link each tutorial to the exact shade and finish used in the video. Keep the variant selected on mobile and show swatches in different lighting. Compare orders from each creator and ad against the spend on that tutorial.",
     steps: ["Name the products used in each step.", "Show shades in different lighting.", "Link directly to the matching variant."],
   },
   "entertainment-celebrations": {
@@ -166,7 +166,7 @@ export const marketing = {
   },
   it: {
     question: "How can IT companies reach buyers researching a solution?",
-    answer: "A team looking to replace a manual process may search for the problem before it searches for software. Technical guides and case studies can show a relevant workflow and lead to a focused demo.",
+    answer: "Start with the task the buyer wants to improve. A technical guide can show how the software fits their current workflow, while a LinkedIn campaign can invite the right decision makers to a demo. Compare the cost per qualified meeting across channels.",
     steps: ["Answer specific technical searches.", "Show how an integration works.", "Let buyers choose a demo topic."],
   },
   "space-saving": {

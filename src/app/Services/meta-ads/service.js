@@ -85,6 +85,26 @@ export const service = {
     [
       "Creative testing programmes",
       "Build a repeatable process for comparing messages and learning which ideas deserve further investment."
+    ],
+    [
+      "Drive More Product Sales",
+      "Connect Facebook and Instagram catalogue ads to in-stock variants. Compare completed orders with spend after returns and cancellations."
+    ],
+    [
+      "Reach Potential Buyers",
+      "Test which messages introduce your products to new shoppers. Follow first visits through to baskets and first purchases."
+    ],
+    [
+      "Retarget Interested Shoppers",
+      "Bring interested shoppers back to the products they viewed. Exclude recent buyers and reserve WhatsApp offers for people who opted in."
+    ],
+    [
+      "Build Customer Engagement",
+      "Use click-to-message ads to start conversations about sizing, stock or delivery. Give your team a clear next step for each question."
+    ],
+    [
+      "Expand into New Markets",
+      "Test one region at a time with local pricing, language and delivery options. Compare confirmed sales and fulfilment costs before expanding."
     ]
   ],
   "processHeading": "From the first conversation to the next decision.",

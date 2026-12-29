@@ -3,8 +3,7 @@
 import { topics } from "./topics.mjs";
 export { industryAudience } from "./topics.mjs";
 export function industryMetadata(slug) {
-  const [audience, description] = topics[slug];
-  const title = "Digital Marketing for " + audience;
+  const [, description, title] = topics[slug];
   const path = "/industry/" + slug;
   return {
     title,

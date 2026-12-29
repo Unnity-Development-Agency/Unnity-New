@@ -6,9 +6,11 @@ import Services from "./components/services/Services";
 import GrowthStories from "./components/GrowthStories";
 import LegacyHero from "./components/LegacyHero";
 import AboutUnnity from "./components/AboutUnnity";
+import TrustedBrands from "./components/TrustedBrands";
 import Showcase from "./components/showcase/Showcase";
 import HowWeWork from "./components/HowWeWork";
 import ClientsSay from "./components/ClientSays";
+import MeetTeam from "./components/MeetTeam";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 import SeoContent from "./components/SeoContent";
@@ -19,13 +21,17 @@ export const metadata = managed("/", { title: { absolute: site.title }, descript
 export default function Home() {
   return (
     <main id="main-content" className="home-page" tabIndex={-1}>
-      <GatewayExperience introduction={<AboutUnnity />} services={<Services />}>
+      <GatewayExperience
+        introduction={<><AboutUnnity /><TrustedBrands /></>}
+        services={<Services />}
+      >
         <LegacyHero />
       </GatewayExperience>
       <Showcase />
       {/* <GrowthStories /> */}
       <HowWeWork />
       <ClientsSay />
+      <MeetTeam />
       <FAQ />
       <SeoContent />
       <PageSchema path="/" />

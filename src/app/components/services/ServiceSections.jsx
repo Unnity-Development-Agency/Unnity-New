@@ -6,7 +6,7 @@ import ServicePresentation from "./ServicePresentation";
 import SolutionShowcase from "./SolutionShowcase";
 import { solutionContent } from "./solution-content.mjs";
 import AdStudy from "./AdStudy";
-import { adStudies, studyUrl } from "./ad-studies.mjs";
+import { adStudies, metaStudies, studyUrl } from "./ad-studies.mjs";
 import ServiceStrengths from "./ServiceStrengths";
 import TechnologyStack from "./TechnologyStack";
 import strengths from "./service-strengths.json";
@@ -31,13 +31,13 @@ export function ServiceSolutions({ service }) {
     ([title, text, previewType = "project"], index) => {
       const detail = details[index];
       const linkedDetail = { ...detail, text: serviceText(detail.text, service), answer: serviceText(detail.answer, service), local: serviceText(detail.local, service) };
-      const study = service.slug === "google-ads" && adStudies[index];
+      const study = service.slug === "meta-ads" ? metaStudies[index] : service.slug === "google-ads" && adStudies[index];
       if (study) {
         return {
           title,
           ...linkedDetail,
           type: "case-study",
-          source: { href: studyUrl(study), brand: study.brand, summary: study.metric + " · " + study.label },
+          source: { href: studyUrl(study), brand: study.brand, publisher: study.publisher || "Google", summary: study.metric + " · " + study.label },
           preview: <AdStudy study={study} />,
         };
       }
@@ -84,7 +84,7 @@ export function ServiceSolutions({ service }) {
         heading={service.copy?.solutionsTitle || solutionHeadings[service.slug]}
         label={service.copy?.solutionsLabel}
         menuLabel={service.copy?.solutionsMenu}
-        items={service.slug === "google-ads" ? [...items.slice(3), ...items.slice(0, 3)] : items}
+        items={["google-ads", "meta-ads"].includes(service.slug) ? [...items.slice(3), ...items.slice(0, 3)] : items}
         intro={serviceText(intro, service)}
         question={question}
       />

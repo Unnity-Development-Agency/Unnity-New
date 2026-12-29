@@ -65,9 +65,9 @@ export default function IndustryReviews() {
   return (
     <section className="industry-reviews" aria-labelledby="industry-reviews-title" data-nosnippet="">
       <header>
-        <h2 id="industry-reviews-title">Loved by Clients</h2>
-        <p>From the first brief to launch day, here’s what working together can look like.</p>
-        <small>Sample reviews · Illustrative profiles and ratings</small>
+        <h2 id="industry-reviews-title">Example client feedback</h2>
+        <p>These fictional examples illustrate the kinds of decisions we discuss during a project.</p>
+        <small>All names, photos and ratings are illustrative.</small>
       </header>
       <div className="industry-review-window" role="region" aria-label="Sample client reviews" tabIndex={0}>
         <div className="industry-review-track">

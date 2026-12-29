@@ -138,8 +138,8 @@ export default function SolutionShowcase({ name, items, intro, question, heading
               </div>}
               {source && (
                 <a className="ad-study-source" href={source.href} target="_blank" rel="noopener noreferrer"
-                  aria-label={source.brand + " case study by Google. " + source.summary + ". Opens in a new tab."}>
-                  {source.brand} case study by Google <ArrowUpRight size={15} aria-hidden="true" />
+                  aria-label={source.brand + " case study by " + source.publisher + ". " + source.summary + ". Opens in a new tab."}>
+                  {source.brand} case study by {source.publisher} <ArrowUpRight size={15} aria-hidden="true" />
                 </a>
               )}
             </article>

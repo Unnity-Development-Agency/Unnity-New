@@ -33,17 +33,17 @@ export const searchCopy = {
   ],
   "google-ads": [
     "Google Ads Agency",
-    "Paying for clicks but getting few calls? Our Google Ads management services track search terms, wasted spend and qualified leads by PIN code in {place}.",
+    "Paying for clicks outside {place}? Our Google Ads management services check PIN codes, search terms and the cost of each qualified enquiry.",
     "If calls and sales reports disagree, start with a conversion tracking audit before raising your PPC budget.",
   ],
   "meta-ads": [
-    "Facebook & Instagram Ads Agency",
-    "Facebook leads going cold? Our Facebook advertising agency tests Reels and lead forms, then checks which {leads} convert in {place}.",
+    "Meta Ads Agency",
+    "Getting Facebook leads that never reply? Compare Instagram Reels and Facebook forms by WhatsApp replies and booked appointments in {place}.",
     "Use UGC video to answer the most common objection before asking people to submit a form.",
   ],
   "linkedin-ads": [
     "LinkedIn Ads Agency",
-    "Reaching the wrong decision makers? Our LinkedIn Ads agency targets job roles and checks which {leads} become B2B sales meetings in {place}.",
+    "Brochure downloads but few meetings in {place}? Target buying teams with LinkedIn Ads and compare WhatsApp enquiries with qualified demos.",
     "Support LinkedIn lead generation with content marketing that answers procurement questions.",
   ],
   "amazon-ads": [
@@ -113,7 +113,7 @@ export const searchCopy = {
   ],
   "social-performance-combo": [
     "Performance Marketing Agency",
-    "Which posts deserve ad spend? Our performance marketing company compares creative tests, acquisition costs and {leads} for {place} teams.",
+    "Which ads bring sales in {place}? Our performance marketing services track organic posts and paid ads through WhatsApp enquiries to orders.",
     "Compare Google Ads and Meta Ads using the same definition of a qualified lead.",
   ],
   "video-production": [
@@ -454,12 +454,68 @@ const marketTerms = {
   }
 };
 
+export function directoryDescription(city, country, area) {
+  const local = {
+    Delhi: "Need more showroom visits or online orders? Compare SEO, Google Ads and performance marketing services in Delhi NCR, India, by the outcome you want.",
+    Noida: "Which channels bring customers to the right branch in Noida? Compare local SEO, Google Ads and booking pages for Sector 62 and the Expressway.",
+    Gurugram: "Need qualified B2B enquiries in Gurugram? Compare LinkedIn Ads, Google Ads and website services that help buyers move from research to a meeting.",
+    Faridabad: "Getting enquiries without enough detail to quote? Compare industrial SEO, Google Ads and website services for suppliers in Faridabad.",
+    Lucknow: "Want local footfall and online orders in Lucknow? Compare Maps, social media and paid ads for store appointments and ecommerce sales.",
+  };
+  const markets = {
+    "united-states": `Which channels bring qualified calls in ${area}? Compare SEO, Google Ads and landing pages for your target ZIP codes and service area.`,
+    "united-kingdom": `Where do enquiries turn into booked work in ${area}? Compare local SEO, paid media and website services by postcode and customer journey.`,
+    "united-arab-emirates": `Need more bookings in ${area}? Explore Arabic and English ad campaigns, local SEO and mobile pages that connect customers to WhatsApp.`,
+    australia: `Which suburbs bring paying customers in ${area}? Compare Google Ads, local SEO and website services for the areas your team covers.`,
+    singapore: `Want more visits to your outlet in ${area}? Compare Maps, search ads and social campaigns that help customers find and book the right branch.`,
+  };
+  return markets[country] || (!country && local[city]) ||
+    `Getting traffic but few sales? Compare Google Ads, SEO, social media and web development for your business in ${area}. See what each service includes.`;
+}
+
+const googleAdsByCity = {
+  Delhi: "Paying for clicks but getting few calls? Our Google Ads management services in Delhi NCR track Hindi and English searches through to booked visits.",
+  Noida: "Which Google Ads bring students to a trial class in Noida? Compare Sector 62 and Expressway leads by attendance and cost per enrolment.",
+  Gurugram: "Are day passes eating into your office leasing budget? See how Google Ads in Gurugram can separate casual visits from private office tours.",
+  Faridabad: "Need quote requests with drawings and quantities? See how we separate repeat parts orders from custom manufacturing leads in Faridabad with Google Ads.",
+  Lucknow: "Which Google Ads lead to fittings in Lucknow and which bring online orders? Compare studio appointments with delivered sales after returns.",
+};
+
 const googleAdsDescriptions = {
   "united-states": "Paying for calls outside your service area? Our Google Ads management team checks ZIP codes, search terms and booked jobs in {place}.",
   "united-kingdom": "Getting enquiries your team cannot cover? We compare Google Ads spend with booked work by postcode and opening hours in {place}.",
   "united-arab-emirates": "Which ads bring bookings in {place}? Compare Arabic and English Google Ads campaigns by cost per confirmed call or WhatsApp booking.",
   australia: "Paying for leads too far away? We compare Google Ads spend by suburb and postcode with the jobs your team accepts in {place}.",
   singapore: "Which Google Ads bring customers to your {place} outlets? Compare nearby MRT searches, requests for directions and confirmed bookings.",
+};
+
+const metaAdsDescriptions = {
+  "united-states": "Which Facebook and Instagram leads actually show up? Compare lead forms, call quality and cost per booked appointment by ZIP code in {place}.",
+  "united-kingdom": "Getting Facebook enquiries outside your catchment? Compare Instagram ads and lead forms by postcode and confirmed appointments in {place}.",
+  "united-arab-emirates": "Which Meta Ads bring WhatsApp bookings in {place}? Compare Arabic and English Reels by reply rate and cost per confirmed appointment.",
+  australia: "Too many Facebook leads outside your service area? Compare Instagram and Facebook campaigns by suburb and cost per booked job in {place}.",
+  singapore: "Which Facebook and Instagram ads fill appointments in {place}? Match lead forms to the right outlet and compare actual visits per campaign.",
+};
+
+const performanceDescriptions = {
+  "united-states": "Which posts deserve a paid budget in {place}? Compare organic reach and paid ads by qualified calls, booked jobs and cost per customer by ZIP code.",
+  "united-kingdom": "Which campaigns bring customers in {place}? Compare organic posts and paid media by postcode, qualified enquiries and cost per sale.",
+  "united-arab-emirates": "Which creative brings bookings in {place}? Compare Arabic and English posts with paid campaigns by confirmed WhatsApp bookings and cost in AED.",
+  australia: "Which social posts are worth promoting in {place}? Compare paid and organic enquiries by suburb, accepted jobs and cost per new customer.",
+  singapore: "Which campaigns bring customers to your {place} outlet? Compare organic posts with paid ads by confirmed visits and cost per booking in SGD.",
+};
+
+const campaignDescriptions = {
+  "google-ads": googleAdsDescriptions,
+  "meta-ads": metaAdsDescriptions,
+  "social-performance-combo": performanceDescriptions,
+  "linkedin-ads": {
+    "united-states": "Paying for LinkedIn leads without sales calls in {place}? Check job titles and target accounts against qualified meetings and cost per opportunity in USD.",
+    "united-kingdom": "Getting downloads but few demos in {place}? Compare LinkedIn campaigns by decision maker, target account and cost per meeting in pounds.",
+    "united-arab-emirates": "Which LinkedIn ads reach procurement teams in {place}? Compare Arabic and English campaigns by qualified meetings and cost per opportunity in AED.",
+    australia: "Are the right companies booking demos in {place}? Check LinkedIn leads against target accounts and compare cost per sales meeting in AUD.",
+    singapore: "Which LinkedIn leads can approve a purchase in {place}? Separate regional buyers from local teams and compare cost per qualified meeting in SGD.",
+  },
 };
 
 export function searchMetadata({ slug, city = "Delhi", country, countryName }) {
@@ -469,13 +525,15 @@ export function searchMetadata({ slug, city = "Delhi", country, countryName }) {
   const area = delhi ? "Delhi NCR" : city;
   const suffix = countryName && city !== countryName ? ", " + countryName : "";
   const place = city === "Newcastle" ? (country === "australia" || country === "Australia" ? "Newcastle, NSW" : "Newcastle upon Tyne") : area;
-  const localise = text => (country === "united-states" || country === "United States")
+  const market = country === "UAE" || country === "UAE (Dubai)" ? "united-arab-emirates" : (country || "india").toLowerCase().replaceAll(" ", "-");
+  const localise = text => market === "united-states"
     ? text.replaceAll("enquir", "inquir").replaceAll("colour", "color").replaceAll("catalogue", "catalog")
       .replaceAll("recognis", "recogniz").replaceAll("prioritis", "prioritiz").replaceAll("optimisation", "optimization").replaceAll("Optimisation", "Optimization")
     : text;
   const heading = localise(entry[0]);
-  const terms = marketTerms[country] || marketTerms.india;
-  const template = (slug === "google-ads" && googleAdsDescriptions[country]) || entry[1];
+  const terms = marketTerms[market] || marketTerms.india;
+  const localGoogle = slug === "google-ads" && market === "india" && googleAdsByCity[city];
+  const template = localGoogle || campaignDescriptions[slug]?.[market] || entry[1];
   const description = localise(template.replace(/\{(\w+)\}/g, (_, key) => key === "place" ? place : terms[key]));
   return {
     heading,

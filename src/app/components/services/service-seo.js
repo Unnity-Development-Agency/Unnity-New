@@ -1,4 +1,4 @@
-import { searchMetadata } from "./search-copy.mjs";
+import { directoryDescription, searchMetadata } from "./search-copy.mjs";
 import { managed } from "@/lib/seo";
 import { originalPath } from "./locations";
 import { cityPath, countryLabel } from "./locations";
@@ -17,7 +17,7 @@ export function directoryMetadata(city = "Delhi", country) {
     city,
     country: country?.slug,
     seoTitle: "Digital Marketing Agency" + (city === "Delhi" ? " in " : " for ") + area,
-    description: "Getting traffic but few sales? Compare Google Ads, SEO, social media and web development for your business in " + area + ". See what each service includes.",
+    description: directoryDescription(city, country?.slug, area),
   });
 }
 
