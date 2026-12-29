@@ -5,7 +5,7 @@ const cp = require('node:child_process');
  const response = await fetch('http://localhost:3000');
  assert.equal(response.status, 200);
  const html = await response.text();
- assert.match(html, /Unnity Media \| Digital Marketing/);
+ assert.match(html, /Unnity \| Digital Marketing/);
  assert.match(html, /name="description"/);
  assert.match(html, /property="og:title"/);
  assert.match(html, /name="twitter:card" content="summary_large_image"/);

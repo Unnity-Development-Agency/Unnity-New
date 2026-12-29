@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore } from "react";
+import { useRouter } from "next/navigation";
 import { Check, ChevronDown, MapPin, Search, X } from "lucide-react";
 import Image from "next/image";
 import { markets, parsePreference, preferenceCookie, preferenceValue, preferredPath, serviceRoute } from "../services/preferences";
@@ -32,6 +33,7 @@ function Flag({ market }) {
 }
 
 export default function LocationPicker({ current, onOpen }) {
+  const router = useRouter();
   const dialog = useRef(null);
   const [draft, setDraft] = useState(null);
   const [field, setField] = useState(null);
@@ -77,7 +79,7 @@ export default function LocationPicker({ current, onOpen }) {
       return;
     }
     window.dispatchEvent(new Event("market-change"));
-    if (url.href !== location.href) location.assign(url.href);
+    if (url.href !== location.href) router.push(url.pathname + url.search + url.hash);
   }
   return <>
     <button type="button" className="market-trigger" translate="no" title={current.city + ", " + current.market.name} aria-haspopup="dialog"

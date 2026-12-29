@@ -1,3 +1,4 @@
+import { searchMetadata } from "./search-copy.mjs";
 import { managed } from "@/lib/seo";
 import { originalPath } from "./locations";
 import { cityPath, countryLabel } from "./locations";
@@ -15,12 +16,13 @@ export function directoryMetadata(city = "Delhi", country) {
   return serviceMetadata({
     city,
     country: country?.slug,
-    seoTitle: "Digital Marketing & Web Development in " + area,
-    description: "Explore SEO, GEO, paid advertising, brand strategy, social media, website and app development, audits and maintenance for businesses in " + area + ".",
+    seoTitle: "Digital Marketing Agency" + (city === "Delhi" ? " in " : " for ") + area,
+    description: "Getting traffic but few sales? Compare Google Ads, SEO, social media and web development for your business in " + area + ". See what each service includes.",
   });
 }
 
-export function serviceMetadata(service) {
+export function serviceMetadata(source) {
+  const service = source.city ? source : { ...source, ...searchMetadata(source) };
   return managed(originalPath(service.city, service.slug, service.country), {
     title: service.seoTitle,
     robots: { index: marketReady(service.city || "Delhi", service.slug, service.country), follow: true },

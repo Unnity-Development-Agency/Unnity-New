@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import texture from "../../../../public/images/industry-earth.webp";
 import { projectCity, rad } from "./globe.mjs";
+import { animateSurface } from "./earth-light";
 import { makeSphere } from "./make-sphere";
 
 // Endpoints relative to the pin, in percent of the globe diameter.
@@ -16,7 +17,8 @@ export default function InteractiveEarth({ logos, view, camera, city, point }) {
   const origin = point && projectCity(camera, point);
   useEffect(() => {
     const root = globe.current;
-    const canvas = root.querySelector("canvas");
+    const canvas = root.querySelector(".svc-earth-rotation");
+    const stopSurface = animateSurface(root);
     const marker = root.querySelector(".svc-beacon");
     const image = new window.Image();
     const [pitch, center, roll] = camera;
@@ -88,6 +90,7 @@ export default function InteractiveEarth({ logos, view, camera, city, point }) {
     root.addEventListener("pointermove", move);
     root.addEventListener("lostpointercapture", end);
     return () => {
+      stopSurface();
       image.onload = null;
       clearTimeout(timer);
       cancelAnimationFrame(frame);
@@ -101,7 +104,8 @@ export default function InteractiveEarth({ logos, view, camera, city, point }) {
   return (
     <div className="svc-earth" ref={globe} aria-hidden="true">
       <Image src={view} alt="" fill unoptimized loading="eager" />
-      <canvas />
+      <canvas className="svc-earth-rotation" />
+      <canvas className="svc-earth-light" />
       {origin && <>
         <span className="svc-beacon" style={origin}>
           <svg width="30" height="39" viewBox="0 0 30 39">

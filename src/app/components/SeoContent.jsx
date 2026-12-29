@@ -1,5 +1,7 @@
 "use client";
 
+import { serviceText } from "./services/ServiceText";
+import RouteLink from "./RouteLink";
 import { publicPath } from "@/lib/routes";
 import CardLogo from "./CardLogo";
 import { logoTheme } from "./cardTheme";
@@ -66,7 +68,7 @@ const CARDS = [
       "Reach high-intent audiences and connect every campaign to measurable leads, calls and sales.",
     tags: ["Google Ads", "Meta Ads", "Conversion tracking"],
     brand: "googleads",
-    text: "Paid media rewards the teams that measure the right thing. As a **Google Ads Agency in Delhi**, Unnity structures accounts around intent, not around keywords alone, then ties every rupee to a lead, a call or a sale. Our work covers **search campaigns**, [[performance max]], **display and remarketing**, **Meta Ads** and conversion tracking that you can actually trust. We review search terms weekly, cut waste early and scale what works. If your cost per lead keeps creeping up, ask for a free account review and we will show you where the budget is leaking.",
+    text: "Paying for leads that never turn into orders? As a **Google Ads agency in Delhi**, we compare the searches you paid for with qualified calls, bookings and sales. Our **Google Ads management services** cover Search, [[performance max]], Display and remarketing. We also test **Meta Ads** and check conversion tracking so you can see which campaigns deserve more budget.",
   },
   {
     title: "Branding and Creative Agency in Delhi",
@@ -86,9 +88,9 @@ function Rich({ text }) {
     .filter(Boolean)
     .map((part, i) =>
       part.startsWith("**") || part.startsWith("[[") ? (
-        <strong key={i}>{part.slice(2, -2)}</strong>
+        <strong key={i}>{serviceText(part.slice(2, -2))}</strong>
       ) : (
-        <span key={i}>{part}</span>
+        <span key={i}>{serviceText(part)}</span>
       ),
     );
 }
@@ -137,10 +139,10 @@ export default function SeoContent() {
                     <li key={tag}>{tag}</li>
                   ))}
                 </ul>
-                <a className="expertise-card-link" href={publicPath("/contact")}>
+                <RouteLink className="expertise-card-link" href={publicPath("/contact")}>
                   Discuss your project{" "}
                   <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
+                </RouteLink>
               </article>
             );
           })}
@@ -150,9 +152,9 @@ export default function SeoContent() {
             Not sure where to start? Let&apos;s find the right fit for your
             brand.
           </p>
-          <a href={publicPath("/contact")}>
+          <RouteLink href={publicPath("/contact")}>
             Talk to our team <ArrowUpRight size={17} aria-hidden="true" />
-          </a>
+          </RouteLink>
         </div>
       </div>
     </section>

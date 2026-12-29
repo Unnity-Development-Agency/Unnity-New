@@ -5,10 +5,10 @@ import { ArrowUpRight, Check, ChevronDown, Layers, Pause, Play } from "lucide-re
 import "./solution-showcase.css";
 import "./solution-previews.css";
 
-const interval = 6500;
+const interval = 15000;
 const number = value => String(value).padStart(2, "0");
 
-export default function SolutionShowcase({ name, items, intro, heading, label, menuLabel }) {
+export default function SolutionShowcase({ name, items, intro, question, heading, label, menuLabel }) {
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -86,6 +86,7 @@ export default function SolutionShowcase({ name, items, intro, heading, label, m
     const dx = end.clientX - start.clientX;
     const dy = end.clientY - start.clientY;
     if (Math.abs(dx) < Math.max(44, Math.abs(dy) * 1.5)) return;
+    setPaused(true);
     setActive(index => (index - Math.sign(dx) + items.length) % items.length);
   }
 
@@ -94,7 +95,7 @@ export default function SolutionShowcase({ name, items, intro, heading, label, m
       <header className="svc-section-top">
         <p className="svc-eyebrow">{label || "Our solutions"}</p>
         <h2 id="solutions-heading">{heading || name + " solutions"}</h2>
-        <p>{intro}</p>
+        <p>{question && <strong className="solution-question">{question} </strong>}{intro}</p>
       </header>
       <div ref={stage} className="solution-stage" style={{ "--duration": interval + "ms" }}>
         <div className="solution-controls">
@@ -104,11 +105,12 @@ export default function SolutionShowcase({ name, items, intro, heading, label, m
               aria-controls="solution-menu" onClick={() => setOpen(value => !value)}>
               <Layers size={16} aria-hidden="true" /> {menuLabel || "All solutions"} <ChevronDown size={15} aria-hidden="true" />
             </button>
-            <div className="solution-menu" id="solution-menu" hidden={!open}>
-              {items.map(({ title }, index) => (
+            <div className="solution-menu" id="solution-menu" hidden={!open} data-lenis-prevent>
+              {items.map(({ title, question }, index) => (
                 <button type="button" key={title} aria-pressed={index === active}
-                  onClick={() => { setActive(index); closeMenu(); }}>
-                  <span>{number(index + 1)}</span>{title}
+                  onClick={() => { setActive(index); setPaused(true); closeMenu(); }}>
+                  <span>{number(index + 1)}</span>
+                  <strong>{title}{question && <small>{question}</small>}</strong>
                   {index === active && <Check size={16} aria-hidden="true" />}
                 </button>
               ))}
@@ -125,10 +127,21 @@ export default function SolutionShowcase({ name, items, intro, heading, label, m
           </button>
         </div>
         <div className="solution-descriptions" aria-live={running ? "off" : "polite"}>
-          {items.map(({ title, text }, index) => (
+          {items.map(({ title, text, question, answer, local, source }, index) => (
             <article className="solution-copy" inert={active !== index} key={title}>
               <h3>{title}</h3>
               <p>{text}</p>
+              {question && <div className="solution-answer">
+                <h4>{question}</h4>
+                <p>{answer}</p>
+                {local && <p>{local}</p>}
+              </div>}
+              {source && (
+                <a className="ad-study-source" href={source.href} target="_blank" rel="noopener noreferrer"
+                  aria-label={source.brand + " case study by Google. " + source.summary + ". Opens in a new tab."}>
+                  {source.brand} case study by Google <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+              )}
             </article>
           ))}
         </div>

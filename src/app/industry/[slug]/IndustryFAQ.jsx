@@ -1,3 +1,4 @@
+import { serviceText } from "../../components/services/ServiceText";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import { publicPath } from "@/lib/routes";
 import "./industry-faq.css";
@@ -13,7 +14,7 @@ export default function IndustryFAQ({ heading, items }) {
               <span>{q}</span>
               <ChevronDown aria-hidden="true" size={20} />
             </summary>
-            <p>{a}</p>
+            <p>{serviceText(a)}</p>
           </details>
         ))}
       </div>

@@ -1,3 +1,4 @@
+import { searchMetadata } from "../app/components/services/search-copy.mjs";
 import { FAQ_DATA } from "../app/components/home-faq.mjs";
 import { CONTACT } from "../app/components/contact.mjs";
 import { FILMS } from "../app/components/AigeneratedVideoparts/films.js";
@@ -48,7 +49,7 @@ export function schemaSource({path, pages, publicPath, site, service, city, coun
   const crumbs = [{name:"Home",url:base.home},{name:copy.breadcrumb||"Services in "+city,url:link(prefix)}];
   if (service?.parent && !film) crumbs.push({name:service.parent,url:link(prefix+"/"+service.parent.toLowerCase().replace(/[^a-z0-9]+/g,"-"))});
   crumbs.push({name:copy.breadcrumbName||copy.title||name,url:base.url});
-  return {...base,kind:film?"film":"service",name:copy.title||name,areas,country,crumbs,
+  return {...base,kind:film?"film":"service",name:copy.title||searchMetadata({slug, country})?.heading||name,areas,country,crumbs,
     description:copy.intro || market?.intro || (film ? "AI ad films, product videos and brand stories, written and directed by Unnity." : service.description || service.intro),
     offers:film ? undefined : pairs(service.capabilities,"scope"),
     faqs:pairs(film ? localFilm(city, country).faqs : [...service.faqs, ...(market?.faqs || [])],"faq"),

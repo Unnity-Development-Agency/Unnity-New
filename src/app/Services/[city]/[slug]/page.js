@@ -11,7 +11,7 @@ import { services } from "../services";
 const film = {
   slug: "ai-generated-videos",
   seoTitle: "AI Video Production & Ad Films in Delhi NCR",
-  description: "AI video production in Delhi NCR for brand commercials, product films, social ads and multilingual videos. Plan scripts, edits and language versions with Unnity Media.",
+  description: "AI video production in Delhi NCR for brand commercials, product films, social ads and multilingual videos. Plan scripts, edits and language versions with Unnity.",
 };
 const catalogue = [...services, film];
 

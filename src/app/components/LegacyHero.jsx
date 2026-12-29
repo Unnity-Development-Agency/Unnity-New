@@ -8,7 +8,7 @@ export default function LegacyHero() {
         <section className="hero" aria-labelledby="hero-heading">
           <div className="hero-copy">
             <p className="eyebrow">
-              Unnity Media · Digital Marketing · Development House
+              Unnity · Digital Marketing · Development House
             </p>
             <h1 id="hero-heading">
               Building Digital Brands.

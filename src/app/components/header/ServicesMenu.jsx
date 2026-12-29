@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { countries } from "../services/locations";
 import CountryCities from "./CountryCities";
 import CardLogo from "../CardLogo";
-import Link from "next/link";
+import Link from "../RouteLink";
 import { ArrowUpRight, ChevronDown, ChartNoAxesColumnIncreasing, CodeXml, MessagesSquare, PenTool, Plus } from "lucide-react";
 import { serviceGroups, SERVICES_BASE } from "./navigation";
 import "./services-menu.css";
@@ -63,7 +63,7 @@ function ServiceGroups({ language, city, servicePath, pathname, onNavigate }) {
     return items.includes(id) ? items.filter(item => item !== id) : [...items, id];
   }
   function childLinks(items) {
-    return items.map(child => <li key={child.slug} itemScope itemType="https://schema.org/SiteNavigationElement"><Link itemProp="url" href={servicePath(city, child.slug)} prefetch={false} onClick={onNavigate} aria-current={pathname === servicePath(city, child.slug) ? "page" : undefined}><span itemProp="name">{t(child.label)}</span><ArrowUpRight size={12} aria-hidden="true" /></Link>{child.children && <ul className="service-menu-children" aria-label={`${t(child.label)} services`}>{childLinks(child.children)}</ul>}</li>);
+    return items.map(child => <li key={child.slug} itemScope itemType="https://schema.org/SiteNavigationElement"><Link itemProp="url" href={servicePath(city, child.slug)} onClick={onNavigate} aria-current={pathname === servicePath(city, child.slug) ? "page" : undefined}><span itemProp="name">{t(child.label)}</span><ArrowUpRight size={12} aria-hidden="true" /></Link>{child.children && <ul className="service-menu-children" aria-label={`${t(child.label)} services`}>{childLinks(child.children)}</ul>}</li>);
   }
   return (
     <div className="service-menu-flat-grid">
@@ -89,7 +89,7 @@ function ServiceGroups({ language, city, servicePath, pathname, onNavigate }) {
             <ul className="service-menu-route-list" tabIndex={0} aria-labelledby={"menu-heading-" + group.id} id={"menu-list-" + group.id} data-expanded={open}>
               {group.items.map(service => (
                 <li key={service.slug} itemScope itemType="https://schema.org/SiteNavigationElement">
-                  <Link className={service.heading ? "service-menu-subheading" : undefined} itemProp="url" href={servicePath(city, service.slug)} prefetch={false} onClick={onNavigate} aria-current={pathname === servicePath(city, service.slug) ? "page" : undefined}>
+                  <Link className={service.heading ? "service-menu-subheading" : undefined} itemProp="url" href={servicePath(city, service.slug)} onClick={onNavigate} aria-current={pathname === servicePath(city, service.slug) ? "page" : undefined}>
                     <span itemProp="name" className="service-menu-label">{service.children && service.slug !== "website-development" && <CardLogo service={service.slug} size={20} />}{t(service.label)}</span>
                     <span className="service-menu-tags">
                       {service.tag && <span className={"mega-tag mega-tag--" + service.tag.type}>{service.tag.type === "new" && <i aria-hidden="true" />}{service.tag.label}</span>}
@@ -108,7 +108,7 @@ function ServiceGroups({ language, city, servicePath, pathname, onNavigate }) {
                     <div className="service-branch-panel" id={"children-" + service.slug}>
                       <ul className="service-menu-children" aria-label={`${t(service.label)} services`}>
                         <li className="service-branch-overview">
-                          <Link href={servicePath(city, service.slug)} prefetch={false} onClick={onNavigate}
+                          <Link href={servicePath(city, service.slug)} onClick={onNavigate}
                             aria-label={service.label + " overview"}>
                             {t("Overview")} <ArrowUpRight size={12} aria-hidden="true" />
                           </Link>

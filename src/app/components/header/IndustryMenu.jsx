@@ -1,7 +1,7 @@
 ﻿import { publicPath } from "@/lib/routes";
 import Image from "next/image";
 
-import Link from "next/link";
+import Link from "../RouteLink";
 import { Pause, Play } from "lucide-react";
 import { useState } from "react";
 
@@ -42,7 +42,7 @@ export default function IndustryMenu({ industries, open, t, onNavigate }) {
             <ul className="service-menu-flat-grid">
               {industries.map(({ title, icon, slug }) => (
                 <li key={slug}>
-                  <Link className="service-menu-group-heading industry-item" href={publicPath(`/industry/${slug}`)} prefetch={false} onClick={onNavigate}>
+                  <Link className="service-menu-group-heading industry-item" href={publicPath(`/industry/${slug}`)} onClick={onNavigate}>
                     <Image src={`/images/industries/${icon}.svg`} width={20} height={20} alt="" unoptimized />
                     <span className="menu-group-title">{t(title)}</span>
                   </Link>

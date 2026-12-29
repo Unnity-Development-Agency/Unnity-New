@@ -1,0 +1,8 @@
+a.service-mention {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: .17em;
+}
+a.service-mention strong { font-weight: 700; }
+a.service-mention:is(:hover, :focus-visible) { text-decoration-color: currentColor; }

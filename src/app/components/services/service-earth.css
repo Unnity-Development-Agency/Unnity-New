@@ -155,3 +155,10 @@
 @media (max-width: 899px) {
   .svc-geo .svc-eyebrow img { width: 32px; height: 32px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .svc-earth:not([data-moving]) .svc-earth-light {
+    opacity: 1;
+    transition: opacity .45s ease;
+  }
+}

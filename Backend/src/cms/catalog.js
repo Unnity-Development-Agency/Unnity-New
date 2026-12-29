@@ -1,3 +1,4 @@
+import { searchMetadata } from "../../../src/app/components/services/search-copy.mjs";
 import { virtualFolders, pageKeys, mapping } from "../../../src/lib/url-manager.mjs";
 import services from "../../../src/app/components/services/service-catalogue.json" with { type: "json" };
 import countries from "../../../src/app/components/services/countries.json" with { type: "json" };
@@ -14,8 +15,9 @@ const specialists = await Promise.all(services.map(async item => {
   const film = item.slug === "ai-generated-videos";
   const source = film ? item : (await import("../../../src/app/Services/" + item.slug + "/service.js")).service;
   sources.set(item.slug, source);
+  const search = searchMetadata(item);
   return { key: "/services/" + item.slug, name: item.name, group: item.parent || item.category,
-    title: source.seoTitle || item.name + " Services in Delhi NCR", description: source.description || item.summary };
+    title: search?.seoTitle || source.seoTitle || item.name + " Services in Delhi NCR", description: search?.description || source.description || item.summary };
 }));
 
 export function catalog(state) {

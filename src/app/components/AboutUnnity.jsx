@@ -37,7 +37,7 @@ export default function AboutUnnity() {
             Good work starts with understanding your business.
           </p>
           <p>
-            We’re Unnity Media. We bring strategy, creative and performance
+            We’re Unnity. We bring strategy, creative and performance
             marketing together to help brands reach the right people and turn
             interest into action.
           </p>

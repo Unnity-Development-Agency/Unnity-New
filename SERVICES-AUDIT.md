@@ -2,7 +2,7 @@
 
 ## Baseline (14 December 2026)
 
-This is the existing Unnity Media site, not a new brand build. The working tree already contained unfinished Website Development, navigation and AI film work. Preserve those changes. The supplied brief ends mid-sentence and does not include its promised Website Development breakdown; no unprovided requirements are treated as approved service offerings.
+This is the existing Unnity site, not a new brand build. The working tree already contained unfinished Website Development, navigation and AI film work. Preserve those changes. The supplied brief ends mid-sentence and does not include its promised Website Development breakdown; no unprovided requirements are treated as approved service offerings.
 
 Stack: Next.js 16.4.5 App Router, React 19.3, JavaScript, Tailwind 4, scoped CSS, Lucide, GSAP and Three.js. `src/app` contains routes and components; `public` contains client imagery, film assets, logos and flags; `scripts` contains browser checks; `reference` contains design references. No application API routes or enquiry backend exist. The quote form is explicitly a preview, and Contact is a placeholder. New service enquiries should use the existing published email rather than imply a form sends messages.
 

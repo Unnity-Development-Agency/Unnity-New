@@ -1,5 +1,6 @@
 "use client";
 
+import { serviceText } from "./services/ServiceText";
 import { publicPath } from "@/lib/routes";
 import { useState } from "react";
 
@@ -110,10 +111,10 @@ function Row({ n, item, open, onToggle, id }) {
                 ? "translate-y-0 opacity-100 delay-100"
                 : "-translate-y-1 opacity-0",
             ].join(" ")}
-            aria-hidden={!open}
+            aria-hidden={!open} inert={!open}
           >
             <p className="max-w-[60ch] text-[14px] leading-[1.75] text-[#4F4860]">
-              {item.a}
+              {serviceText(item.a)}
             </p>
           </div>
         </div>

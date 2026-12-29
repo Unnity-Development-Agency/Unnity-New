@@ -1,7 +1,7 @@
 // Edit this list to change the services shown in the strip.
 export const heroServices = [
   "Meta Ads",
-  "Google Ads",
+  "Google Ads Agency",
   "Web Development",
   "App Development",
   "Creative Design",

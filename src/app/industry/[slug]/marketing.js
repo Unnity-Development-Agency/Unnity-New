@@ -2,7 +2,7 @@
 export const marketing = {
   apparel: {
     question: "How can digital marketing help clothing and fashion stores get more customers?",
-    answer: "A shopper looking for a dress nearby wants to know what’s in stock, how it fits and whether the store is open. Unnity Media can connect your Google Maps listing, local SEO and social ads to the same collection. Recent reviews build trust, and a quick reply about a size or colour can turn an enquiry into a store visit.",
+    answer: "A shopper looking for a dress nearby wants to know what’s in stock, how it fits and whether the store is open. Unnity can connect your Google Maps listing, local SEO and social ads to the same collection. Recent reviews build trust, and a quick reply about a size or colour can turn an enquiry into a store visit.",
     steps: [
       "Compete with online convenience by offering local pickup and size reservations.",
       "Show up in “near me” searches with accurate hours, directions and photos on Google Maps.",

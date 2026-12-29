@@ -55,12 +55,12 @@
   },
   {
     "slug": "google-ads",
-    "name": "Google Ads",
+    "name": "Google Ads Agency",
     "href": "/services/google-ads",
     "category": "Performance Marketing",
     "parent": null,
-    "summary": "Google Ads strategy, Search and Display campaigns, landing-page alignment and conversion measurement built around the actions that matter to your business.",
-    "keywords": "Google Ads Google Analytics Search Console Search strategy Campaign management Display and remarketing Conversion optimisation"
+    "summary": "Our Google Ads management services connect search terms and campaign budgets with qualified calls, bookings and online orders.",
+    "keywords": "Google Ads Agency PPC Advertising Agency Google Ads Management Services Google Analytics Search Console Search strategy Campaign management Display and remarketing Conversion optimisation"
   },
   {
     "slug": "meta-ads",
@@ -69,7 +69,7 @@
     "category": "Performance Marketing",
     "parent": null,
     "summary": "Facebook and Instagram advertising that brings audience insight, creative testing and lead quality into one considered campaign plan.",
-    "keywords": "Meta Instagram Google Analytics Figma Campaign strategy Audience targeting Creative campaigns Lead generation and optimisation"
+    "keywords": "Facebook Advertising Agency Instagram Ads Agency Meta Instagram Google Analytics Figma Campaign strategy Audience targeting Creative campaigns Lead generation and optimisation"
   },
   {
     "slug": "linkedin-ads",

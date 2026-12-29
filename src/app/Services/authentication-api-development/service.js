@@ -148,7 +148,7 @@ export const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate authentication & api development projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
+      "Yes. Our New Delhi team works with businesses in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Share your goals and timeline so we can agree on the first deliverable and a review date."
     ]
   ],
   "related": [

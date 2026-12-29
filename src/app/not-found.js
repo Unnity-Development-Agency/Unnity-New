@@ -4,7 +4,7 @@ import "./not-found.css";
 
 export const metadata = {
   title: "Page not found",
-  description: "This page is not available. Explore Unnity Media’s services or return home.",
+  description: "This page is not available. Explore Unnity’s services or return home.",
 };
 
 export default function NotFound() {

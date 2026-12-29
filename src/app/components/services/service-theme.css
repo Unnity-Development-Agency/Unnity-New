@@ -14,8 +14,64 @@
 }
 @media (max-width: 1099px) {
   .wind-header[data-particle-theme="true"][data-service-slug] #primary-navigation {
-    background: var(--nav-base);
+    background-color: var(--nav-base);
+    background-image: var(--service-nav-light, linear-gradient(105deg, var(--nav-edge), transparent 38%));
     border-color: var(--nav-edge);
+  }
+  /* Use the active route's header palette even inside nested accordions. */
+  .wind-header[data-service-slug] {
+    --nav-label: color-mix(in srgb, var(--service-nav-accent, white) 23%, white);
+    --nav-muted: color-mix(in srgb, var(--nav-label) 80%, var(--nav-base));
+    --nav-rule: color-mix(in srgb, var(--nav-label) 21%, transparent);
+    --nav-selected: color-mix(in srgb, var(--service-nav-hue, #170c37) 23%, var(--nav-base));
+  }
+  .wind-header[data-service-slug] #primary-navigation :is(.mega, .mega-panel, .service-menu, .wind-dropdown) {
+    --menu-bg: transparent;
+    --menu-ink: white;
+    --menu-line: var(--nav-rule);
+    --menu-copy: var(--nav-muted);
+    --menu-soft: var(--nav-edge);
+    --mg-bg: transparent;
+    background: transparent;
+    border-color: var(--nav-rule);
+  }
+  .wind-header[data-service-slug] #primary-navigation :is(.wind-dropdown span, .mobile-directory-link, .mobile-group-icon) {
+    color: var(--nav-muted);
+  }
+  .wind-header[data-service-slug] #primary-navigation :is(.service-menu, .wind-dropdown) :is(a[aria-current="page"], button[aria-expanded="true"], a:hover, a:focus-visible),
+  .wind-header[data-service-slug] #primary-navigation .service-menu .mega-tag {
+    background: var(--nav-selected);
+    color: white;
+    border-color: var(--nav-rule);
+  }
+  /* The accordion toggle overlays its label. Keep its background clear. */
+  .wind-header[data-service-slug] #primary-navigation .service-menu .service-menu-group-heading button[aria-expanded="true"] {
+    background: transparent;
+    color: var(--nav-label);
+  }
+  .wind-header[data-service-slug] #primary-navigation .mega-tag i {
+    background: var(--nav-label);
+  }
+  .wind-header[data-service-slug] .market-sheet {
+    color-scheme: dark;
+    background: var(--nav-base);
+    color: white;
+  }
+  .wind-header[data-service-slug] .market-sheet .market-logo { filter: brightness(0) invert(1); }
+  .wind-header[data-service-slug] .market-sheet :is(.market-select, .market-list, .market-search, option) {
+    color: white;
+    background: var(--nav-base);
+    border-color: var(--nav-rule);
+  }
+  .wind-header[data-service-slug] .market-sheet :is(.location-top, .market-buttons) { border-color: var(--nav-rule); }
+  .wind-header[data-service-slug] .market-sheet :is(.location-top button, .location-intro p, .market-skip, .translation-note, svg) { color: var(--nav-muted); }
+  .wind-header[data-service-slug] .market-sheet .market-list button:is(:hover, [aria-pressed=true]) {
+    color: white;
+    background: var(--nav-selected);
+  }
+  .wind-header[data-service-slug] .market-sheet .market-confirm {
+    background: var(--nav-label);
+    color: var(--nav-base);
   }
 }
 .service-themed .service-mark-meesho,

@@ -8,7 +8,7 @@ export const directoryGroups = [
   {
     title: "Performance Marketing",
     id: "performance-marketing",
-    description: "Search, social and marketplace campaigns connected to useful business outcomes.",
+    description: "Our online advertising agency tracks which search, social and marketplace ads bring qualified leads and paid orders.",
     featured: ["google-ads", "meta-ads", "seo-optimization"],
   },
   {

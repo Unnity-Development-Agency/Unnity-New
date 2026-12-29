@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 export const alt =
-  "Unnity Media — Digital marketing and creative. Big ideas. Real-world impact.";
+  "Unnity — Digital marketing and creative. Big ideas. Real-world impact.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function SocialImage() {
@@ -18,7 +18,7 @@ export default function SocialImage() {
       }}
     >
       <div style={{ display: "flex", fontSize: 25, color: "#7c6a96" }}>
-        Unnity Media · Digital marketing · Development House
+        Unnity · Digital marketing · Development House
       </div>
       <div
         style={{

@@ -249,7 +249,7 @@ export default function ServiceStrengths({ name, slug, city, content }) {
       <div className="svc-container">
         <div className="expertise-stage">
           <header className="expertise-overview">
-            <p className="svc-eyebrow">{content.label || "Unnity Media · " + (city || "Delhi NCR")}</p>
+            <p className="svc-eyebrow">{content.label || "Unnity · " + (city || "Delhi NCR")}</p>
             <h2 id="strength-why">{content.heading || <>Why choose Unnity for <span>{name}?</span></>}</h2>
             {!phone && <p className="expertise-summary">{intro}</p>}
             {tools && <ul className="expertise-tools" aria-label="Development tools">

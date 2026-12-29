@@ -1,3 +1,5 @@
+import { targetsIndia } from "../../../src/app/components/services/market-plan.mjs";
+import { searchMetadata, solutionHeadings } from "../../../src/app/components/services/search-copy.mjs";
 import { industryContent } from "../../../src/app/industry/[slug]/content.mjs";
 import { templateKeys, variablesFor } from "../../../src/lib/service-template.mjs";
 import { FILMS } from "../../../src/app/components/AigeneratedVideoparts/films.js";
@@ -47,8 +49,8 @@ export function template(state, path) {
   }
   if (!slug) {
     section("Hero", {
-      eyebrow:"Unnity Media / " + (country || "India"), title:"Digital marketing & web development", accent:"in " + city + ".",
-      intro:"We build websites and mobile apps, manage paid campaigns and help businesses improve their SEO and visibility in AI search.",
+      eyebrow:"Unnity / " + (country || "India"), title:"Digital marketing & web development", accent:"in " + city + ".",
+      intro:"Our digital marketing agency builds websites and mobile apps, manages Google Ads campaigns and helps businesses improve their SEO and visibility in AI search.",
       primary:"Browse all " + catalogue.length + " services", secondary:"Discuss a project",
     });
     section("Service directory", { directoryLabel:"OUR EXPERTISE", directoryTitle:"Explore our services.", directoryIntro:"Choose a category or search by service, platform or technology." });
@@ -73,6 +75,7 @@ export function template(state, path) {
   const film = slug === "ai-generated-videos";
   const area = location.prefix === "/services" ? undefined : city;
   let service = { ...localize(sources.get(slug), area), city:area, country };
+  const search = searchMetadata({slug, city, country: market === "india" ? undefined : market, countryName: country});
   const filmContent = film && localFilm(city, country);
   if (!film) {
     if (area) localFaqs(service,city,country);
@@ -84,9 +87,9 @@ export function template(state, path) {
       intro:filmContent.defaults.intro || "AI ad films, product videos and brand stories, written and directed by Unnity. From an unbuilt product to an impossible scene, we take the idea through script, edit, sound and colour.",
       primary:"Brief us on a film", secondary:"See the films" });
   } else {
-    const hero = section("Hero", { breadcrumb:"Services in "+city, breadcrumbName:name, eyebrow:"Unnity Media", title:name, accent:"in " + (area || "Delhi NCR"), intro:service.intro, primary:service.cta, secondary:"See what’s included" });
+    const hero = section("Hero", { breadcrumb:"Services in "+city, breadcrumbName:name, eyebrow:"Unnity", title:search?.heading || name, accent:area ? "for " + (targetsIndia(slug, country) ? "India" : area) : "in Delhi NCR", intro:service.intro, primary:service.cta, secondary:"See what’s included" });
     service.signals.forEach((s,i) => hero("signal"+i,"Highlight "+(i+1),s));
-    pairs("Solutions", { solutionsLabel:"Our solutions", solutionsMenu:"All solutions", solutionsTitle:name+" solutions",solutionsIntro:service.solutionsIntro || service.intro }, "solution", service.solutions);
+    pairs("Solutions", { solutionsLabel:"Our solutions", solutionsMenu:"All solutions", solutionsTitle:solutionHeadings[slug] || name+" solutions",solutionsIntro:service.solutionsIntro || service.intro }, "solution", service.solutions);
     pairs("What’s included", {scopeLabel:name+" · "+(area || "Delhi NCR"),scopeAction:"Enquire by email",scopeTitle:"What’s included in "+name}, "scope", service.capabilities);
   }
   if (film) {
@@ -99,7 +102,7 @@ export function template(state, path) {
   }
   section("Technology stack", {techTitle:"Technology Stack Showcase", techIntro:"A curated ecosystem of mobile, web, backend, cloud, design, and AI tools we use to build scalable digital products"});
   const reasons = localize(strengths[slug],area);
-  pairs("Why choose Unnity", {whyLabel:"Unnity Media · "+(area || "Delhi NCR"),whyNote:"Worth knowing",whyTitle:"Why choose Unnity for "+name+"?",whyIntro:reasons.intro}, "reason", reasons.points.map(p => [p.title,p.copy]));
+  pairs("Why choose Unnity", {whyLabel:"Unnity · "+(area || "Delhi NCR"),whyNote:"Worth knowing",whyTitle:"Why choose Unnity for "+name+"?",whyIntro:reasons.intro}, "reason", reasons.points.map(p => [p.title,p.copy]));
   if (!film) {
     const steps = ["Understand","Shape","Create","Review & deliver"];
     pairs("Process", {processLabel:"Our approach",processTitle:"Our "+name+" process"}, "step", service.process.map((p,i)=>[steps[i],p[1]]));
@@ -109,8 +112,8 @@ export function template(state, path) {
     pairs("Film process",filmText.production,"filmStep",STEPS.map(s=>[s.title,s.text]));
   }
   if (film) filmSection("Campaign delivery",filmText.delivery);
-  pairs("Frequently asked questions", film ? {faqTitle:"Before we make the first frame.",faqIntro:"Practical answers about AI video production, from your first brief to the final delivery."} :
-    {faqLabel:"FREQUENTLY ASKED QUESTIONS", faqTitle:name+" FAQs",faqIntro:"What to know about "+name.toLowerCase()+", project scope and working together."},
+  pairs("Frequently asked questions", film ? {faqTitle:"Before we make the first frame.",faqIntro:search?.faqIntro} :
+    {faqLabel:"FREQUENTLY ASKED QUESTIONS", faqTitle:name+" FAQs",faqIntro:(!targetsIndia(slug, country) && search?.faqIntro) || "What to know about "+name.toLowerCase()+", project scope and working together."},
     "faq",film ? filmContent.faqs : service.faqs);
   if (!film) section("Contact",contact(name));
   return sections;

@@ -1,7 +1,12 @@
+import { serviceText } from "./ServiceText";
+import { searchMetadata, solutionHeadings } from "./search-copy.mjs";
 import { cityPath } from "./cities";
 import SolutionPreview from "./SolutionPreview";
 import ServicePresentation from "./ServicePresentation";
 import SolutionShowcase from "./SolutionShowcase";
+import { solutionContent } from "./solution-content.mjs";
+import AdStudy from "./AdStudy";
+import { adStudies, studyUrl } from "./ad-studies.mjs";
 import ServiceStrengths from "./ServiceStrengths";
 import TechnologyStack from "./TechnologyStack";
 import strengths from "./service-strengths.json";
@@ -11,7 +16,8 @@ import { ArrowUpRight, Plus } from "lucide-react";
 import { localize, serviceAreas } from "./service-seo";
 
 export function ServiceSolutions({ service }) {
-  const { photography, solutions, solutionsIntro } = service;
+  const { photography, solutions } = service;
+  const { intro, question, details } = solutionContent(service);
   const defaults = [
     ...new Set([
       photography.secondary,
@@ -23,6 +29,18 @@ export function ServiceSolutions({ service }) {
   ];
   const items = solutions.map(
     ([title, text, previewType = "project"], index) => {
+      const detail = details[index];
+      const linkedDetail = { ...detail, text: serviceText(detail.text, service), answer: serviceText(detail.answer, service), local: serviceText(detail.local, service) };
+      const study = service.slug === "google-ads" && adStudies[index];
+      if (study) {
+        return {
+          title,
+          ...linkedDetail,
+          type: "case-study",
+          source: { href: studyUrl(study), brand: study.brand, summary: study.metric + " · " + study.label },
+          preview: <AdStudy study={study} />,
+        };
+      }
       const mobile = /^(app|android|ios|react-native)-development$/.test(
         service.slug,
       );
@@ -35,7 +53,7 @@ export function ServiceSolutions({ service }) {
           : previewType;
       return {
         title,
-        text,
+        ...linkedDetail,
         type,
         preview: customPresentation ? (
           <ServicePresentation
@@ -63,11 +81,12 @@ export function ServiceSolutions({ service }) {
     >
       <SolutionShowcase
         name={service.name}
-        heading={service.copy?.solutionsTitle}
+        heading={service.copy?.solutionsTitle || solutionHeadings[service.slug]}
         label={service.copy?.solutionsLabel}
         menuLabel={service.copy?.solutionsMenu}
-        items={items}
-        intro={solutionsIntro || service.intro}
+        items={service.slug === "google-ads" ? [...items.slice(3), ...items.slice(0, 3)] : items}
+        intro={serviceText(intro, service)}
+        question={question}
       />
     </section>
   );
@@ -81,7 +100,7 @@ export function ServiceFAQ({ service }) {
           <p className="svc-eyebrow">{service.copy?.faqLabel || "FREQUENTLY ASKED QUESTIONS"}</p>
           <h2>{service.copy?.faqTitle || service.name + " FAQs"}</h2>
           <p>
-            {service.copy?.faqIntro || "What to know about " + service.name.toLowerCase() + ", project scope and working together."}
+            {serviceText(service.copy?.faqIntro || (!service.marketHeading && searchMetadata(service)?.faqIntro) || "What to know about " + service.name.toLowerCase() + ", project scope and working together.", service)}
           </p>
         </header>
         <div className="svc-faq-centred">
@@ -92,7 +111,7 @@ export function ServiceFAQ({ service }) {
                 <Plus size={18} aria-hidden="true" />
               </summary>
               <div className="svc-faq-answer">
-                <p>{answer}</p>
+                <p>{serviceText(answer, service)}</p>
               </div>
             </details>
           ))}
@@ -124,7 +143,7 @@ export function ServiceCTA({
         <div className="svc-cta-contact">
           <a
             className="primary-cta"
-            href={`mailto:sayam@unnity.in?subject=${encodeURIComponent(`${name} enquiry in ${city || "Delhi"}`)}&body=${encodeURIComponent(`Hi Unnity Media,\n\nI would like to discuss ${name}.\n\nBusiness / website:\nWhat we need:\nTarget date:\nBudget range:\n`)}`}
+            href={`mailto:sayam@unnity.in?subject=${encodeURIComponent(`${name} enquiry in ${city || "Delhi"}`)}&body=${encodeURIComponent(`Hi Unnity,\n\nI would like to discuss ${name}.\n\nBusiness / website:\nWhat we need:\nTarget date:\nBudget range:\n`)}`}
           >
             {copy.contactButton || "Let’s talk"} <ArrowUpRight size={20} aria-hidden="true" />
           </a>
@@ -166,7 +185,7 @@ export function ServiceReasons({ service }) {
         city={service.city}
         name={service.name}
         slug={service.slug}
-        content={{ ...content, label:copy.whyLabel, note:copy.whyNote, heading:copy.whyTitle, intro:copy.whyIntro || content.intro, points:content.points.map((p,i) => ({...p,title:copy["reason"+i+"Title"] || p.title,copy:copy["reason"+i+"Text"] || p.copy})) }}
+        content={{ ...content, label:copy.whyLabel, note:copy.whyNote, heading:copy.whyTitle, intro:serviceText(copy.whyIntro || content.intro, service), points:content.points.map((p,i) => ({...p,title:copy["reason"+i+"Title"] || p.title,copy:serviceText(copy["reason"+i+"Text"] || p.copy, service)})) }}
       />
     </>
   );

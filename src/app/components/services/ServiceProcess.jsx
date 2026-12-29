@@ -1,3 +1,4 @@
+import { serviceText } from "./ServiceText";
 import "./service-process.css";
 
 const stages = ["Understand", "Shape", "Create", "Review & deliver"];
@@ -119,7 +120,7 @@ export default function ServiceProcess({ service }) {
           <li key={stages[index]}>
             <MarginSketch stage={index} />
             <figure aria-hidden="true"><StageDrawing index={index} /><figcaption>{service.name} · {artifacts[index]}</figcaption></figure>
-            <div className="svc-process-copy"><span>0{index + 1}</span><h3>{service.copy?.["step"+index+"Title"] || stages[index]}</h3><p>{description}</p></div>
+            <div className="svc-process-copy"><span>0{index + 1}</span><h3>{service.copy?.["step"+index+"Title"] || stages[index]}</h3><p>{serviceText(description, service)}</p></div>
             {index < 3 && <>
               <svg className="svc-process-trail" viewBox="0 0 400 55" aria-hidden="true">
                 <path d="M395 2C310 72 130 3 12 48" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeDasharray="2 6" />

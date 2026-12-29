@@ -80,6 +80,18 @@ export const service = {
     [
       "Account improvement",
       "Review search terms, structure and conversion signals before increasing spend."
+    ],
+    [
+      "Get Instant Visibility",
+      "Search ads can put your offer in front of people looking for it as soon as the ad is eligible and wins an auction."
+    ],
+    [
+      "Pay per Click",
+      "With cost-per-click bidding, you pay for clicks on your ad. We compare that cost with the enquiries and sales those visits generate."
+    ],
+    [
+      "Target High Intent Audience",
+      "Reach people searching for a quote, a nearby provider or a specific product. Match each search to the page where the customer can act."
     ]
   ],
   "processHeading": "From the first conversation to the next decision.",
@@ -138,7 +150,7 @@ export const service = {
     ],
     [
       "Do you work with teams across Delhi NCR?",
-      "Yes. Unnity Media is based in New Delhi and can coordinate google ads projects with teams in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad."
+      "Yes. Our New Delhi team works with businesses in Noida, Gurugram, Greater Noida, Ghaziabad and Faridabad. Share your goals and timeline so we can agree on the first deliverable and a review date."
     ]
   ],
   "related": [

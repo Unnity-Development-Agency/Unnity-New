@@ -1,3 +1,5 @@
+import { serviceText } from "./ServiceText";
+import { searchMetadata } from "./search-copy.mjs";
 import ServiceTheme, { ServiceMark } from "./ServiceTheme";
 import { heroTheme } from "./hero-theme";
 import { footerNavigation } from "./market-links.mjs";
@@ -30,7 +32,7 @@ export default function ServiceLayout({ service: source, children }) {
       <div className="svc-container svc-hero-content"><nav className="svc-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href={cityPath(service.city, "", service.country)}>{copy.breadcrumb || "Services in " + (service.city || "Delhi")}</Link><span>/</span>{service.parent && <><Link href={parentHref(service)}>{service.parent}</Link><span>/</span></>}<span aria-current="page">{copy.breadcrumbName || service.name}</span></nav>
       <div className="svc-hero-grid"><div className="svc-hero-copy"><p className="svc-eyebrow">
         <ServiceMark mark={theme.mark} />
-        {copy.eyebrow || "Unnity Media"}</p><h1>{copy.title || service.name}{" "}<br /><span>{copy.accent || service.marketHeading || "in " + (service.city || "Delhi NCR")}</span></h1><p className="svc-lead">{service.intro}</p><div className="svc-actions"><a className="primary-cta" href="#service-enquiry">{copy.primary || service.cta}<ArrowUpRight size={18} aria-hidden="true" /></a><a className="svc-text-link" href="#solutions">{copy.secondary || "See what’s included"} <ArrowDown size={17} aria-hidden="true" /></a></div></div><ServiceEarth logos={theme.logos} city={service.city} country={service.country} /></div>
+        {copy.eyebrow || "Unnity"}</p><h1>{copy.title || searchMetadata(service)?.heading || service.name}{" "}<br /><span>{copy.accent || service.marketHeading || (service.city ? "for " + service.city : "in Delhi NCR")}</span></h1><p className="svc-lead">{serviceText(service.intro, service)}</p><div className="svc-actions"><a className="primary-cta" href="#service-enquiry">{copy.primary || service.cta}<ArrowUpRight size={18} aria-hidden="true" /></a><a className="svc-text-link" href="#solutions">{copy.secondary || "See what’s included"} <ArrowDown size={17} aria-hidden="true" /></a></div></div><ServiceEarth logos={theme.logos} city={service.city} country={service.country} /></div>
       <div className="svc-hero-notes">{service.signals.map(signal => <span key={signal}>{signal}</span>)}</div></div>
     </section>
     <ServiceSolutions service={service} />

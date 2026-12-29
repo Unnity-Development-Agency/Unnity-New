@@ -1,6 +1,7 @@
 "use client";
 
 import { cityPath } from "./services/cities";
+import RouteLink from "./RouteLink";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 /* ---------- Content ---------- */
@@ -9,7 +10,7 @@ const TAGLINE =
 
 const SERVICES = [
   { label: "UI/UX Design", href: "/services/ui-ux-design" },
-  { label: "Google Ads", href: "/services/google-ads" },
+  { label: "Google Ads Agency", href: "/services/google-ads" },
   { label: "Meta Ads", href: "/services/meta-ads" },
   { label: "Website Development", href: "/services/website-development" },
   { label: "SEO Optimization", href: "/services/seo-optimization" },
@@ -252,7 +253,7 @@ function FooterLink({ href, children }) {
     return <span className="inline-block py-1.5 text-[14px] leading-[1.5] text-white/65">{children}</span>;
   }
   return (
-    <a
+    <RouteLink
       href={href}
       className="group relative inline-block py-1.5 text-[14px] leading-[1.5] text-white/65 outline-none transition-colors duration-300 hover:text-white focus-visible:text-white"
     >
@@ -268,7 +269,7 @@ function FooterLink({ href, children }) {
           className={`absolute left-full top-1/2 ml-2 h-3.5 w-3.5 -translate-x-2 -translate-y-1/2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100 motion-reduce:transition-none ${EASE}`}
         />
       </span>
-    </a>
+    </RouteLink>
   );
 }
 
@@ -461,7 +462,7 @@ export default function Footer({ city, country, serviceNavigation }) {
                     <summary className="cursor-pointer py-1.5 hover:text-white">{market.name}</summary>
                     <ul className="max-h-48 overflow-auto pl-4">
                       {market.cities.map(place => <li key={place}>
-                        <a className="block py-1.5 hover:text-white" href={cityPath(place, serviceNavigation.slug, market.country)}>{place}</a>
+                        <RouteLink className="block py-1.5 hover:text-white" href={cityPath(place, serviceNavigation.slug, market.country)}>{place}</RouteLink>
                       </li>)}
                     </ul>
                   </details>

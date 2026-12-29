@@ -1,7 +1,7 @@
 "use client";
 
 import { publicPath } from "@/lib/routes";
-import Link from "next/link";
+import Link from "../RouteLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
@@ -221,10 +221,10 @@ export default function Header() {
           }}
           className="wind-surface relative flex min-h-[68px] items-center justify-between gap-5 rounded-full border border-[#0f032b]/[0.08] bg-[#f8f5fc]/85 px-5 shadow-[0_5px_24px_rgba(15,3,43,0.035)] backdrop-blur-xl min-[1100px]:px-7"
         >
-          <Link
+          <Link eager
             href="/"
             onClick={closeMenus}
-            aria-label="Unnity Media home"
+            aria-label="Unnity home"
             className="wind-item flex shrink-0 items-baseline gap-1.5 text-[#0f032b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8f74b3]"
           >
             <Image
@@ -276,7 +276,7 @@ export default function Header() {
                       onPointerLeave={hoverOut}
                     >
                       <div className="services-nav-entry">
-                        <Link href={mobileOpen ? preferredPath(current) : directoryHref} onClick={closeMenus}
+                        <Link eager href={mobileOpen ? preferredPath(current) : directoryHref} onClick={closeMenus}
                           className={linkClass + " text-[#62586f]"}>
                           {t(item.label)}
                           <span className="mobile-directory-link">{t("View all")} <ArrowUpRight size={15} /></span>
@@ -345,7 +345,7 @@ export default function Header() {
                         >
                           {item.children.map((child) => (
                             <li key={child.href}>
-                              <Link
+                              <Link eager
                                 href={child.href}
                                 onClick={closeMenus}
                                 aria-current={
@@ -377,7 +377,7 @@ export default function Header() {
                 /* ---------- Plain link ---------- */
                 return (
                   <li key={t(item.label)} className="relative">
-                    <Link
+                    <Link eager
                       href={item.href}
                       onClick={closeMenus}
                       aria-current={pathname === item.href ? "page" : undefined}
@@ -389,7 +389,7 @@ export default function Header() {
                 );
               })}
               <li className="mt-2 border-t border-[#0f032b]/10 pt-3 min-[1100px]:ml-4 min-[1100px]:mt-0 min-[1100px]:border-0 min-[1100px]:pt-0">
-                <Link
+                <Link eager
                   href={publicPath("/contact")}
                   onClick={closeMenus}
                   aria-current={pathname === publicPath("/contact") ? "page" : undefined}

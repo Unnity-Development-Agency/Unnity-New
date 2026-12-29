@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: { default: site.title, template: "%s | Unnity Media" },
+  title: { default: site.title, template: "%s | Unnity" },
   description: site.description,
   applicationName: site.name,
   ...(site.url

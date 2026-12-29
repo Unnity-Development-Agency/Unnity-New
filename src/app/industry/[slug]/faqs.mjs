@@ -3,8 +3,8 @@ export const industryFaqs = {
     heading: "Lawn mower dealer marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for lawn mower dealers?",
-        a: "Yes. Unnity Media helps lawn mower dealers reach homeowners and landscaping teams through local SEO, Google Maps listings and Google Ads. A buyer searching for a ride-on mower can compare cutting widths, check nearby stock and request a demonstration from the right branch.",
+        q: "Does Unnity provide digital marketing services for lawn mower dealers?",
+        a: "Yes. Unnity helps lawn mower dealers reach homeowners and landscaping teams through local SEO, Google Maps listings and Google Ads. A buyer searching for a ride-on mower can compare cutting widths, check nearby stock and request a demonstration from the right branch.",
       },
       {
         q: "Which lawn mower keywords bring local buyers to a dealership?",
@@ -36,7 +36,7 @@ export const industryFaqs = {
     heading: "Fashion and apparel marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for apparel and fashion brands?",
+        q: "Does Unnity provide digital marketing services for apparel and fashion brands?",
         a: "Yes. Our fashion marketing services cover ecommerce SEO, Google Shopping and Instagram campaigns for clothing brands and boutiques. We match collection ads to available sizes and colours, then guide shoppers to an online checkout or a fitting at your nearest store.",
       },
       {
@@ -69,8 +69,8 @@ export const industryFaqs = {
     heading: "Home furnishing marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for home furnishing brands?",
-        a: "Yes. Unnity Media offers ecommerce SEO and Shopping campaigns for curtains, cushions and upholstery fabrics. We organise collections by room, material and measurements so shoppers can compare textures, request a swatch or order the right size.",
+        q: "Does Unnity provide digital marketing services for home furnishing brands?",
+        a: "Yes. Unnity offers ecommerce SEO and Shopping campaigns for curtains, cushions and upholstery fabrics. We organise collections by room, material and measurements so shoppers can compare textures, request a swatch or order the right size.",
       },
       {
         q: "How should a curtain store target searches by window size?",
@@ -102,7 +102,7 @@ export const industryFaqs = {
     heading: "Furniture store marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for home furniture stores?",
+        q: "Does Unnity provide digital marketing services for home furniture stores?",
         a: "Yes. Our furniture marketing services combine local SEO for showrooms with Google Shopping and social ads for individual ranges. Someone searching for a compact sofa can check dimensions, delivery coverage and the nearest store displaying that model before making a trip.",
       },
       {
@@ -135,7 +135,7 @@ export const industryFaqs = {
     heading: "Home improvement marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for home improvement companies?",
+        q: "Does Unnity provide digital marketing services for home improvement companies?",
         a: "Yes. We help renovation contractors attract local project enquiries through home improvement SEO and Google Search ads. For example, a kitchen remodelling campaign can show nearby projects, explain the work involved and invite homeowners to request a site visit.",
       },
       {
@@ -168,8 +168,8 @@ export const industryFaqs = {
     heading: "Office furniture marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for office furniture suppliers?",
-        a: "Yes. Unnity Media provides B2B lead generation for office furniture suppliers through product SEO, Google Ads and LinkedIn campaigns. We connect searches for bulk office chairs or modular workstations to specification sheets and quote forms that capture seat count, location and installation dates.",
+        q: "Does Unnity provide digital marketing services for office furniture suppliers?",
+        a: "Yes. Unnity provides B2B lead generation for office furniture suppliers through product SEO, Google Ads and LinkedIn campaigns. We connect searches for bulk office chairs or modular workstations to specification sheets and quote forms that capture seat count, location and installation dates.",
       },
       {
         q: "What should a bulk office furniture enquiry form ask for?",
@@ -201,7 +201,7 @@ export const industryFaqs = {
     heading: "Dental clinic and equipment marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for dental clinics and dental equipment suppliers?",
+        q: "Does Unnity provide digital marketing services for dental clinics and dental equipment suppliers?",
         a: "Yes. For dental clinics, we focus on local SEO, Google Business Profile updates and appointment pages. For dental equipment suppliers, we build product comparisons and Google Ads campaigns that help practice managers check installation requirements and book an equipment demo.",
       },
       {
@@ -234,7 +234,7 @@ export const industryFaqs = {
     heading: "Dermatology clinic marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for dermatology clinics?",
+        q: "Does Unnity provide digital marketing services for dermatology clinics?",
         a: "Yes. Our dermatology marketing services focus on local search visibility and appointment booking. We optimise Google Business Profiles and branch pages so prospective patients can find a dermatologist nearby, check consultation hours and request a visit. Your clinic reviews the medical content.",
       },
       {
@@ -267,8 +267,8 @@ export const industryFaqs = {
     heading: "FMCG marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for FMCG brands?",
-        a: "Yes. Unnity Media helps FMCG brands launch products through marketplace SEO, quick commerce advertising and creator campaigns. We match each promotion to the pack size and flavour available in the target area, then track trial orders and repeat purchases where retailer data allows.",
+        q: "Does Unnity provide digital marketing services for FMCG brands?",
+        a: "Yes. Unnity helps FMCG brands launch products through marketplace SEO, quick commerce advertising and creator campaigns. We match each promotion to the pack size and flavour available in the target area, then track trial orders and repeat purchases where retailer data allows.",
       },
       {
         q: "How should an FMCG brand launch a product on quick commerce?",
@@ -300,7 +300,7 @@ export const industryFaqs = {
     heading: "Kitchen appliance marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for kitchen appliance brands?",
+        q: "Does Unnity provide digital marketing services for kitchen appliance brands?",
         a: "Yes. We provide kitchen appliance SEO, Google Shopping campaigns and product demonstration videos. A shopper researching a built-in oven can compare model dimensions, see it used in a recipe and check which local dealer offers installation.",
       },
       {
@@ -333,7 +333,7 @@ export const industryFaqs = {
     heading: "Home fragrance marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for room freshener and diffuser brands?",
+        q: "Does Unnity provide digital marketing services for room freshener and diffuser brands?",
         a: "Yes. Our home fragrance marketing services include ecommerce SEO, short product demos and Shopping ads for room fresheners, reed diffusers and refills. We help first-time buyers choose a scent and make it easy for returning customers to find the right refill.",
       },
       {
@@ -366,8 +366,8 @@ export const industryFaqs = {
     heading: "Book publishing and launch marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for book publishers?",
-        a: "Yes. Unnity Media plans book launch campaigns for publishers, from author interviews and sample chapters to search-friendly title pages. We connect genre and subject searches to the right edition and update retailer links as a book moves from preorder to release.",
+        q: "Does Unnity provide digital marketing services for book publishers?",
+        a: "Yes. Unnity plans book launch campaigns for publishers, from author interviews and sample chapters to search-friendly title pages. We connect genre and subject searches to the right edition and update retailer links as a book moves from preorder to release.",
       },
       {
         q: "When should a publisher start a book launch campaign?",
@@ -399,7 +399,7 @@ export const industryFaqs = {
     heading: "Gym and fitness studio marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for gyms and fitness studios?",
+        q: "Does Unnity provide digital marketing services for gyms and fitness studios?",
         a: "Yes. We help gyms and fitness studios reach nearby members through local SEO, Google Maps and Instagram ads. Campaigns feature actual classes, trainers and available trial times. We track attended trials and paid memberships to see which sessions attract regular members.",
       },
       {
@@ -432,7 +432,7 @@ export const industryFaqs = {
     heading: "Apparel sourcing platform marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for B2B apparel sourcing platforms?",
+        q: "Does Unnity provide digital marketing services for B2B apparel sourcing platforms?",
         a: "Yes. Our B2B apparel sourcing campaigns combine manufacturer directory SEO with LinkedIn ads for fashion buyers. We highlight factory capabilities, minimum order quantities and sample timelines so buyers can shortlist suitable suppliers and submit a production brief.",
       },
       {
@@ -465,8 +465,8 @@ export const industryFaqs = {
     heading: "Study abroad marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for study abroad consultants?",
-        a: "Yes. Unnity Media provides SEO and student lead generation for overseas education consultants. We build course and destination pages around upcoming university intakes, then use Google Ads to connect prospective students with counsellors who handle their preferred programme and country.",
+        q: "Does Unnity provide digital marketing services for study abroad consultants?",
+        a: "Yes. Unnity provides SEO and student lead generation for overseas education consultants. We build course and destination pages around upcoming university intakes, then use Google Ads to connect prospective students with counsellors who handle their preferred programme and country.",
       },
       {
         q: "How should a study abroad consultant target intake searches?",
@@ -498,7 +498,7 @@ export const industryFaqs = {
     heading: "Shipping software marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for B2B shipping automation platforms?",
+        q: "Does Unnity provide digital marketing services for B2B shipping automation platforms?",
         a: "Yes. Our shipping software marketing services combine B2B SaaS SEO, integration guides and demo campaigns. Merchants searching for Shopify shipping automation can see how orders sync, how failed deliveries are handled and what to prepare for a demo based on their shipment volume.",
       },
       {
@@ -531,7 +531,7 @@ export const industryFaqs = {
     heading: "Hotel and resort marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for hotels and resorts?",
+        q: "Does Unnity provide digital marketing services for hotels and resorts?",
         a: "Yes. We help hotels and resorts attract direct bookings through local SEO, destination guides and Google Ads. We check the path from a room search to the reservation screen so guests can confirm dates, rates and cancellation terms before paying.",
       },
       {
@@ -564,7 +564,7 @@ export const industryFaqs = {
     heading: "Pet product marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for pet product brands?",
+        q: "Does Unnity provide digital marketing services for pet product brands?",
         a: "Yes. We help pet brands sell online through ecommerce SEO, Google Shopping and creator demonstrations. For a dog harness campaign, for example, we can pair a fitting video with a measurement guide and link shoppers directly to the size shown.",
       },
       {
@@ -597,8 +597,8 @@ export const industryFaqs = {
     heading: "Travel SIM and eSIM marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for telecom and travel eSIM providers?",
-        a: "Yes. Unnity Media provides travel eSIM marketing through destination SEO, paid search and mobile plan comparisons. We help travellers check network coverage, phone compatibility and when validity starts before buying a plan for their trip.",
+        q: "Does Unnity provide digital marketing services for telecom and travel eSIM providers?",
+        a: "Yes. Unnity provides travel eSIM marketing through destination SEO, paid search and mobile plan comparisons. We help travellers check network coverage, phone compatibility and when validity starts before buying a plan for their trip.",
       },
       {
         q: "What should a destination eSIM landing page tell travellers?",
@@ -630,7 +630,7 @@ export const industryFaqs = {
     heading: "Music distribution marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for music distribution platforms?",
+        q: "Does Unnity provide digital marketing services for music distribution platforms?",
         a: "Yes. We help music distribution platforms attract independent artists through release guides, search campaigns and creator partnerships. Our content explains fees, artwork requirements and release timelines, then guides artists from account creation to their first submitted track.",
       },
       {
@@ -663,7 +663,7 @@ export const industryFaqs = {
     heading: "Architecture firm marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for architecture firms?",
+        q: "Does Unnity provide digital marketing services for architecture firms?",
         a: "Yes. Our architecture marketing services combine local SEO, portfolio optimisation and project enquiry pages. We organise work by building type and site constraints so a client planning a narrow-plot home, for example, can find a relevant project and request a consultation.",
       },
       {
@@ -696,8 +696,8 @@ export const industryFaqs = {
     heading: "Law firm website and search FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for law firms?",
-        a: "Yes. Unnity Media supports law firms with technical SEO, practice area pages and accessible website design. We help visitors find jurisdiction-specific information and office contacts. The firm reviews content and outreach plans against its professional obligations before publication.",
+        q: "Does Unnity provide digital marketing services for law firms?",
+        a: "Yes. Unnity supports law firms with technical SEO, practice area pages and accessible website design. We help visitors find jurisdiction-specific information and office contacts. The firm reviews content and outreach plans against its professional obligations before publication.",
       },
       {
         q: "How should a law firm organise practice area information?",
@@ -729,7 +729,7 @@ export const industryFaqs = {
     heading: "Cab and taxi marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for cab and taxi operators?",
+        q: "Does Unnity provide digital marketing services for cab and taxi operators?",
         a: "Yes. We provide local SEO and Google Ads for taxi operators, airport transfers and outstation cab services. Route pages show pickup points, fare inclusions and vehicle options, then guide passengers to a booking form, phone call or WhatsApp enquiry.",
       },
       {
@@ -762,7 +762,7 @@ export const industryFaqs = {
     heading: "Jewellery store marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for jewellery brands and stores?",
+        q: "Does Unnity provide digital marketing services for jewellery brands and stores?",
         a: "Yes. Our jewellery marketing services combine local showroom SEO, bridal collection campaigns and close-up product videos. We help shoppers compare designs, understand pricing and save the pieces they want to see at a private viewing.",
       },
       {
@@ -795,7 +795,7 @@ export const industryFaqs = {
     heading: "Men’s belts and wallets marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for men’s belt and wallet brands?",
+        q: "Does Unnity provide digital marketing services for men’s belt and wallet brands?",
         a: "Yes. We run ecommerce SEO and Google Shopping campaigns for men’s accessories, including leather belts, slim wallets and personalised gifts. Product pages show fit, material and capacity, while seasonal ads lead to gift options that can arrive by the buyer’s deadline.",
       },
       {
@@ -828,8 +828,8 @@ export const industryFaqs = {
     heading: "Drone equipment and training marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for drone suppliers and training providers?",
-        a: "Yes. Unnity Media helps drone suppliers reach commercial buyers through technical SEO, application videos and equipment demo campaigns. Separate training pages cover course schedules, practical sessions and prerequisites so prospective trainees can find the right batch.",
+        q: "Does Unnity provide digital marketing services for drone suppliers and training providers?",
+        a: "Yes. Unnity helps drone suppliers reach commercial buyers through technical SEO, application videos and equipment demo campaigns. Separate training pages cover course schedules, practical sessions and prerequisites so prospective trainees can find the right batch.",
       },
       {
         q: "How can drone dealers separate equipment buyers from training enquiries?",
@@ -861,7 +861,7 @@ export const industryFaqs = {
     heading: "Matrimonial service marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for wedding and matrimonial services?",
+        q: "Does Unnity provide digital marketing services for wedding and matrimonial services?",
         a: "Yes. We help matrimonial services explain membership options and assisted matchmaking through search-friendly pages and registration campaigns. For wedding service providers, we use local SEO and portfolio content to attract enquiries by location, guest count and event date.",
       },
       {
@@ -894,7 +894,7 @@ export const industryFaqs = {
     heading: "Solar lighting marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for solar lighting brands?",
+        q: "Does Unnity provide digital marketing services for solar lighting brands?",
         a: "Yes. Our solar lighting marketing services include product SEO, Google Shopping and night-time demonstrations. We help buyers compare garden lights, motion sensor lights and wall-mounted models by coverage, panel position and runtime under stated test conditions.",
       },
       {
@@ -927,7 +927,7 @@ export const industryFaqs = {
     heading: "Candle brand marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for candle brands?",
+        q: "Does Unnity provide digital marketing services for candle brands?",
         a: "Yes. We help candle brands market scented collections and gift sets through ecommerce SEO, Instagram content and seasonal Shopping ads. Retail campaigns highlight scent notes and delivery dates, while corporate gifting pages collect quantities, branding needs and deadlines.",
       },
       {
@@ -960,8 +960,8 @@ export const industryFaqs = {
     heading: "Beauty brand marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for beauty and cosmetics brands?",
-        a: "Yes. Unnity Media provides beauty ecommerce SEO, creator marketing and paid social campaigns for cosmetics brands. We link tutorials to the exact shades and products used, helping shoppers compare finishes, check availability and build a routine they can purchase.",
+        q: "Does Unnity provide digital marketing services for beauty and cosmetics brands?",
+        a: "Yes. Unnity provides beauty ecommerce SEO, creator marketing and paid social campaigns for cosmetics brands. We link tutorials to the exact shades and products used, helping shoppers compare finishes, check availability and build a routine they can purchase.",
       },
       {
         q: "How can foundation shade pages help shoppers choose online?",
@@ -993,7 +993,7 @@ export const industryFaqs = {
     heading: "Celebration venue marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for entertainment and celebration venues?",
+        q: "Does Unnity provide digital marketing services for entertainment and celebration venues?",
         a: "Yes. We help celebration venues attract local bookings through Google Maps, search ads and Instagram room tours. A group planning a private birthday screening can compare packages, check capacity and reserve an available slot at the right branch.",
       },
       {
@@ -1026,7 +1026,7 @@ export const industryFaqs = {
     heading: "Steel supplier marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for steel suppliers and manufacturers?",
+        q: "Does Unnity provide digital marketing services for steel suppliers and manufacturers?",
         a: "Yes. Our B2B steel marketing services combine industrial SEO and Google Search campaigns for specific grades, forms and dimensions. We guide procurement teams from a specification search to a quotation request that includes quantity, delivery location and required dates.",
       },
       {
@@ -1059,7 +1059,7 @@ export const industryFaqs = {
     heading: "IT and software marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for IT and software companies?",
+        q: "Does Unnity provide digital marketing services for IT and software companies?",
         a: "Yes. We provide B2B technology marketing for IT service providers and SaaS companies through technical SEO, LinkedIn campaigns and software case studies. We build separate paths for buyers who want to test an integration, book a demo or discuss a custom project.",
       },
       {
@@ -1092,7 +1092,7 @@ export const industryFaqs = {
     heading: "Space-saving furniture marketing FAQs",
     items: [
       {
-        q: "Does Unnity Media provide digital marketing services for space-saving furniture brands?",
+        q: "Does Unnity provide digital marketing services for space-saving furniture brands?",
         a: "Yes. We help space-saving furniture brands reach shoppers through product SEO, Google Shopping and room transformation videos. For a folding desk or wall bed, we show the full opening clearance and installation requirements before inviting the shopper to order or request a site assessment.",
       },
       {

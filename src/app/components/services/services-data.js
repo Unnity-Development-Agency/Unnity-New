@@ -33,10 +33,10 @@ export const services = [
   {
     id: "google",
     short: "Google",
-    title: "Google Ads & PPC",
-    line: "Be there when intent becomes action.",
+    title: "Google Ads Agency",
+    line: "Which searches bring you paying customers?",
     description:
-      "Reach customers who are already looking. We connect keyword strategy, Search and Display campaigns, and conversion-focused landing pages to make your media budget work harder.",
+      "Our Google Ads management services cover Search, Display and landing pages. We compare paid clicks with calls, bookings and sales to find where your budget is going.",
     capabilities: [
       "Search & Display ads",
       "Keyword targeting",

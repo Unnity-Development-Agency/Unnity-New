@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import CardLogo from "../CardLogo";
 import { logoTheme } from "../cardTheme";
-import Link from "next/link";
+import Link from "../RouteLink";
 import { ArrowUpRight, ArrowDown } from "lucide-react";
 import { cityPath } from "./cities";
 import original from "./service-catalogue.json";
@@ -68,7 +68,7 @@ export default function ServiceDirectory({ city, country, location, children, co
               <ul>
                 {services.map(item => (
                   <li key={item.slug}>
-                    <Link href={cityPath(city, item.slug, country)} prefetch={false}>
+                    <Link href={cityPath(city, item.slug, country)}>
                       <CardLogo service={item.slug} size={19} />
                       <span>{copy[item.slug+"Name"] || item.name}</span>
                     </Link>

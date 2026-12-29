@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { countries } from "../services/locations";
-import Link from "next/link";
+import Link from "../RouteLink";
 import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 
@@ -23,7 +23,7 @@ export default function CountryCities({ places, selected, hrefFor, country, onNa
       </select>
     </label>
     <div className="service-city-track" ref={row}>
-      {places.map(place => <Link key={place} href={hrefFor(place)} prefetch={false}
+      {places.map(place => <Link key={place} href={hrefFor(place)}
         aria-current={place === selected ? "location" : undefined} onClick={onNavigate}>{place}</Link>)}
     </div>
   </nav>;

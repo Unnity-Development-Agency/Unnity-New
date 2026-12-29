@@ -12,6 +12,8 @@ const nextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
+    // Reclaim compiler memory between route builds on low-memory dev machines.
+    turbopackMemoryEviction: "full",
   },
   cacheComponents: true,
   partialPrefetching: true,

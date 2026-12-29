@@ -8,9 +8,9 @@ function publicOrigin(value) {
   return url.origin === "https://unnity.in" ? "https://www.unnity.in" : url.origin;
 }
 export const site = {
-  name: 'Unnity Media',
-  title: 'Unnity Media | Digital Marketing & Creative Agency',
-  description: 'Unnity Media brings brand strategy, paid media and creative content together to help ambitious brands stand out and grow.',
+  name: 'Unnity',
+  title: 'Unnity | Digital Marketing & Creative Agency',
+  description: 'Unnity brings brand strategy, paid media and creative content together to help ambitious brands stand out and grow.',
   url: publicOrigin(configuredUrl),
   noindex: process.env.SITE_NOINDEX === 'true',
 };

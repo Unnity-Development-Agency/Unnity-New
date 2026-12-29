@@ -11,8 +11,8 @@ export const FAQ_DATA = [
         a: "Bring your website, the offer you want to promote, the areas you serve and an example of a good customer enquiry. Recent sales or campaign figures help establish a baseline. You can discuss the brief before granting account access.",
       },
       {
-        q: "Can our team in Delhi NCR work with Unnity Media remotely?",
-        a: "Yes. Unnity Media is based in New Delhi and can coordinate briefs and reviews remotely. For work involving a shoot, share the location, available dates and permissions so production arrangements can be scoped separately.",
+        q: "Can our team in Delhi NCR work with Unnity remotely?",
+        a: "Yes. Unnity is based in New Delhi and can coordinate briefs and reviews remotely. For work involving a shoot, share the location, available dates and permissions so production arrangements can be scoped separately.",
       },
     ],
   },
