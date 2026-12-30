@@ -78,8 +78,9 @@ export const service = {
       "Build a product-led campaign plan around catalogue readiness, margins and buying intent."
     ],
     [
-      "Account improvement",
-      "Review search terms, structure and conversion signals before increasing spend."
+      "Google Ads Account Audit",
+      "Find where your PPC budget is going. We review search terms, negative keywords, location targeting, bids and landing pages against actual enquiries and sales.",
+      "account-audit"
     ],
     [
       "Get Instant Visibility",
@@ -92,6 +93,11 @@ export const service = {
     [
       "Target High Intent Audience",
       "Reach people searching for a quote, a nearby provider or a specific product. Match each search to the page where the customer can act."
+    ],
+    [
+      "Ecommerce Ads for Shopify Stores",
+      "Connect Shopify to Google Merchant Center through the Google & YouTube channel. We check product titles, prices and stock before launching Google Shopping campaigns.",
+      "shopify"
     ]
   ],
   "processHeading": "From the first conversation to the next decision.",

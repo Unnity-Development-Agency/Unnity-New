@@ -3,10 +3,11 @@ export const solutionQuestions = {
   "google-ads": [
     ["Why do I get clicks but few calls?", "Trace a search through the ad, landing page and call log. Exclude irrelevant queries and compare the cost per qualified enquiry."],
     ["Which products should I advertise first?", "Check feed errors, stock and margin before choosing products. Compare the cost per sale with the profit left after delivery and returns."],
-    ["Should I raise my Google Ads budget?", "Check for duplicate conversions and separate brand searches from new demand. Increase spend only where extra enquiries turn into customers."],
+    ["What will I get from a Google Ads audit?", "You get a prioritised list of fixes with evidence from your account. We flag irrelevant clicks, duplicate conversions and gaps between ads and landing pages, then explain how to test each fix before raising spend."],
     ["How soon can my ad appear on Google?", "Google reviews the ad first. Once approved, your targeting, budget, bid and ad quality affect when it appears. A top position is never guaranteed."],
     ["How much should I pay for a click?", "Divide spend by clicks to find your average CPC. Compare the cost per paying customer across campaigns before changing bids."],
     ["How do I filter out low-intent searches?", "Compare terms such as “request a quote” and “free tutorial” with actual sales. Exclude irrelevant searches and track which enquiries turn into bookings."],
+    ["Why are some Shopify products missing from Google Shopping?", "Check product status in Merchant Center. Fix missing identifiers where required, then compare each variant’s price and availability with its Shopify page. Review eligible products by margin after delivery and returns."],
   ],
   "meta-ads": [
     ["Why are Facebook leads hard to reach?", "Compare instant forms with website enquiries. Check response time, contact details and how many leads book a call."],
@@ -17,6 +18,7 @@ export const solutionQuestions = {
     ["Who should see a reminder?", "Separate product viewers from shoppers who started checkout. Test a reminder against a group that receives none and compare completed purchases."],
     ["Which conversations are worth paying for?", "Track replies that progress to a product recommendation, appointment or order. Compare cost per qualified conversation across ads."],
     ["When is a new market ready for more budget?", "Check delivered orders, return rates and support capacity by region. Increase spend only when the margin on those orders supports it."],
+    ["Why do Meta purchases differ from Shopify orders?", "Check for duplicate purchase events and compare attribution windows and time zones. Match order values and currency, then account for refunds before comparing revenue with ad spend."],
   ],
   "linkedin-ads": [
     ["Are we reaching decision makers?", "Match job roles and company size to accepted sales opportunities. Exclude audiences that repeatedly submit unsuitable enquiries."],

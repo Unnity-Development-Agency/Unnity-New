@@ -138,7 +138,7 @@
     mask-image: linear-gradient(black 60%, transparent 84%);
   }
   @container (width < 850px) {
-    .team-member { --face-size: min(20cqw, calc(20cqh - 58px)); }
+    .team-member { --face-size: min(20cqw, calc(20cqh - 66px)); }
     .team-founder { --face-size: min(27cqw, 21cqh); }
   }
   .meet-team figure .team-face { width: 100%; }
@@ -160,7 +160,7 @@
     .team-stage { padding: 88px 0 66px; }
   }
   @media (max-height: 950px) and (max-width: 849px) {
-    .team-stage { padding: 0 0 66px; top: -74px; height: calc(100svh + 74px); }
+    .team-stage { padding: 0 0 66px; top: -142px; height: calc(100svh + 142px); }
     .team-intro { flex: 0 0 142px; display: grid; align-content: center; }
     .team-intro p { font-size: 13px; margin-top: 8px; }
     .team-field { max-height: none; }

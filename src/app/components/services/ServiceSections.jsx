@@ -5,7 +5,7 @@ import SolutionPreview from "./SolutionPreview";
 import ServicePresentation from "./ServicePresentation";
 import SolutionShowcase from "./SolutionShowcase";
 import { solutionContent } from "./solution-content.mjs";
-import AdStudy from "./AdStudy";
+import AdStudy, { CampaignChecklist } from "./AdStudy";
 import { adStudies, metaStudies, studyUrl } from "./ad-studies.mjs";
 import ServiceStrengths from "./ServiceStrengths";
 import TechnologyStack from "./TechnologyStack";
@@ -31,6 +31,24 @@ export function ServiceSolutions({ service }) {
     ([title, text, previewType = "project"], index) => {
       const detail = details[index];
       const linkedDetail = { ...detail, text: serviceText(detail.text, service), answer: serviceText(detail.answer, service), local: serviceText(detail.local, service) };
+      if (previewType === "account-audit") {
+        return { title, ...linkedDetail, type: previewType, preview: <CampaignChecklist audit /> };
+      }
+      if (previewType === "shopify") {
+        const meta = service.slug === "meta-ads";
+        return {
+          title,
+          ...linkedDetail,
+          type: "shopify",
+          source: {
+            label: meta ? "Shopify guide to Meta tracking" : "Shopify guide to Google product sync",
+            href: meta
+              ? "https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing"
+              : "https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/syncing-products",
+          },
+          preview: <CampaignChecklist meta={meta} />,
+        };
+      }
       const study = service.slug === "meta-ads" ? metaStudies[index] : service.slug === "google-ads" && adStudies[index];
       if (study) {
         return {
@@ -73,6 +91,11 @@ export function ServiceSolutions({ service }) {
       };
     },
   );
+  // Retain CMS field positions while surfacing Shopify after the opening study.
+  const displayItems = ["google-ads", "meta-ads"].includes(service.slug)
+    ? [items[3], ...items.filter(item => item.type === "shopify"),
+       ...items.slice(4).filter(item => item.type !== "shopify"), ...items.slice(0, 3)]
+    : items;
   return (
     <section
       className="svc-section svc-solutions-section"
@@ -84,7 +107,7 @@ export function ServiceSolutions({ service }) {
         heading={service.copy?.solutionsTitle || solutionHeadings[service.slug]}
         label={service.copy?.solutionsLabel}
         menuLabel={service.copy?.solutionsMenu}
-        items={["google-ads", "meta-ads"].includes(service.slug) ? [...items.slice(3), ...items.slice(0, 3)] : items}
+        items={displayItems}
         intro={serviceText(intro, service)}
         question={question}
       />

@@ -105,6 +105,11 @@ export const service = {
     [
       "Expand into New Markets",
       "Test one region at a time with local pricing, language and delivery options. Compare confirmed sales and fulfilment costs before expanding."
+    ],
+    [
+      "Ecommerce Ads for Shopify Stores",
+      "Connect your Shopify catalogue to Facebook and Instagram. We match each ad to the right product variant and check purchase tracking with the Meta pixel and Conversions API.",
+      "shopify"
     ]
   ],
   "processHeading": "From the first conversation to the next decision.",

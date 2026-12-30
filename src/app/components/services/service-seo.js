@@ -16,7 +16,7 @@ export function directoryMetadata(city = "Delhi", country) {
   return serviceMetadata({
     city,
     country: country?.slug,
-    seoTitle: "Digital Marketing Agency" + (city === "Delhi" ? " in " : " for ") + area,
+    seoTitle: "Digital Marketing Agency in " + area,
     description: directoryDescription(city, country?.slug, area),
   });
 }

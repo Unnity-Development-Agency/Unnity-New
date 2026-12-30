@@ -537,7 +537,7 @@ export function searchMetadata({ slug, city = "Delhi", country, countryName }) {
   const description = localise(template.replace(/\{(\w+)\}/g, (_, key) => key === "place" ? place : terms[key]));
   return {
     heading,
-    seoTitle: heading + (delhi ? " in " : " for ") + area + suffix,
+    seoTitle: heading + " in " + area + suffix,
     description,
     faqIntro: description + " " + localise(entry[2]),
   };

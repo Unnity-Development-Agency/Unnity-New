@@ -73,9 +73,11 @@ export default function MeetTeam() {
         if (field.clientWidth < 850) {
           founderLift = (field.clientHeight - center.offsetWidth - labelHeight) / 2 - 12;
           const x = field.clientWidth * 0.345;
-          const y = radiusY / 2;
+          // Reserve more room below the first row for the longest role.
+          const extra = Math.max(0, labelHeight - labels[0].offsetHeight);
+          const y = radiusY / 2 - extra / 2;
           return [
-            [-x, -y], [x, -y], [-x, y], [x, y],
+            [-x, -y], [x, -y], [-x, radiusY / 2], [x, radiusY / 2],
             [-x, -radiusY], [x, -radiusY], [-x, 0], [x, 0],
             [0, -radiusY], [-x, radiusY], [0, radiusY], [x, radiusY],
           ];
@@ -101,7 +103,7 @@ export default function MeetTeam() {
         const wave = Math.floor(i / 4);
         const at = narrow ? 0 : wave;
         // Move the outside pairs sideways first, leaving a clear centre lane.
-        reveal.fromTo(person, { x: 0, scale: 0.48 }, {
+        reveal.fromTo(person, { x: 0, scale: narrow ? 0.1 : 0.48 }, {
           x: () => slots[i][0],
           scale: 1, duration: 1, ease: narrow || wave === 0 ? "power2.out" : "power2.inOut",
         }, at);
@@ -118,8 +120,11 @@ export default function MeetTeam() {
           filter: "grayscale(0) brightness(1)",
           duration: 1, ease: "power1.inOut",
         }, at);
-        reveal.fromTo(person.querySelector("figcaption"), { opacity: 0, y: 5 },
-          { opacity: 1, y: 0, duration: 0.25, ease: "power1.out" }, at + 0.75);
+        // Mobile captions share the figure's movement and opacity throughout.
+        if (!narrow) {
+          reveal.fromTo(person.querySelector("figcaption"), { opacity: 0 },
+            { opacity: 1, duration: 0.25, ease: "power1.out" }, at + 0.75);
+        }
       });
 
       // Earlier homepage sections change height after hydration. Read the

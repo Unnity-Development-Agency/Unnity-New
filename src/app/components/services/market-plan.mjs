@@ -27,10 +27,10 @@ export function marketService(service, city, country, label) {
   const india = targetsIndia(slug, country);
   const search = !india && searchMetadata({ slug, city, country, countryName: label });
   const intro = playbooks[slug]?.intro || service.intro || service.summary;
-  const seoTitle = search?.seoTitle || name + (india ? " for India | " : " for ") + area;
+  const seoTitle = search?.seoTitle || name + (india ? " in India | " : " in ") + area;
   return {
     ...service, city, country, countryName: label, seoTitle,
-    marketHeading: india ? "for India" : undefined,
+    marketHeading: india ? "in India" : undefined,
     intro: india ? "For teams in " + city + " selling through an eligible Indian marketplace account. " + intro : intro,
     solutionsIntro: service.solutionsIntro || service.intro,
     description: search?.description || seoTitle + ". " + intro,

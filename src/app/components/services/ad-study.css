@@ -1,3 +1,24 @@
+.campaign-checklist {
+  height: 100%;
+  display: grid;
+  grid-template-rows: 10cqw repeat(3, 1fr);
+  padding: 0 4cqw 3cqw;
+  gap: 1.5cqw;
+  color: #192a28;
+  background: white;
+}
+.campaign-check {
+  display: flex;
+  align-items: center;
+  gap: 3cqw;
+  padding: 1cqw 3cqw;
+  background: #eff7f2;
+  border-radius: 2cqw;
+  font-size: 2.7cqw;
+  color: #40594f;
+}
+.campaign-check span { font-size: 4cqw; color: #197157; font-weight: 600; }
+.campaign-check strong { display: block; font-size: 3.4cqw; color: #142f28; }
 .ad-study {
   height: 100%;
   display: grid;

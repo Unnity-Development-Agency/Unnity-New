@@ -163,6 +163,15 @@
 }
 
 @media (max-width: 1000px) {
+  .home-page .home-faq-tabs,
+  .home-page .work-tabs {
+    flex-wrap: nowrap;
+    justify-content: safe center;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    padding: 6px;
+  }
+  .home-page .home-faq-tabs button { flex: 0 0 auto; white-space: nowrap; }
   .home-page .work-track { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .home-page .hero { --hero-copy-offset: 124px; height: auto; min-height: 900px; max-height: none; }
   .home-page .hero-copy { top: 0; }

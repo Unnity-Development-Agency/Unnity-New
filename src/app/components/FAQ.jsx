@@ -162,7 +162,10 @@ export default function FAQ() {
                   key={c.label}
                   type="button"
                   aria-pressed={active}
-                  onClick={() => pick(i)}
+                  onClick={(event) => {
+                    pick(i);
+                    event.currentTarget.scrollIntoView({ block: "nearest", inline: "center" });
+                  }}
                   className={[
                     "relative flex shrink-0 items-center justify-between gap-6 whitespace-nowrap rounded-full border px-4 py-2 text-[14px] transition-colors duration-300 motion-reduce:transition-none",
                     "lg:rounded-none lg:border-0 lg:px-5 lg:py-3",

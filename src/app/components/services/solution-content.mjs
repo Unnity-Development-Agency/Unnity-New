@@ -123,10 +123,11 @@ export function solutionContent(service) {
   const local = outsideIndia
     ? `For a team in ${city} selling in India, check Indian seller permissions, dispatch PIN codes and fulfilment costs before launch.`
     : localChecks[country || "india"]?.[topic(service)];
-  const details = service.solutions.map(([title, text], index) => {
+  const details = service.solutions.map(([title, text, preview], index) => {
     const pair = breakdown(service, index);
     if (!pair || copy["solution" + index + "Text"]) return { text };
     const [question, answer] = pair;
+    if (preview === "shopify") return { text, question, answer, local: localChecks[country || "india"]?.store };
     const example = slug === "google-ads" && searchExample(index, city, country);
     return { text, question, answer, local: example || (index === 0 ? local : undefined) };
   });
