@@ -61,5 +61,5 @@ export const navigation = [
     industries,
   },
   { label: "Projects", href: publicPath("/projects") },
-  { label: "Brands", href: publicPath("/brands") },
+  { label: "Career", href: publicPath("/careers") },
 ];

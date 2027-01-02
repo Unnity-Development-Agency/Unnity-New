@@ -12,6 +12,10 @@ import { followCardPointer } from "../cardPointer";
 
 import "../card-effects.css";
 
+const categories = data.categories.filter(category =>
+  category.id === "all" || data.projects.some(item => item.categoryIds.includes(category.id))
+);
+
 // Warm one small preview at a time, through the next four cards.
 function usePreviewWindow(track, category) {
   const [range, setRange] = useState({ category, end: 0 });
@@ -172,7 +176,7 @@ export default function Showcase({ cardsOnly = false }) {
             aria-label="Work categories"
             ref={tabs}
           >
-            {data.categories.map((category, index) => (
+            {categories.map((category, index) => (
               <button
                 key={category.id}
                 id={`work-tab-${category.id}`}
@@ -192,14 +196,14 @@ export default function Showcase({ cardsOnly = false }) {
                     event.key === "Home"
                       ? 0
                       : event.key === "End"
-                        ? data.categories.length - 1
+                        ? categories.length - 1
                         : (index +
                             (event.key === "ArrowRight" ? 1 : -1) +
-                            data.categories.length) %
-                          data.categories.length;
+                            categories.length) %
+                          categories.length;
                   const button = tabs.current.children[next];
                   button.focus({ preventScroll: true });
-                  select(data.categories[next].id, button);
+                  select(categories[next].id, button);
                 }}
               >
                 {category.label}

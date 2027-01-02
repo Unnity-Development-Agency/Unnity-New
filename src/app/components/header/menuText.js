@@ -4,7 +4,7 @@
   Industries: "उद्योग",
   "Resume brand scroll": "ब्रांड की सूची चलाएँ",
   "Pause brand scroll": "ब्रांड की सूची रोकें",
-  Brands: "ब्रांड्स", "Contact us": "संपर्क करें", Overview: "परिचय",
+  Career: "करियर", "Contact us": "संपर्क करें", Overview: "परिचय",
   "Performance Marketing": "परफ़ॉर्मेंस मार्केटिंग", "Web & App Development": "वेब और ऐप डेवलपमेंट",
   Social: "सोशल मीडिया", "Strategy & Brand": "रणनीति और ब्रांड",
   "Website Development": "वेबसाइट डेवलपमेंट", "App Development": "ऐप डेवलपमेंट",
