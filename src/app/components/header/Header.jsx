@@ -308,7 +308,7 @@ export default function Header() {
                   );
                 }
 
-                /* ---------- Industry and work dropdowns ---------- */
+                /* ---------- Industry dropdown ---------- */
                 if (item.children || item.industries) {
                   const menuId = item.id;
                   const open = menu === menuId;

@@ -100,7 +100,7 @@ export default function SectionMotion() {
       const elements = [...node.querySelectorAll(targets)];
       if (node.matches(targets)) elements.push(node);
       for (const element of elements) {
-        if (element.closest("[aria-hidden=true], [hidden], .svc-hero-studio, dialog, svg")) continue;
+        if (element.closest("[aria-hidden=true], [hidden], .svc-hero-studio, .projects-page .work-track, dialog, svg")) continue;
         if (element.parentElement?.closest(targets)) continue;
         observer.observe(element);
       }

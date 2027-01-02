@@ -19,5 +19,5 @@ export default function sitemap() {
   ));
   const industryPaths = industries.map(({ slug }) => "/industry/" + slug);
   const extras = ["/contact", "/blog", "/brands", "/work/creative", "/work/brand-strategy", "/work/paid-media"].filter(p => data.seo[p]?.index);
-  return ["/", ...extras, ...paths, ...industryPaths].filter(p => data.seo[p]?.sitemap !== false && data.seo[p]?.index !== false && (!data.seo[p]?.canonical || data.seo[p].canonical === site.url + publicPath(p))).map(path => ({ url: site.url + publicPath(path) }));
+  return ["/", "/projects", ...extras, ...paths, ...industryPaths].filter(p => data.seo[p]?.sitemap !== false && data.seo[p]?.index !== false && (!data.seo[p]?.canonical || data.seo[p].canonical === site.url + publicPath(p))).map(path => ({ url: site.url + publicPath(path) }));
 }

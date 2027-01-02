@@ -44,9 +44,10 @@
       "imageSource": "User-provided full-page website screenshot",
       "id": "cupid-clothings",
       "brand": "Cupid Clothings",
+      "accent": "#73753a",
       "title": "Plus-size fashion, made for everyday comfort",
       "description": "Plus-size clothing and everyday essentials in India, with monthly sales of ₹20 lakh+.",
-      "thumbnail": "/shocaseimg/CupidShow.webp",
+      "thumbnail": "/shocaseimg/cupidclothings.webp",
       "imageAlt": "Cupid Clothings plus-size fashion ecommerce website, full-page preview",
       "workUrl": "https://cupidclothings.com",
       "liveUrl": "https://cupidclothings.com",
@@ -72,6 +73,7 @@
       "imageSource": "User-provided full-page website screenshot",
       "id": "donmiller",
       "brand": "Don Miller",
+      "accent": "#986136",
       "title": "Leather essentials for work, travel and everyday life",
       "description": "Leather belts, wallets and laptop bags from India, designed for work, travel and everyday style.",
       "thumbnail": "/shocaseimg/DonmillerShow.webp",
@@ -100,6 +102,7 @@
       "imageSource": "User-provided full-page website screenshot",
       "id": "the-core",
       "brand": "The Core",
+      "accent": "#67833f",
       "title": "Structured movement, at every stage",
       "description": "Online postnatal fitness courses and Core memberships, combining Pilates, strength and breathwork.",
       "thumbnail": "/shocaseimg/TheCoreShow.webp",
@@ -128,6 +131,7 @@
       "imageSource": "User-provided full-page website screenshot",
       "id": "kurja-law",
       "brand": "Kurja Law",
+      "accent": "#425482",
       "title": "Clear counsel for complex legal matters",
       "description": "A Delhi law practice offering litigation, dispute resolution and corporate advice with a client-first approach.",
       "thumbnail": "/shocaseimg/KurjalawShow.webp",
@@ -143,8 +147,199 @@
       "contentSource": "https://www.kurjalaw.com/"
     },
     {
+      "id": "babuloi",
+      "brand": "Bablouie",
+      "accent": "#ce3036",
+      "title": "Cocktail mixers for the home bar",
+      "description": "Browse cocktail mixers by flavour and find recipes for mixing drinks at home.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/babuloi.webp",
+      "imageAlt": "Bablouie website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "polkisarees",
+      "brand": "Polki Sarees",
+      "accent": "#c57b13",
+      "title": "Sarees for celebrations and gifting",
+      "description": "Explore saree collections, festive looks and gift sets in one online store.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/polkisarees.webp",
+      "imageAlt": "Polki Sarees website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "glowglossary",
+      "brand": "Glow Glossary",
+      "accent": "#24896f",
+      "title": "A guide to everyday matcha",
+      "description": "Shop matcha, discover brewing essentials and learn how to make a matcha latte.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/glowglossary.webp",
+      "imageAlt": "Glow Glossary website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 6,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "daurban",
+      "brand": "Da Urban",
+      "accent": "#e26a22",
+      "title": "Seating for home and office",
+      "description": "Compare office chairs and explore seating options for different workspaces.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/daurban.webp",
+      "imageAlt": "Da Urban website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "clovedental",
+      "brand": "Clove Oral Care",
+      "accent": "#9b5739",
+      "title": "Find a toothpaste routine",
+      "description": "An interactive routine finder helps shoppers choose toothpaste for their dental needs.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/clovedental.webp",
+      "imageAlt": "Clove Oral Care website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "jagtereho",
+      "brand": "Jagtereho",
+      "accent": "#464554",
+      "title": "Oversized tees and streetwear",
+      "description": "Explore graphic T-shirts, relaxed fits and new streetwear collections.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/jagtereho.webp",
+      "imageAlt": "Jagtereho website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "saralhome",
+      "brand": "Saral Home",
+      "accent": "#b16b36",
+      "title": "Soft furnishings for every room",
+      "description": "Shop home textiles, from bedroom linens to rugs and floor mats.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/saralhome.webp",
+      "imageAlt": "Saral Home website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "kisaansay",
+      "brand": "KisaanSay",
+      "accent": "#428130",
+      "title": "Food from farmer collectives",
+      "description": "Explore pantry staples and learn where each product comes from.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/kisaansay.webp",
+      "imageAlt": "KisaanSay website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "skinlogics",
+      "brand": "Skinlogics",
+      "accent": "#c28c29",
+      "title": "Skin, hair and laser treatments",
+      "description": "A Noida dermatology clinic website with treatment information and consultation options.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/skinlogics.webp",
+      "imageAlt": "Skinlogics website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
+      "id": "vkderma",
+      "brand": "VK Derma",
+      "accent": "#ac8068",
+      "title": "A closer look at skin care",
+      "description": "Explore dermatology services and learn about the clinic’s approach to skin care.",
+      "categoryIds": [
+        "digital"
+      ],
+      "label": "Website & digital",
+      "thumbnail": "/shocaseimg/vkderma.webp",
+      "imageAlt": "VK Derma website preview",
+      "imageFit": "cover",
+      "imagePosition": "center top",
+      "scrollPreview": true,
+      "scrollDuration": 14,
+      "isConcept": false,
+      "imageSource": "User-provided full-page website screenshot"
+    },
+    {
       "id": "aster",
       "brand": "Aster Skin",
+      "accent": "#978054",
       "title": "A softer kind of statement",
       "categoryIds": [
         "social",
@@ -165,6 +360,7 @@
     {
       "id": "commerce",
       "brand": "Commerce Lab",
+      "accent": "#148ba4",
       "title": "A clearer view of growth",
       "categoryIds": [
         "performance"
@@ -184,6 +380,7 @@
     {
       "id": "north",
       "brand": "North House",
+      "accent": "#586481",
       "title": "Built to leave an impression",
       "categoryIds": [
         "brand"
@@ -203,6 +400,7 @@
     {
       "id": "ritual",
       "brand": "Everyday Ritual",
+      "accent": "#978054",
       "title": "Small moments. A bigger story.",
       "categoryIds": [
         "video",
@@ -223,6 +421,7 @@
     {
       "id": "growth",
       "brand": "Growth Collective",
+      "accent": "#3e77cb",
       "title": "From attention to action",
       "categoryIds": [
         "performance"

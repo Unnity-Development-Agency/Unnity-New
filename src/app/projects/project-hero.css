@@ -1,0 +1,135 @@
+.project-hero {
+  --travel: 0px;
+  position: relative;
+  isolation: isolate;
+  padding: clamp(116px, 15svh, 172px) 0 30px;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 4svh, 48px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 4% 24%, #e2d1f6, transparent 49%),
+    radial-gradient(ellipse at 92% 36%, #e6daf7, transparent 48%),
+    linear-gradient(#f8f5fc, #f3ebfb 68%, #f8f6fa);
+}
+.project-viewer {
+  --print: min(46vw, 67svh, 700px);
+  width: 100%;
+}
+.project-deck {
+  position: relative;
+  width: var(--print);
+  aspect-ratio: 1.6;
+  margin: auto;
+  perspective: 1400px;
+  touch-action: pan-y pinch-zoom;
+}
+.project-print {
+  position: absolute;
+  inset: 0;
+  background: white center / cover;
+  border: 4px solid #fff;
+  border-radius: 4px;
+  box-shadow: 0 18px 44px -16px #32195152, 0 2px 6px #32195112;
+  transition: transform .55s cubic-bezier(.2,.7,.2,1), opacity .4s;
+}
+.project-print[data-position="front"] { z-index: 2; }
+.project-print[data-position="back"] { opacity: 0; transform: scale(.65); pointer-events: none; }
+.project-print[data-position="left"] { transform: translateX(-68%) rotateY(26deg) rotateZ(-5deg) scale(.77); }
+.project-print[data-position="right"] { transform: translateX(68%) rotateY(-26deg) rotateZ(5deg) scale(.77); }
+.project-print :is(a,button) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.project-print button { background: #e6dbf454; transition: background .25s; }
+.project-print button:hover { background: transparent; }
+.project-caption {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  width: min(92%, max(var(--print), 470px));
+  margin: clamp(24px, 4svh, 42px) auto 0;
+  color: var(--brand);
+}
+.project-caption button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #45305740;
+  background: #ffffff70;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.project-caption button:hover { background: var(--brand); color: white; }
+.project-caption a, .project-browse {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+.project-caption a { font-size: 18px; letter-spacing: -.03em; }
+.project-caption p { color: #62566f; font-size: 14px; margin: 4px auto 0; text-wrap: balance; }
+.project-browse { color: var(--brand); font-size: 13px; padding: 9px 0; border-bottom: 1px solid #45305766; }
+.project-wall {
+  --tile: max(23vw, 39svh, 215px);
+  --gap: 12px;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .25;
+  mask-image: radial-gradient(ellipse at center, transparent 30%, black 95%),
+    linear-gradient(transparent, black 30%, black 63%, transparent 100%);
+  mask-composite: intersect;
+}
+.project-wall-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-7deg);
+}
+.project-row {
+  width: calc(5 * var(--tile));
+  transform: translateX(calc(-1 * var(--travel)));
+  transition: transform 380ms ease-out;
+}
+.project-row:nth-child(even) { transform: translateX(var(--travel)); }
+.project-loop {
+  display: flex;
+  width: max-content;
+  animation: project-drift linear infinite;
+}
+.project-row:nth-child(even) .project-loop { animation-direction: reverse; }
+.project-loop > div {
+  width: calc(var(--tile) - var(--gap));
+  aspect-ratio: 1.6;
+  margin: calc(var(--gap) / 2);
+  border-radius: 4px;
+  background: #eeeaf0 center / cover;
+  box-shadow: inset 0 0 0 1px #170c3714, 0 5px 15px #39205f14;
+}
+@keyframes project-drift { to { transform: translate3d(-50%,0,0); } }
+.project-hero.offscreen .project-loop { animation-play-state: paused; }
+.home-page.projects-page .work-showcase { background: #f8f6fa; }
+@media (max-width: 760px) {
+  .project-hero { padding: 100px 0 44px; gap: clamp(26px, 6svh, 56px); }
+  .project-viewer { --print: 74vw; }
+  .project-print { border-width: 2px; }
+  .project-caption { margin-top: 36px; }
+  .project-caption p { font-size: 13px; min-height: 3em; padding: 0 6px; }
+  .project-wall { --tile: max(48vw, 34svh); opacity: .19; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-loop { animation-play-state: paused; }
+  .project-row:nth-child(n) { transform: none; transition: none; }
+  .project-print { transition: none; }
+}

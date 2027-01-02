@@ -60,26 +60,6 @@ export const navigation = [
     label: "Industry",
     industries,
   },
-  {
-    id: "work",
-    label: "See our work",
-    children: [
-      {
-        label: "Brand strategy",
-        href: publicPath("/work/brand-strategy"),
-        description: "Ideas with a clear direction.",
-      },
-      {
-        label: "Paid media",
-        href: publicPath("/work/paid-media"),
-        description: "Campaigns built for growth.",
-      },
-      {
-        label: "Content & creative",
-        href: publicPath("/work/creative"),
-        description: "Work that makes an impression.",
-      },
-    ],
-  },
+  { label: "Projects", href: publicPath("/projects") },
   { label: "Brands", href: publicPath("/brands") },
 ];

@@ -20,7 +20,7 @@ const SERVICES = [
 const LINKS = [
   { label: "Home", href: "/" },
   { label: "Case Studies", href: "/case-studies" },
-  { label: "See Our Work", href: "/our-work" },
+  { label: "Projects", href: "/projects" },
   { label: "Careers", href: "/careers" },
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Blog" },

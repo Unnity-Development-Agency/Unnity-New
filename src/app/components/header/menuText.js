@@ -1,5 +1,5 @@
 ﻿const hindi = {
-  Home: "होम", Services: "सेवाएँ", "View all": "सभी देखें", "See our work": "हमारा काम",
+  Home: "होम", Services: "सेवाएँ", "View all": "सभी देखें", Projects: "\u092a\u094d\u0930\u094b\u091c\u0947\u0915\u094d\u091f\u094d\u0938",
   Industry: "उद्योग",
   Industries: "उद्योग",
   "Resume brand scroll": "ब्रांड की सूची चलाएँ",

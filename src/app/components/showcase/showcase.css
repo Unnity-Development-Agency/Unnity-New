@@ -361,6 +361,12 @@
   height: min(50dvh, 460px);
   background: #eeeee9;
 }
+.work-preview-image[data-scroll-preview] {
+  overflow-y: auto;
+}
+.work-preview-image[data-scroll-preview] img {
+  height: auto !important;
+}
 .work-dialog video {
   width: 100%;
   max-height: 50dvh;
@@ -503,6 +509,18 @@
 }
 
 /* Full-page screenshots start at the hero and stay clipped within the card. */
+.work-image-sensor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.work-scroll-image {
+  object-fit: cover;
+  opacity: 0;
+}
+.work-scroll-image[data-ready] {
+  opacity: 1;
+}
 .work-card[data-scroll-preview] .work-thumbnail > img {
   object-position: center top;
   transform: none;
@@ -522,14 +540,14 @@
   transform: translateY(0);
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .work-card[data-scroll-preview]:hover .work-thumbnail > img {
+  .work-card[data-scroll-preview]:hover .work-thumbnail > .work-scroll-image[data-ready] {
     object-position: center bottom;
     transform: none;
     transition: object-position var(--work-scroll-duration, 14s) linear;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .work-card[data-scroll-preview]:focus-within .work-thumbnail > img {
+  .work-card[data-scroll-preview]:focus-within .work-thumbnail > .work-scroll-image[data-ready] {
     object-position: center bottom;
     transform: none;
     transition: object-position var(--work-scroll-duration, 14s) linear;
