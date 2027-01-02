@@ -3,6 +3,8 @@
 import { publicPath } from "@/lib/routes";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { previewSources } from "./previewSources";
 import { ArrowUpRight, X } from "lucide-react";
 import data from "./showcase-data.json";
 import "./showcase.css";
@@ -10,27 +12,62 @@ import { followCardPointer } from "../cardPointer";
 
 import "../card-effects.css";
 
-function CardImage({ item, cardsOnly, requested }) {
-  const container = useRef(null);
-  const [nearby, setNearby] = useState(false);
-
+// Warm one small preview at a time, through the next four cards.
+function usePreviewWindow(track, category) {
+  const [range, setRange] = useState({ category, end: 0 });
   useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      setNearby(true);
+    const cards = Array.from(track.current.children);
+    const warm = window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches
+      && !navigator.connection?.saveData;
+    let end = 0;
+    let next = 0;
+    let pending = false;
+    let stopped = false;
+    function loadNext() {
+      if (!warm || stopped || pending) return;
+      while (next < end) {
+        const src = previewSources[cards[next++].dataset.project];
+        if (!src) continue;
+        pending = true;
+        const image = new window.Image();
+        image.fetchPriority = "low";
+        image.onload = image.onerror = () => {
+          pending = false;
+          loadNext();
+        };
+        image.src = src;
+        break;
+      }
+    }
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        end = Math.max(end, Math.min(cards.length, cards.indexOf(entry.target) + 5));
+      }
+      if (end) {
+        setRange({ category, end });
+        loadNext();
+      }
+    }, { rootMargin: "100px 0px" });
+    cards.forEach(card => observer.observe(card));
+    return () => {
+      stopped = true;
       observer.disconnect();
-    }, { rootMargin: "160px" });
-    observer.observe(container.current);
-    return () => observer.disconnect();
-  }, []);
+    };
+  }, [track, category]);
+  return range.category === category ? range.end : 0;
+}
 
+function CardImage({ item, cardsOnly, nearby, requested }) {
   return (
     <>
-      <span ref={container} className="work-image-sensor" aria-hidden="true" />
       {(nearby || requested) && (
         <Image
           src={item.scrollPreview ? `/projects/thumbs/${item.id}.webp` : item.thumbnail}
           alt={item.imageAlt}
+          loading="eager"
+          unoptimized={item.scrollPreview}
           fill
           sizes={cardsOnly
             ? "(max-width: 650px) 92vw, (max-width: 1000px) 46vw, (max-width: 1300px) 23vw, 300px"
@@ -41,7 +78,8 @@ function CardImage({ item, cardsOnly, requested }) {
       {requested && (
         <Image
           className="work-scroll-image"
-          src={item.thumbnail}
+          src={previewSources[item.id] || item.thumbnail}
+          unoptimized
           alt=""
           fill
           sizes="300px"
@@ -55,33 +93,21 @@ function CardImage({ item, cardsOnly, requested }) {
 
 export default function Showcase({ cardsOnly = false }) {
   const [previews, setPreviews] = useState([]);
-  const intent = useRef(null);
-  useEffect(() => () => clearTimeout(intent.current), []);
-
   function requestPreview(item) {
-    clearTimeout(intent.current);
     if (!item.scrollPreview || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    // Skip cards crossed in passing. Keep only four tall images mounted.
-    intent.current = setTimeout(() => {
-      setPreviews(previous => [item.id, ...previous.filter(id => id !== item.id)].slice(0, 4));
-    }, 100);
+    setPreviews(previous => previous[0] === item.id ? previous :
+      [item.id, ...previous.filter(id => id !== item.id)].slice(0, 4));
   }
   const [active, setActive] = useState("all");
   const [project, setProject] = useState(null);
-  const [showAll, setShowAll] = useState(false);
-  const firstExtra = useRef(null);
+  const track = useRef(null);
+  const end = usePreviewWindow(track, active);
   const tabs = useRef(null);
   const dialog = useRef(null);
   const projects = data.projects.filter(
     (item) => active === "all" || item.categoryIds.includes(active),
   );
-  const visibleProjects = cardsOnly || showAll ? projects : projects.slice(0, 8);
-
-  useEffect(() => {
-    if (!showAll || !firstExtra.current) return;
-    firstExtra.current.focus({ preventScroll: true });
-    firstExtra.current.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" });
-  }, [showAll]);
+  const visibleProjects = cardsOnly ? projects : projects.slice(0, 8);
 
   useEffect(() => {
     if (!project) return;
@@ -94,7 +120,6 @@ export default function Showcase({ cardsOnly = false }) {
 
   function select(category, button) {
     setActive(category);
-    setShowAll(false);
     const container = tabs.current;
     const bounds = container.getBoundingClientRect();
     const rect = button.getBoundingClientRect();
@@ -197,18 +222,16 @@ export default function Showcase({ cardsOnly = false }) {
         aria-labelledby={cardsOnly ? undefined : `work-tab-${active}`}
         tabIndex={cardsOnly ? undefined : 0}
       >
-        <div className="work-track" key={active}>
+        <div className="work-track" key={active} ref={track}>
           {visibleProjects.map((item, index) => (
             <article
               className="work-card service-hover-card"
               key={item.id}
-              ref={index === 8 ? firstExtra : undefined}
+              data-project={item.id}
               tabIndex={-1}
               onPointerMove={followCardPointer}
               onPointerEnter={event => { if (event.pointerType === "mouse") requestPreview(item); }}
-              onPointerLeave={() => clearTimeout(intent.current)}
               onFocus={() => requestPreview(item)}
-              onBlur={() => clearTimeout(intent.current)}
               data-scroll-preview={item.scrollPreview || undefined}
               style={{
                 "--brand-accent": item.accent,
@@ -218,7 +241,7 @@ export default function Showcase({ cardsOnly = false }) {
               <span className="expertise-sheen" aria-hidden="true" />
               <div className="work-frame">
                 <div className="work-thumbnail" data-fit={item.imageFit}>
-                  <CardImage item={item} cardsOnly={cardsOnly} requested={previews.includes(item.id)} />
+                  <CardImage nearby={index < end} item={item} cardsOnly={cardsOnly} requested={previews.includes(item.id)} />
                   {!cardsOnly && (
                     <>
                       <div className="work-image-shade" />
@@ -286,11 +309,11 @@ export default function Showcase({ cardsOnly = false }) {
           ))}
         </div>
       </div>
-      {visibleProjects.length < projects.length && (
+      {!cardsOnly && (
         <div className="work-load-more">
-          <button type="button" onClick={() => setShowAll(true)} aria-controls="work-panel">
+          <Link href={publicPath("/projects")} prefetch>
             Explore more <ArrowUpRight size={17} aria-hidden="true" />
-          </button>
+          </Link>
         </div>
       )}
       {!cardsOnly && (

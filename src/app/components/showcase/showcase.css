@@ -509,13 +509,11 @@
 }
 
 /* Full-page screenshots start at the hero and stay clipped within the card. */
-.work-image-sensor {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
+.work-card[data-scroll-preview] .work-thumbnail {
+  container-type: size;
 }
 .work-scroll-image {
-  object-fit: cover;
+  height: auto !important;
   opacity: 0;
 }
 .work-scroll-image[data-ready] {
@@ -524,7 +522,7 @@
 .work-card[data-scroll-preview] .work-thumbnail > img {
   object-position: center top;
   transform: none;
-  transition: object-position 1.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+  transition: transform 1.8s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 .work-card[data-scroll-preview] .work-image-shade {
   background: linear-gradient(180deg, transparent 45%, #130c24cc);
@@ -541,16 +539,14 @@
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .work-card[data-scroll-preview]:hover .work-thumbnail > .work-scroll-image[data-ready] {
-    object-position: center bottom;
-    transform: none;
-    transition: object-position var(--work-scroll-duration, 14s) linear;
+    transform: translateY(calc(100cqh - 100%));
+    transition: transform var(--work-scroll-duration, 14s) linear;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
   .work-card[data-scroll-preview]:focus-within .work-thumbnail > .work-scroll-image[data-ready] {
-    object-position: center bottom;
-    transform: none;
-    transition: object-position var(--work-scroll-duration, 14s) linear;
+    transform: translateY(calc(100cqh - 100%));
+    transition: transform var(--work-scroll-duration, 14s) linear;
   }
 }
 @media (hover: none) {
